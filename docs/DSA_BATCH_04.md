@@ -1,0 +1,20 @@
+# DSA hashing and frequency batch 04
+
+Published locally on 6 November 2026. Both topics now meet the recorded content/practice minimum.
+
+| Topic | New deep chapter | Easy / Medium / Hard |
+| --- | --- | --- |
+| Hashing | Hash maps, collisions and tombstone probing | 8 / 6 / 5 |
+| Frequency counting | Multisets and moving frequency windows | 5 / 6 / 5 |
+
+The hashing chapter derives exact probes, distinguishes key equality from placement, contrasts chaining and probing, and explains load, tombstones, worst cases and amortized rehashing. Its runnable exercise repairs a real deletion bug: using a never-used marker hides colliding keys later in the chain. The frequency chapter maintains dense counters under insertion/removal, derives both alphabet-size and text-size costs, and compares sparse maps, count buckets, parity masks and sorted grouping. Both chapters include worked traces, complexity derivations, five reasoning questions and verified C/C++/C#/Python/Java implementations.
+
+Added **16 distinct questions: five Easy, six Medium and five Hard**, including two inline assignments. Existing licensed questions remain attributed and available. Fourteen original standalone problems use one canonical identity each across hashing and frequency counting. The Hard tasks cover ordered live frequency buckets, offline equal-pair queries, small-to-large subtree aggregation, length-bounded distinct windows and exact interning of branching multiset versions. No repeated access path or MCQ counts as a coding question.
+
+The main review reused 284 unchanged certificates and approved 16 changed records in 19 successful isolated executions. A Windows carriage-return fixture exposed a Python parser failure in the draft frequency chapter and its canonical assignment. The corrected parser passed the targeted two-record, five-language review. All **95 deep lessons and 207 questions** now have current certificates. Nine affected tests passed: three independent oracles, five actual-runtime negative checks for the faulty starters, and one two-topic API check. The oracles use complete map snapshots, direct range/window enumeration, ancestor expansion and exhaustive small deletion/parity cases. Across four batches, **38 unique affected checks** passed. The previous full 236-test suite is historical. Ruff, formatting and strict source/debt validation passed; this batch reused the production frontend bundle.
+
+In browser QA, the hashing starter missed key 6 after deleting its colliding predecessor. A single Monaco edit changed the deletion state to a tombstone. All six judged cases passed, four private outputs stayed withheld, and the first verified pass awarded 25 XP. A real server restart preserved the exact one-line repair and current-revision evidence. The UI still requires assessment for unit completion. The frequency example returned 2:2 1:3 2:2; its interactive trace advanced to the expected middle window. Browser warning/error logs were empty. Proof captures: hashing-04-graded.jpg, frequency-04-example.jpg and dsa-hashing-frequency-04-academy.jpg.
+
+The personal app shows **95 reviewed deep lessons, 26 preserved introductions, 207 canonical questions and eleven DSA topics at the practice minimum**. The bank has 95 original standalone, 28 licensed and 84 canonical inline assignments. Personal-record fingerprints, SQLite integrity and foreign keys passed. The validated backup payload contains 1,711 records / 7,383,558 bytes; the final prepublication backup is pre-content-publication-csforge-20261106-220145-755485.db. QA projects, tests and rewards remain separate from personal records.
+
+No failing batch checks remain. Independent human editorial review and the broader content-state workflow are still outstanding. **263 topics remain incomplete, including 52 DSA topics**. Prefix sums is next. See [exact remaining topics](INCOMPLETE_TOPICS.md) and the [checkpoint manifest](EXECUTION_PROGRESS.json) for the source archive, database snapshot and file inventory.

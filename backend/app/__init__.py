@@ -1,0 +1,1 @@
+"""CSForge local application."""

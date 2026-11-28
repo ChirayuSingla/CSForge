@@ -1,0 +1,37 @@
+services:
+  mongodb:
+    profiles: [databases]
+    image: csforge-mongodb:local
+    build:
+      context: .
+      dockerfile: execution/docker/mongodb.Dockerfile
+  python:
+    profiles: [runtimes]
+    image: csforge-python:local
+    build:
+      context: .
+      dockerfile: execution/docker/python.Dockerfile
+  c:
+    profiles: [runtimes]
+    image: csforge-c:local
+    build:
+      context: .
+      dockerfile: execution/docker/c.Dockerfile
+  cpp:
+    profiles: [runtimes]
+    image: csforge-cpp:local
+    build:
+      context: .
+      dockerfile: execution/docker/cpp.Dockerfile
+  csharp:
+    profiles: [runtimes]
+    image: csforge-csharp:local
+    build:
+      context: .
+      dockerfile: execution/docker/csharp.Dockerfile
+  java:
+    profiles: [runtimes]
+    image: csforge-java:local
+    build:
+      context: .
+      dockerfile: execution/docker/java.Dockerfile

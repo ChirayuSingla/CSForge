@@ -1,0 +1,11 @@
+# Content and dependency notices
+
+CSForge's starter lessons, exercises, problem statements and reference solutions are original material created for this repository. They are not copied from LeetCode or company interview archives. LeetCode and named company trademarks belong to their respective owners; no affiliation, endorsement or official problem association is implied.
+
+The additional `exercism-*` problems contain MIT-licensed statements/specifications and Python reference functions from Exercism. Source revisions, contributing authors, local adaptations and license identifiers are included in each problem record in `backend/app/modules/leetcode/exercism_pack.json`. Full copyright and permission notices are retained in `licenses/EXERCISM_PYTHON_MIT.txt` and `licenses/EXERCISM_SPECIFICATIONS_MIT.txt`. CSForge supplies the JSON console interface, selected fixtures, local explanations and semantic mappings. Prime factors uses exact integer division and a square-root stopping bound; Collatz uses exact integer halving; rotational cipher accumulates characters before joining. The Darts illustration is a new local CSForge SVG, with the upstream illustration credit retained as provenance. Per-record adaptation notices describe these changes. Local difficulty ratings are not upstream or LeetCode ratings. No company hiring association is inferred.
+
+React, TypeScript, Vite, Tailwind CSS, Radix Slot, class-variance-authority, clsx, tailwind-merge, Lucide, Monaco, FastAPI, SQLAlchemy, Alembic, Pydantic, HTTPX and other dependencies retain their own licenses. Review installed package metadata before redistributing bundles or containers. Codicon fonts included through Monaco retain their upstream notices. The UI primitives follow the accessible composition approach used by shadcn/ui with repository-owned styles.
+
+Runtime images contain Python, GCC/G++, OpenJDK, .NET SDK, Debian packages and their transitive dependencies. Building an image does not relicense those distributions under the repository's MIT license. Docker Desktop has separate vendor terms; consult its official licensing guidance for your use.
+
+No official company requirements, statistical interview frequencies, private interview reports, or proprietary question data are bundled. User-added sources remain user-provided and are labeled according to their recorded reliability.

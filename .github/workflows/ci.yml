@@ -1,0 +1,26 @@
+name: Source checks
+on: [push, pull_request]
+jobs:
+  application:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: pip install -r requirements.txt
+      - run: python -m ruff check backend tests execution scripts
+      - run: python scripts/validate-content.py --strict
+      - run: python -m pytest -q
+      - run: npm ci && npm run build
+        working-directory: frontend
+      # This fast source job does not build runtime images. Runtime tests report
+      # explicit skips here; run docker compose --profile runtimes build locally
+      # and docker compose --profile databases build mongodb before using the
+      # full execution acceptance suite. Skipped runtimes do not prove execution.

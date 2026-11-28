@@ -1,0 +1,735 @@
+{
+  "format": "csforge-development-checkpoint",
+  "version": 1,
+  "started": "2026-11-05",
+  "baseline": {
+    "schema": "0003",
+    "paths": 18,
+    "modules": 80,
+    "topics": 348,
+    "published_deep_lessons": 85,
+    "preserved_introductions": 26,
+    "canonical_questions": 116,
+    "incomplete_topics": 273,
+    "git": "Unborn master branch; existing implementation is uncommitted. Preserve all files."
+  },
+  "audit_findings": [
+    "Personal database and review certificates remain present; no learner evidence or projects have been added since the previous checkpoint.",
+    "Existing content assembly is deterministic Python authoring, not repeated external AI generation.",
+    "The previous run repeatedly rebuilt the frontend and reran the whole suite while expanding unrelated subjects. Use changed-content review and affected checks per batch; reserve broad regression runs for shared behavior changes.",
+    "Review certificates already cache unchanged hashes. Preserve and reuse them.",
+    "No schema reset or migration is needed for the first content batch."
+  ],
+  "active_batch": "dsa-prefix-sums-05",
+  "batches": [
+    {
+      "id": "dsa-foundations-01",
+      "subject": "dsa",
+      "topic_ids": [
+        "roadmap-programming-fundamentals",
+        "roadmap-variables-and-data-types",
+        "roadmap-loops-and-conditions",
+        "roadmap-functions",
+        "recursion"
+      ],
+      "status": "completed",
+      "checklist": {
+        "inspect_existing": true,
+        "author_missing_lessons": true,
+        "author_missing_practice": true,
+        "validate_educational_structure": true,
+        "verify_five_language_examples": true,
+        "verify_reference_solutions": true,
+        "publish": true,
+        "browser_verify": true,
+        "update_database_counts": true,
+        "recoverable_checkpoint": true
+      },
+      "results": {
+        "five_language_programs_verified": 25,
+        "chapter_review_failures": [],
+        "practice_microbatches": [
+          {
+            "id": "programming-contracts-01",
+            "status": "published",
+            "new_standalone_questions": 14,
+            "new_inline_question": 1,
+            "difficulty_distribution": {
+              "Easy": 5,
+              "Medium": 5,
+              "Hard": 5
+            }
+          },
+          {
+            "id": "representations-02",
+            "status": "published",
+            "new_standalone_questions": 13,
+            "topic_target_counts": {
+              "Easy": 5,
+              "Medium": 5,
+              "Hard": 5
+            }
+          },
+          {
+            "id": "functions-03",
+            "status": "published",
+            "new_standalone_questions": 11
+          },
+          {
+            "id": "recursion-and-loops-04",
+            "status": "published",
+            "new_standalone_questions": 11
+          }
+        ],
+        "affected_tests": {
+          "unique_passed": 22,
+          "skipped": 0,
+          "last_dependent_api_shared_checker_subset_passed": 12,
+          "full_suite": "Not rerun; 236 passes on 2026-11-04 are historical."
+        },
+        "new_question_counts": {
+          "Easy": 21,
+          "Medium": 18,
+          "Hard": 15,
+          "total_unique": 54,
+          "standalone": 49,
+          "shared_inline": 5
+        },
+        "published": {
+          "deep_lessons": 90,
+          "introductions": 26,
+          "canonical_questions": 170,
+          "dsa_topics_at_minimum": 6,
+          "incomplete_topics": 268
+        },
+        "review": {
+          "all_deep_lessons_approved": 90,
+          "all_questions_approved": 170,
+          "new_five_language_programs_passed": 25,
+          "new_reference_questions_passed": 54,
+          "human_reviewed": false
+        },
+        "browser": {
+          "qa_database": "data/local/qa-dsa-foundations-01.db",
+          "saved_source": true,
+          "graded_cases_passed": 6,
+          "assessment_percent": 100,
+          "restart_persistence": true,
+          "warnings": 0,
+          "errors": 0
+        },
+        "personal_preservation": {
+          "all_table_fingerprints_unchanged": true,
+          "integrity": "ok",
+          "foreign_key_issues": 0,
+          "backup_valid": true,
+          "export_records": 1557,
+          "export_bytes": 6120272
+        },
+        "static_checks": {
+          "ruff_lint": "passed",
+          "ruff_format": "passed",
+          "strict_coverage": "passed",
+          "frontend_production_build": "passed, one necessary build"
+        },
+        "source_assembly_seconds": {
+          "lessons": 0.182,
+          "bank": 0.144
+        }
+      },
+      "failures": [
+        {
+          "phase": "API test",
+          "issue": "Test initially expected prerequisites in catalog rather than topic placement.",
+          "status": "resolved; final affected checks passed"
+        },
+        {
+          "phase": "frontend",
+          "issue": "Markdown interpreted multiplication signs as emphasis in two explanations.",
+          "status": "resolved; final affected checks passed"
+        },
+        {
+          "phase": "API scheduling",
+          "issue": "API test began before final review certificates existed; publication gate withheld pending revisions.",
+          "status": "resolved; final affected checks passed"
+        }
+      ],
+      "remaining": [],
+      "files_changed": [
+        "README.md",
+        "backend/app/api/learning_engine.py",
+        "backend/app/modules/learning/curriculum.py",
+        "backend/app/modules/learning/dsa_foundations_content.py",
+        "backend/app/modules/learning/engine.py",
+        "backend/app/modules/learning/publication_manifest.json",
+        "backend/app/modules/leetcode/bank.py",
+        "backend/app/modules/leetcode/foundation_pack.py",
+        "backend/app/modules/leetcode/foundation_programs.py",
+        "backend/app/modules/leetcode/function_programs.py",
+        "backend/app/modules/leetcode/functions_pack.py",
+        "backend/app/modules/leetcode/loop_programs.py",
+        "backend/app/modules/leetcode/loops_pack.py",
+        "backend/app/modules/leetcode/recursion_pack.py",
+        "backend/app/modules/leetcode/recursion_programs.py",
+        "backend/app/modules/leetcode/type_programs.py",
+        "backend/app/modules/leetcode/types_pack.py",
+        "docs/CONTENT_BACKLOG.json",
+        "docs/CONTENT_COVERAGE.json",
+        "docs/DSA_BATCH_01.md",
+        "docs/EXECUTION_PROGRESS.json",
+        "docs/INCOMPLETE_TOPICS.md",
+        "docs/STATUS.md",
+        "docs/VERIFICATION.md",
+        "frontend/src/pages/Learning.tsx",
+        "scripts/checkpoint-content.py",
+        "scripts/review-content.py",
+        "scripts/sync-content-status.py",
+        "scripts/validate-content.py",
+        "tests/test_dsa_foundations.py",
+        "tests/test_foundation_oracles.py"
+      ],
+      "checkpoint": {
+        "created_at": "2026-11-05T23:21:39.708706+05:30",
+        "source_archive": "data\\local\\checkpoints\\dsa-foundations-01-20261105-232139-708706\\source.zip",
+        "database_snapshot": "data\\local\\checkpoints\\dsa-foundations-01-20261105-232139-708706\\database.db"
+      }
+    },
+    {
+      "id": "dsa-complexity-02",
+      "subject": "dsa",
+      "topic_ids": [
+        "roadmap-time-and-space-complexity",
+        "big-o"
+      ],
+      "status": "completed",
+      "checklist": {
+        "inspect_existing": true,
+        "author_missing_lessons": true,
+        "author_missing_practice": true,
+        "validate_educational_structure": true,
+        "verify_five_language_examples": true,
+        "verify_reference_solutions": true,
+        "publish": true,
+        "browser_verify": true,
+        "update_database_counts": true,
+        "recoverable_checkpoint": true
+      },
+      "results": {
+        "new_deep_lessons": 1,
+        "retained_masterclass_units_enhanced": 10,
+        "new_unique_questions": 16,
+        "new_question_counts": {
+          "Easy": 11,
+          "Medium": 2,
+          "Hard": 3
+        },
+        "existing_questions_semantically_reused": 5,
+        "independent_oracle_tests_passed": 3,
+        "human_reviewed": false,
+        "published": {
+          "deep_lessons": 91,
+          "introductions": 26,
+          "canonical_questions": 186,
+          "dsa_topics_at_minimum": 8,
+          "incomplete_topics": 266
+        },
+        "practice_per_topic": {
+          "Easy": 11,
+          "Medium": 5,
+          "Hard": 5
+        },
+        "newly_authored_questions": 6,
+        "existing_inline_tasks_newly_canonical": 10,
+        "five_language_implementations_verified": 55,
+        "review": {
+          "changed_records_passed": 32,
+          "unchanged_certificates_reused": 245,
+          "main_runtime_executions": 75,
+          "corrective_runtime_executions": 5,
+          "all_lessons_current": 91,
+          "all_questions_current": 186
+        },
+        "affected_checks": {
+          "passed": 16,
+          "new_oracles": 3,
+          "new_API": 1,
+          "existing": 12,
+          "skipped": 0
+        },
+        "browser": {
+          "graded_cases_passed": 7,
+          "assessment_percent": 100,
+          "restart_persistence": true,
+          "csharp_example_passed": true,
+          "warnings": 0,
+          "errors": 0
+        },
+        "personal_preservation": {
+          "all_fingerprints_unchanged": true,
+          "integrity": "ok",
+          "foreign_key_issues": 0,
+          "export_valid": true,
+          "export_records": 1639,
+          "export_bytes": 6618965
+        },
+        "frontend": "Existing build reused; no frontend changes",
+        "runtime_notice": "Nonfatal .NET workload verification message; C# compilation and execution passed."
+      },
+      "failures": [
+        {
+          "phase": "pre-review audit",
+          "issue": "Strict gate correctly refuses changed hashes before execution certificates exist. Existing personal publication remains available.",
+          "status": "resolved; matching certificates now exist and strict audit passes"
+        },
+        {
+          "phase": "editorial correction",
+          "issue": "Old halving explanation mixed continuous and floor rounding at the stopping condition.",
+          "status": "corrected and isolated re-review passed"
+        },
+        {
+          "phase": "screenshot",
+          "issue": "Hidden-browser screenshot capture temporarily unavailable.",
+          "status": "captured while briefly presented; restored hidden state"
+        }
+      ],
+      "remaining": [],
+      "files_changed": [
+        "README.md",
+        "backend/app/modules/learning/complexity_content.py",
+        "backend/app/modules/learning/complexity_languages.py",
+        "backend/app/modules/learning/complexity_overview.py",
+        "backend/app/modules/learning/curriculum.py",
+        "backend/app/modules/learning/engine.py",
+        "backend/app/modules/learning/publication_manifest.json",
+        "backend/app/modules/leetcode/bank.py",
+        "backend/app/modules/leetcode/complexity_pack.py",
+        "backend/app/modules/leetcode/complexity_programs.py",
+        "docs/CONTENT_BACKLOG.json",
+        "docs/CONTENT_COVERAGE.json",
+        "docs/DSA_BATCH_02.md",
+        "docs/EXECUTION_PROGRESS.json",
+        "docs/INCOMPLETE_TOPICS.md",
+        "docs/STATUS.md",
+        "docs/VERIFICATION.md",
+        "tests/test_complexity_batch.py"
+      ],
+      "checkpoint": {
+        "created_at": "2026-11-05T23:43:18.029404+05:30",
+        "source_archive": "data\\local\\checkpoints\\dsa-complexity-02-20261105-234318-029404\\source.zip",
+        "database_snapshot": "data\\local\\checkpoints\\dsa-complexity-02-20261105-234318-029404\\database.db"
+      }
+    },
+    {
+      "id": "dsa-strings-03",
+      "subject": "dsa",
+      "topic_ids": [
+        "roadmap-strings"
+      ],
+      "status": "completed",
+      "checklist": {
+        "inspect_existing": true,
+        "author_missing_lessons": true,
+        "author_missing_practice": true,
+        "validate_educational_structure": true,
+        "verify_five_language_examples": true,
+        "verify_reference_solutions": true,
+        "publish": true,
+        "browser_verify": true,
+        "update_database_counts": true,
+        "recoverable_checkpoint": true
+      },
+      "results": {
+        "new_deep_lessons": 2,
+        "new_question_counts": {
+          "Easy": 0,
+          "Medium": 2,
+          "Hard": 3,
+          "total": 5
+        },
+        "existing_string_questions_preserved": 13,
+        "existing_Hard_questions_semantically_shared": 2,
+        "independent_oracle_tests_passed": 2,
+        "human_reviewed": false,
+        "published": {
+          "deep_lessons": 93,
+          "introductions": 26,
+          "canonical_questions": 191,
+          "dsa_topics_at_minimum": 9,
+          "incomplete_topics": 265
+        },
+        "practice_per_topic": {
+          "Easy": 10,
+          "Medium": 5,
+          "Hard": 5
+        },
+        "five_language_implementations_verified": 10,
+        "review": {
+          "main_changed_records": 9,
+          "main_runtime_executions": 15,
+          "targeted_corrective_executions": 21,
+          "all_lessons_current": 93,
+          "all_questions_current": 191
+        },
+        "affected_checks": {
+          "passed": 5,
+          "new_oracles": 2,
+          "new_API": 1,
+          "previous_API_regressions": 2,
+          "skipped": 0,
+          "unique_across_all_three_batches": 29
+        },
+        "browser": {
+          "graded_cases_passed": 7,
+          "xp_first_pass": 25,
+          "restart_source_persistence": true,
+          "restart_current_revision_coding_evidence": true,
+          "source_sha256": "dfd368b4a203e5e694816083712123449913e6353c1fc67d4c70308460dbebce",
+          "shared_practice_attempt_preserved": true,
+          "unit_completion": "0 of 2; no assessment submitted",
+          "c_example_passed": true,
+          "c_compiler_warning_resolved": true,
+          "desktop_width": 1265,
+          "narrow_width": 345,
+          "horizontal_overflow": false,
+          "stage_numbers_wrap": false,
+          "warnings": 0,
+          "errors": 0,
+          "complete_z_table_verified": true
+        },
+        "personal_preservation": {
+          "all_fingerprints_unchanged": true,
+          "integrity": "ok",
+          "foreign_key_issues": 0,
+          "export_valid": true,
+          "export_records": 1661,
+          "export_bytes": 7127454
+        },
+        "frontend": "Two builds passed while correcting observed responsive defects."
+      },
+      "failures": [
+        {
+          "phase": "browser",
+          "issue": "The summary is plain text and displayed an embedded Markdown link literally.",
+          "status": "resolved; re-review/build and final browser checks passed"
+        },
+        {
+          "phase": "C diagnostic",
+          "issue": "A one-line Z loop and following free statements produced a misleading-indentation warning.",
+          "status": "resolved; re-review/build and final browser checks passed"
+        },
+        {
+          "phase": "narrow-screen QA",
+          "issue": "Body min-width 360px exceeded the available 337px content viewport; two-digit stage numbers could shrink onto two lines.",
+          "status": "resolved; re-review/build and final browser checks passed"
+        },
+        {
+          "phase": "question uniqueness",
+          "issue": "The companion originally duplicated the KMP occurrence output on two lines.",
+          "status": "Replaced with complete Z table and verified matches; five-language review and final browser passed."
+        },
+        {
+          "phase": "runtime availability",
+          "issue": "Docker Desktop temporarily paused; final changed hashes were withheld.",
+          "status": "Existing Linux engine resumed; targeted checks passed; prior publication preserved."
+        }
+      ],
+      "remaining": [],
+      "files_changed": [
+        "README.md",
+        "backend/app/modules/learning/curriculum.py",
+        "backend/app/modules/learning/engine.py",
+        "backend/app/modules/learning/publication_manifest.json",
+        "backend/app/modules/learning/string_languages.py",
+        "backend/app/modules/learning/strings_content.py",
+        "backend/app/modules/leetcode/bank.py",
+        "backend/app/modules/leetcode/string_programs.py",
+        "backend/app/modules/leetcode/strings_pack.py",
+        "docs/CONTENT_BACKLOG.json",
+        "docs/CONTENT_COVERAGE.json",
+        "docs/DSA_BATCH_03.md",
+        "docs/EXECUTION_PROGRESS.json",
+        "docs/INCOMPLETE_TOPICS.md",
+        "docs/STATUS.md",
+        "docs/VERIFICATION.md",
+        "frontend/src/styles/app.css",
+        "frontend/src/styles/learning.css",
+        "tests/test_strings_batch.py"
+      ],
+      "checkpoint": {
+        "created_at": "2026-11-06T21:38:58.171985+05:30",
+        "source_archive": "data\\local\\checkpoints\\dsa-strings-03-20261106-213858-171985\\source.zip",
+        "database_snapshot": "data\\local\\checkpoints\\dsa-strings-03-20261106-213858-171985\\database.db"
+      }
+    },
+    {
+      "id": "dsa-hashing-frequency-04",
+      "subject": "dsa",
+      "topic_ids": [
+        "hashing",
+        "roadmap-frequency-counting"
+      ],
+      "status": "completed",
+      "checklist": {
+        "inspect_existing": true,
+        "author_missing_lessons": true,
+        "author_missing_practice": true,
+        "validate_educational_structure": true,
+        "verify_five_language_examples": true,
+        "verify_reference_solutions": true,
+        "publish": true,
+        "browser_verify": true,
+        "update_database_counts": true,
+        "recoverable_checkpoint": true
+      },
+      "results": {
+        "baseline": {
+          "hashing": {
+            "Easy": 3,
+            "Medium": 1,
+            "Hard": 0
+          },
+          "roadmap-frequency-counting": {
+            "Easy": 0,
+            "Medium": 1,
+            "Hard": 0
+          }
+        },
+        "new_deep_lessons": 2,
+        "new_question_counts": {
+          "Easy": 5,
+          "Medium": 6,
+          "Hard": 5,
+          "total": 16,
+          "standalone": 14,
+          "inline": 2
+        },
+        "independent_oracles_passed": 3,
+        "five_faulty_starters_reproduced": true,
+        "authoring_stage": "published",
+        "human_reviewed": false,
+        "published": {
+          "deep_lessons": 95,
+          "introductions": 26,
+          "canonical_questions": 207,
+          "dsa_topics_at_minimum": 11,
+          "incomplete_topics": 263
+        },
+        "practice_per_topic": {
+          "hashing": {
+            "Easy": 8,
+            "Medium": 6,
+            "Hard": 5
+          },
+          "roadmap-frequency-counting": {
+            "Easy": 5,
+            "Medium": 6,
+            "Hard": 5
+          }
+        },
+        "five_language_implementations_verified": 10,
+        "review": {
+          "main_passed_records": 16,
+          "unchanged_certificates_reused": 284,
+          "main_successful_executions": 19,
+          "corrective_executions": 5,
+          "all_lessons_current": 95,
+          "all_questions_current": 207
+        },
+        "affected_checks": {
+          "passed": 9,
+          "oracles": 3,
+          "negative_starter_checks": 5,
+          "API": 1,
+          "skipped": 0,
+          "unique_across_four_batches": 38
+        },
+        "browser": {
+          "faulty_starter_missing_lookup_reproduced": true,
+          "one_line_monaco_repair": true,
+          "graded_cases_passed": 6,
+          "private_cases_withheld": 4,
+          "xp_first_pass": 25,
+          "restart_source_persistence": true,
+          "restart_current_revision_coding_evidence": true,
+          "source_sha256": "a6d0cf077cfbb7ba7dd8a45c1fd0b60b7d63d8cc085527ac7b97d735a13e3bd6",
+          "frequency_example_passed": true,
+          "frequency_trace_advanced": true,
+          "warnings": 0,
+          "errors": 0
+        },
+        "personal_preservation": {
+          "all_fingerprints_unchanged": true,
+          "integrity": "ok",
+          "foreign_key_issues": 0,
+          "export_valid": true,
+          "export_records": 1711,
+          "export_bytes": 7383558
+        },
+        "frontend": "Existing production build reused; no frontend changes"
+      },
+      "failures": [
+        {
+          "phase": "runtime review",
+          "issue": "Python stdin retained the carriage return on a Windows line-ending fixture, indexing outside the dense alphabet.",
+          "status": "Resolved by trimming the separator in the draft Python parser; only the affected lesson/question were rerun and passed."
+        }
+      ],
+      "remaining": [],
+      "files_changed": [
+        "README.md",
+        "backend/app/modules/learning/curriculum.py",
+        "backend/app/modules/learning/engine.py",
+        "backend/app/modules/learning/frequency_content.py",
+        "backend/app/modules/learning/frequency_languages.py",
+        "backend/app/modules/learning/publication_manifest.json",
+        "backend/app/modules/leetcode/bank.py",
+        "backend/app/modules/leetcode/frequency_pack.py",
+        "backend/app/modules/leetcode/frequency_programs.py",
+        "docs/CONTENT_BACKLOG.json",
+        "docs/CONTENT_COVERAGE.json",
+        "docs/DSA_BATCH_04.md",
+        "docs/EXECUTION_PROGRESS.json",
+        "docs/INCOMPLETE_TOPICS.md",
+        "docs/STATUS.md",
+        "docs/VERIFICATION.md",
+        "docs/screenshots/dsa-hashing-frequency-04-academy.jpg",
+        "docs/screenshots/frequency-04-example.jpg",
+        "docs/screenshots/hashing-04-graded.jpg",
+        "tests/test_frequency_batch.py"
+      ],
+      "checkpoint": {
+        "created_at": "2026-11-06T22:08:33.991979+05:30",
+        "source_archive": "data\\local\\checkpoints\\dsa-hashing-frequency-04-20261106-220833-991979\\source.zip",
+        "database_snapshot": "data\\local\\checkpoints\\dsa-hashing-frequency-04-20261106-220833-991979\\database.db"
+      }
+    },
+    {
+      "id": "dsa-prefix-sums-05",
+      "subject": "dsa",
+      "topic_ids": [
+        "prefix-sums"
+      ],
+      "status": "completed",
+      "checklist": {
+        "inspect_existing": true,
+        "author_missing_lessons": true,
+        "author_missing_practice": true,
+        "validate_educational_structure": true,
+        "verify_five_language_examples": true,
+        "verify_reference_solutions": true,
+        "publish": true,
+        "browser_verify": true,
+        "update_database_counts": true,
+        "recoverable_checkpoint": true
+      },
+      "results": {
+        "existing_canonical_question": "range-total",
+        "new_deep_lessons": 1,
+        "new_question_counts": {
+          "Easy": 5,
+          "Medium": 4,
+          "Hard": 5,
+          "total": 14,
+          "standalone": 13,
+          "inline": 1
+        },
+        "independent_oracles_passed": 4,
+        "authoring_stage": "published",
+        "human_reviewed": false,
+        "published": {
+          "deep_lessons": 96,
+          "introductions": 26,
+          "canonical_questions": 221,
+          "dsa_topics_at_minimum": 12,
+          "incomplete_topics": 262
+        },
+        "practice_per_topic": {
+          "Easy": 5,
+          "Medium": 5,
+          "Hard": 5
+        },
+        "five_language_implementations_verified": 5,
+        "review": {
+          "changed_records_passed": 15,
+          "unchanged_certificates_reused": 302,
+          "runtime_executions": 18,
+          "all_lessons_current": 96,
+          "all_questions_current": 221
+        },
+        "affected_checks": {
+          "passed": 5,
+          "independent_oracles": 4,
+          "API": 1,
+          "skipped": 0,
+          "unique_across_five_batches": 43
+        },
+        "browser": {
+          "language": "csharp",
+          "graded_cases_passed": 7,
+          "private_cases_withheld": 5,
+          "coding_first_pass_xp": 25,
+          "assessment_percent": 100,
+          "assessment_first_pass_xp": 40,
+          "restart_source_persistence": true,
+          "restart_verified_unit_completion": true,
+          "source_sha256": "d30e11ab05a0778aae3590e7d45ce02b8a45d4ad5e7ca5e4280e486ed1bc6b59",
+          "warnings": 0,
+          "errors": 0
+        },
+        "personal_preservation": {
+          "all_fingerprints_unchanged": true,
+          "integrity": "ok",
+          "foreign_key_issues": 0,
+          "export_valid": true,
+          "export_records": 1741,
+          "export_bytes": 7496810
+        },
+        "frontend": "Existing production bundle reused; no frontend changes"
+      },
+      "files_changed": [
+        "README.md",
+        "backend/app/modules/learning/curriculum.py",
+        "backend/app/modules/learning/engine.py",
+        "backend/app/modules/learning/prefix_content.py",
+        "backend/app/modules/learning/prefix_languages.py",
+        "backend/app/modules/learning/publication_manifest.json",
+        "backend/app/modules/leetcode/bank.py",
+        "backend/app/modules/leetcode/prefix_pack.py",
+        "backend/app/modules/leetcode/prefix_programs.py",
+        "docs/CONTENT_BACKLOG.json",
+        "docs/CONTENT_COVERAGE.json",
+        "docs/DSA_BATCH_05.md",
+        "docs/EXECUTION_PROGRESS.json",
+        "docs/INCOMPLETE_TOPICS.md",
+        "docs/STATUS.md",
+        "docs/VERIFICATION.md",
+        "docs/screenshots/dsa-prefix-05-academy.jpg",
+        "docs/screenshots/prefix-05-csharp-graded.jpg",
+        "docs/screenshots/prefix-05-persisted.jpg",
+        "tests/test_prefix_batch.py"
+      ],
+      "failures": [
+        {
+          "phase": "test lint",
+          "issue": "The draft oracle test had multiple statements on one line.",
+          "status": "Formatter corrected it; full Ruff checks passed."
+        }
+      ],
+      "remaining": [],
+      "checkpoint": {
+        "created_at": "2026-11-06T22:30:34.004481+05:30",
+        "source_archive": "data\\local\\checkpoints\\dsa-prefix-sums-05-20261106-223034-004481\\source.zip",
+        "database_snapshot": "data\\local\\checkpoints\\dsa-prefix-sums-05-20261106-223034-004481\\database.db"
+      }
+    }
+  ],
+  "next_batch": {
+    "id": "dsa-linear-structures-06",
+    "topic_ids": [
+      "roadmap-linked-lists",
+      "stacks",
+      "queues"
+    ],
+    "strategy": "Retain existing introductions; complete pointer and boundary invariants, five-language programs and distinct judged exercises."
+  }
+}

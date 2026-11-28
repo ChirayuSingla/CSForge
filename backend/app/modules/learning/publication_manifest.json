@@ -1,0 +1,3695 @@
+{
+  "units": {
+    "complexity-cost-model": {
+      "content_hash": "96cbc4ea037fdd632e446abcc500ef7bfaca945f712445aea3d1b119cf5bc363",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:01:49.843285+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "complexity-notations": {
+      "content_hash": "77abc9646008bef0511e34468e95b7317fab582d36fa66c7ecd69a11b0f36437",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:02:12.060009+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "complexity-logarithms": {
+      "content_hash": "db2ebebd2b8dd2aecfb60171e3ba159e4867d4969cf7d12203d96aa15040f177",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:09:13.871837+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "complexity-recursive-space": {
+      "content_hash": "3653097fceb0a50202de450ededdfcb174a0bbefd560f711a76919753fd59b6d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:02:37.131526+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "complexity-recursion-trees": {
+      "content_hash": "0a4bc7f00e4430b092d08d6689e797f9804d8276511c7c6af0434104a647dabd",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:02:54.136364+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "complexity-master-theorem": {
+      "content_hash": "a8bbf91ac262c3775335ef3f7501986c59e3c53fb7e4b8bd19b930ec6efa3e56",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:03:08.956958+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "complexity-substitution": {
+      "content_hash": "cbd1a6b68a479724ed7087a359954accdce7d24f101eb4e485cde94ba341b46a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:03:21.001524+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "complexity-amortized": {
+      "content_hash": "3be979c6a8940cda730535764e3497692e903204f8077dc10162fd404e305559",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:03:32.628225+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "complexity-cases": {
+      "content_hash": "807cbfc01c0673116103ba9a8d35c045a703a40f6907cc0bcbda08b5c7882106",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:03:47.478278+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "complexity-combinatorial-growth": {
+      "content_hash": "2b321162b7d2aba96273eb2d3bac5f59bc73e655e2cb5d014a8c97d086a433c2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:03:59.728790+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "language-c-console": {
+      "content_hash": "508761f5b0f45368edae2e6d0adafabc295f1fde1c5edbe521287da72fd0e4ad",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:58:22.780473+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "language-cpp-console": {
+      "content_hash": "7032be611493e8e5723998ec7a0f68a61ed50c2bbbc393cb21523a711d314c82",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:58:27.581670+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "language-csharp-console": {
+      "content_hash": "bb5fbcd9bc539303f5df614931beb728bf76f8de4f50ca3058aab0f533893813",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:58:36.945022+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "language-python-console": {
+      "content_hash": "6a62b00a263482382b28c487a4da8a68431686bf9ba8231fa7b00b7745ea7439",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:58:39.505617+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "language-java-console": {
+      "content_hash": "49d33080870962fd8d7999a8bb7e8615d41a0618bf0a6c0dcbf8950a15b20526",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:58:43.741951+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "arrays-invariants": {
+      "content_hash": "aaa6150b15706f41e445754869e05ecb916c787f597095bf55c16de096c68046",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:58:46.636269+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "sql-relations": {
+      "content_hash": "ef6da5df2b13fe884279b173109c01c5fc0963657846ecbe7b8b6b497c889d3d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:33:07.665120+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture",
+        "Linked database reference exercises pass against fresh real-engine fixtures"
+      ],
+      "human_reviewed": false
+    },
+    "mongo-documents": {
+      "content_hash": "ab25fede5403d701fe3b7355c6814f7b23f108cd9a899800cc8e012fd6942a29",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:33:32.215102+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture",
+        "Linked database reference exercises pass against fresh real-engine fixtures"
+      ],
+      "human_reviewed": false
+    },
+    "ml-batch-gradient": {
+      "content_hash": "b9bad61f66af51481fd44ce44cd1e71e7546157b25074517cc006838fe8e632d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:58:49.214254+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "ai-breadth-first-planning": {
+      "content_hash": "774cab1823f11a81044663a6ae9d27ba737310adb739d2edbc9a5b5bf85520d8",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:58:52.380747+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "data-location-and-outliers": {
+      "content_hash": "bb4dbe84436804bafad0387b027c10fd5dd82291d22a274c26d51c9de5d5d4d5",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:58:55.396298+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-processes": {
+      "content_hash": "67260b9835268c452d1527c360517f053af1ec6e0382eb7ccdfc0c448cd7b98b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:02.079007+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-cpu-scheduling": {
+      "content_hash": "1d17b6bab956da8e8e55b40550e11cbbfce097d7c7ae54adb5c2c14e016b0cbf",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:04.506970+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-os-interfaces": {
+      "content_hash": "f596c641f0b3199d40adc6423fc7e021247c46a9ed781b85b85417d9a6ab08ae",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:07.036930+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-process-communication": {
+      "content_hash": "45a690e7e02458dde636296adfc671a105c3317174404aecc956184e3dc634ad",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:09.554646+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-synchronization": {
+      "content_hash": "e1e529d31eeaf7e55a2d7bb7bbfa68b1064f0a34ebfbe196fcf5a035423e11db",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:12.025901+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-deadlocks": {
+      "content_hash": "d23b6d170aba1b618bd936debd52b4ba0a61db34737334803c96dca4aa6a8a8e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:14.561732+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-virtual-memory": {
+      "content_hash": "6a23d2a4729e9abcb0c2781e0575f772a229acd38a28f881f9bce9a16cee2fb0",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:17.276743+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-paging-and-segmentation": {
+      "content_hash": "b0f621b628f7809f0bcd725ef6b4afe2ce0e18aadd408656908065dd3882fed4",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:20.181558+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-file-systems": {
+      "content_hash": "995a1686b2787d1c1ba198f59ce9a7ce1ec3d85b3ea04367120d40d3819e1d1d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:22.927829+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-storage-scheduling": {
+      "content_hash": "d6fca9e202320ce912241ee92752ad0e6839fd20a74bcac84e8e1677b649691b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:25.708772+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-concurrent-structures": {
+      "content_hash": "28f71aaef0a2afb7040ced1e50825b0fb1e5ecd28ac6eab967f540a3897aa29a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:28.601342+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-memory-allocation": {
+      "content_hash": "1f387c4d4a4ab2900ce7872ed2908aeddac12cbccd66cd8a5dc69c17ba81e8f9",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:32.991283+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-kernel-architecture": {
+      "content_hash": "e7d71aa8d04a50fe9ff20ffe57441d269b40c6da37fd445a966af1ba48f2f065",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:35.673218+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-multiprocessor-systems": {
+      "content_hash": "9fd1c988a8360a8c5c3a0504221e6c17a17f11ec198a5f2b6c610384643ed715",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:38.572089+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-os-virtualization": {
+      "content_hash": "819837540bdecff29ff4c0304137a3f7023d79e93d0b9b841e9535073fd5cf2d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:41.557909+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-os-systems-diagnosis": {
+      "content_hash": "5ac84634990a4ba0dd47662fd756be98f47e9b68d26219a94e1bd10d3f799632",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:44.515040+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-network-models": {
+      "content_hash": "d5e80dc2589b9de2419cc226ff866438cfc2db030cb9ad3c732350eb8cbb01ad",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:47.670495+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-ip-addressing": {
+      "content_hash": "0f5740f001af27af3b79e27d54adcfc74f623483eda9e227da60d2ac0f916c86",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:50.636589+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-link-layer": {
+      "content_hash": "1029f804a7b0a29b89f948e40759e3d86c5b551f9a506ca9953104a81ef86bf3",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:53.704418+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dns-http": {
+      "content_hash": "8ff9578c6adc4eb4f95a4cfa9463e37a822a65876567e364c4f93a46edc556f1",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:56.669730+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-tcp-udp": {
+      "content_hash": "ba7ca124b03e488bfc1d19ca633d1e14560cb824432eb02130ddb40517e54ef8",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:16:59.572774+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-routing": {
+      "content_hash": "4108eb6143e36c28c2bf9d320392161b27216756b2f6a743ab344dbf0645671f",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:02.294234+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-congestion-control": {
+      "content_hash": "d77bae712c44a5ec6520abe8b82633e46c855e8b3472818c1f6735744301790a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:06.698245+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-network-programming": {
+      "content_hash": "93f65a715cdd6aef44960396a98ee68bcefb110409c8b62b97dbf801b09bcad5",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:09.587703+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-http-evolution": {
+      "content_hash": "b564863dfc24fc02b26249605adf5033ed7502efc6ee86d00a72edfc7325564a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:12.285266+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-network-security": {
+      "content_hash": "9864295b800ffe75a3428936fe2f9b940611d017cdc9758c2fae771156974561",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:14.937345+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-load-balancing": {
+      "content_hash": "ae32590b9bcad7d00c382a69e3be40b1f53ef949bc6bb4b82eebbcb6370685d9",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:17.749671+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-network-measurement": {
+      "content_hash": "3d9eb411ca251f5264ae9ba60f54b5648ec7b291cf60744ec1c640def550e8d0",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:20.510276+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-datacenter-networking": {
+      "content_hash": "ca60d19319a33020e385226b597c06e4d6e9c645f8176fec19fce8f590c0e1e4",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:23.217014+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-transport-internals": {
+      "content_hash": "5276e5f5a9e52d4b59b4e2b8676052a2f731696be89753e56928b2e4eb192634",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:25.920398+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-resilient-protocols": {
+      "content_hash": "2efcc593ff5e63fa638b519ff0c35bee0dfca86ba68cfafeb2fb0f711155b7d5",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:28.775707+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-networks-network-diagnosis": {
+      "content_hash": "70f6031957f4e3be1d6dda07c0a8140187fcff1d552dc34ccdaf70492322b4e0",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T11:17:31.398729+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-relational-modeling": {
+      "content_hash": "1012e0fba1ecdb90023fd59292bf908f12125dff6004dab9567f9bac414c66b3",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T14:12:54.424990+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-sql-joins": {
+      "content_hash": "8ef330426140676b80244f94d64fa0352620f33292897d7c6e640b5f94fd7ace",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T14:13:00.546919+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture",
+        "Linked database reference exercises pass against fresh real-engine fixtures"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-data-modification": {
+      "content_hash": "0a9376782def4b954d8b3596efd799fa77813e663d811a94cb85c637d0bfbd8e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T14:13:08.220373+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture",
+        "Linked database reference exercises pass against fresh real-engine fixtures"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-normalization": {
+      "content_hash": "a3970dc3b5645e1a918b3ac07c787ca3ccb5fabd6d2455de7cc5c29c137feb3a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T14:13:11.398560+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-transactions": {
+      "content_hash": "b60faf5164590a504d3bae5e0a1a94c071e8594635708b90d6deb328ffa2ba7e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T14:13:15.523080+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture",
+        "Linked database reference exercises pass against fresh real-engine fixtures"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-aggregation-and-grouping": {
+      "content_hash": "a302b4403c1707cfacb5abc366b5890610cba23d59bc63a09c79c63845b6e544",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T14:13:20.848656+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture",
+        "Linked database reference exercises pass against fresh real-engine fixtures"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-subqueries-and-ctes": {
+      "content_hash": "79b3e6b4b6df91c7ce125f5b30130e90fc644d40050000d2d18dd273e87f32cb",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T14:13:29.368968+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture",
+        "Linked database reference exercises pass against fresh real-engine fixtures"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-window-functions": {
+      "content_hash": "249eaede15fd040a491b20934f0b3c00aba649d77f1ff007312013fcaf7848f8",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T14:13:33.714711+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture",
+        "Linked database reference exercises pass against fresh real-engine fixtures"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-indexes": {
+      "content_hash": "0a83262eb0c08972d11c85bf5743ae68634692183bc2884eccd7146ba3252b80",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:49:20.366941+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture",
+        "Linked database reference exercises pass against fresh real-engine fixtures"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-query-optimization": {
+      "content_hash": "daedd87a9fba96eeecc1bba6fafa426e7a0388c730319fd78261b5cec967ca99",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:49:23.739892+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-concurrency-control": {
+      "content_hash": "9ce9ee3572bdf28854e3ff295222b50c71f18fe59a2d31c0af01134b1a9f27b4",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:49:29.097486+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-recovery": {
+      "content_hash": "196a7d7d5557d5670ec5aff85af7a853eb04616ac0b8b4469c00e951588a9666",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:49:32.765115+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-distributed-transactions": {
+      "content_hash": "cbe3ec763c7c19f8d239e736748a74e170e26278215aabd81ca631c8708e4917",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:49:36.010544+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-replication-and-sharding": {
+      "content_hash": "6f2fabd4ef3259ced9646748316721ed3a5bd546313b4077a2284b04b8e45d25",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:49:39.932214+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-database-engines": {
+      "content_hash": "ffb92a096a0520627093641a89e062205c367ec76c1fd778dd8a66ab1781d1e1",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:49:44.236300+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-mongodb-engineering": {
+      "content_hash": "eaa4f75e58152dd4d91ad4e4f33c254fa9cca65476738df5000ddba6f2dd9132",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:50:07.920657+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture",
+        "Linked database reference exercises pass against fresh real-engine fixtures"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-dbms-database-operations": {
+      "content_hash": "25ace055ae3962f299bd2eb3db139431cf4a31a7e2c0466b4a532f799fe249c1",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:50:11.772641+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-linear-algebra-for-ml": {
+      "content_hash": "cb543ae79ac1e020a59ac3351f4c7f397ebdbdf34a777317c39009c09ab2c097",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:12:06.104956+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-probability-and-statistics": {
+      "content_hash": "6442f3f3d2bd515c0a4bee75b238c3c542587bcb8d99c68a9feff59424fb4117",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:12:10.179354+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-ml-data-preparation": {
+      "content_hash": "caf16c1f98ec035441bfc05ec3c26f4d067188fc0cd99361d04a1ed3f137c6d7",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:12:15.046487+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-supervised-learning": {
+      "content_hash": "211618afcacd2cea90ed6ddb3c0f648fb72afbd33ef1cce860183f104e89cac8",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:12:21.147538+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-model-evaluation": {
+      "content_hash": "154fa0c01d48619074e74f5614d6c7b695956913696ce24d9bfbba8c6a577c6c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:12:26.529173+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-unsupervised-learning": {
+      "content_hash": "f42ed1e968a3a254b779fcd6afe8c7fb092b5e9a338465e53b313a531ab587cc",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:12:32.199578+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-overfitting": {
+      "content_hash": "5486d00e37dd64a56fcf5bf9ade1bdee2e86c27ab8ca490fd4c17b8457609e79",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:12:40.603722+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-ensemble-learning": {
+      "content_hash": "b360ab3abd97428f60093254e7923b946b37d47ce2bf1430c10b503391a76008",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:12:45.835304+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-deep-learning": {
+      "content_hash": "79a91159e5d4c53173028f62b82e0d1838aaa652feca17152ddec26727fc25ba",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:12:51.527282+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-explainable-ai": {
+      "content_hash": "078ff096e5ec32369bad045a05372ea19d69b60e0ae393dfa2fc12857d895ede",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:12:56.661003+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-ml-experimentation": {
+      "content_hash": "55b89c3a0fce5a3168a4e447d56798ef35de10fe4222cb7049a0c7c0e42e4f65",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:13:02.172582+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-ml-deployment": {
+      "content_hash": "0d70d79c871a245c6d9e8fd3eeb95f13632f2c900fc73b1db35da387b7ac479a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:13:07.738203+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-mlops": {
+      "content_hash": "c11eaa3e10720ea7d45a9488b8666ae3403549578b4e06f0b5c6d2f46bd7d7a1",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:13:16.468672+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-advanced-evaluation": {
+      "content_hash": "05e9a85413fe7e4cb5443fa3a3c13c94a70b73df824c29025c0c3286a60791e6",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:13:24.693482+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-ml-efficient-ml": {
+      "content_hash": "c878b2bef4d6bba7fe460b08a7ea5cfc757e01cf3a602fa5eb731e886c8767be",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:13:32.553643+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "All console implementations match their declared output in isolated language runtimes",
+        "Every embedded task reference passes every visible and private fixture"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-roadmap-programming-fundamentals": {
+      "content_hash": "005e1100b3190cfe943791ae34961aff8fb685e7639b303a310b4cfa57cb217c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:34:35.046273+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-roadmap-variables-and-data-types": {
+      "content_hash": "05a216c759f5d4768633cde62c54cca91d0e193d562e4ad5a3902afbbf93989c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:34:45.228775+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-roadmap-loops-and-conditions": {
+      "content_hash": "87143c1e6caf7cea9b577a81699c1bf487c67c970b288c31ab31e076f05ac0e9",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:34:56.436155+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-roadmap-functions": {
+      "content_hash": "4a55ff20e8e4d02d3571915576f63d44906d5ba94c8fe5880ba26cf323212591",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:35:09.076868+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-recursion": {
+      "content_hash": "3e686f48122c3d7057e4ce814c9c275ea5e5d8866aebeeedabe0888265e9852b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:35:19.919551+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-roadmap-time-and-space-complexity": {
+      "content_hash": "570066d431e4953ee42ba91f2b786bf95542dfa2b1c393e40ebca953687207ef",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:14.407329+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-roadmap-strings": {
+      "content_hash": "aad5e3af80f5a5ac8a4ba63750c206a748fe6686ea394f668686cc9ff8a2713d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:27:23.848001+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-strings-z-and-rolling-hash": {
+      "content_hash": "a5fdd72a383aaab70e49fbe87ad5dbd0d486fe01a9265bd2b60c348ad3303170",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:03:04.697860+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-hashing": {
+      "content_hash": "a54b4d9a551ea66aab7e94367e13e4c5fc64f9f8d5c86020e37a9551352e9990",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:28:30.651386+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-roadmap-frequency-counting": {
+      "content_hash": "0f4190eff9cecf38c0c00d02da7b69442185fd81534d9fcc60b9b2d9639019a1",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:30:33.816233+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    },
+    "chapter-prefix-sums": {
+      "content_hash": "3d5db0f84ff888ca93c498a79fb3b5b136a6a6193147c63dd1c42d1cd4bdecc4",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:52:56.165717+00:00",
+      "checks": [
+        "Schema, topic and practice relationships validated",
+        "Nine distinct explanation dimensions, worked cases, assessment, sources and derivation present",
+        "Every embedded task reference passes every visible and private fixture",
+        "All console implementations match their declared output in isolated language runtimes"
+      ],
+      "human_reviewed": false
+    }
+  },
+  "problems": {
+    "array-total": {
+      "content_hash": "641a4cfaf6b63ea37c0b79e3567f6c856d519788d8beb101c6619b4f90e06404",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:38:48.950359+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "distinct-count": {
+      "content_hash": "80dd8ab1e9d1a4354ecbba0316e093f27772ffacc0b60616331b369d0cca7003",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:38:51.025121+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "range-total": {
+      "content_hash": "4e59ee9b999ff0b749e9f0b4c3edc373bb395eb52e7e67a6364cfef1c11fc545",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:38:53.112013+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "balanced-brackets": {
+      "content_hash": "abccd2dee2ab9a551f5d28e68528417c5250e9e6991e2c337ce7d21eb7251104",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:38:55.517440+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "sorted-position": {
+      "content_hash": "0f121e7249bfc8a85c2e0a0d3a0974fc6d8f51da57d7234f46074f51160a9b13",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:38:57.512047+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "sorted-output": {
+      "content_hash": "7df9d561322ea07966ef22ef04fbbd06664b2ac4e4f2ac1b3c0ef5c991d467d8",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:38:59.553460+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "graph-reach": {
+      "content_hash": "4b792e1adcb48faa4974490fa2ef04d892fcada3030f4e53d33607871b594f18",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:01.606599+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "stair-count": {
+      "content_hash": "78ea8eabdb06c473838e1b4cbad1aabb643dbb58c6e59900f28af351d322d8fc",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:03.748032+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "window-maximum": {
+      "content_hash": "c9988955350b341a1a4bd0de1036f2a0d8dabfc4a2bc7b4a52c1154944b81a80",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:05.859050+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "reverse-words": {
+      "content_hash": "b71d544e68bb01f40e6f5482b817df552cd8f93535475c1fcbc946a1fcc12c9a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:07.798514+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-min-index": {
+      "content_hash": "cdb42f25444769dc098abfa104c6a23e5ec52b722fb935d696f6d97488628375",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:09.727222+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-rotate": {
+      "content_hash": "8cfc32150cb56dbb2f8b4b6ce6f41f7cf4075b4a65a58c54c7bb82ea59d282bf",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:12.234986+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-runs": {
+      "content_hash": "b44504566f005adfe7b8425e0f9605c0458cd95f910fa6a257902f4dcef3c9a1",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:14.722991+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-dedupe": {
+      "content_hash": "286813861ea567277730f86ee15edfb5cd1c1995915619e465b0462399d596ec",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:40:48.689084+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-kadane": {
+      "content_hash": "4edec732697281e580c3589586a1495e5d456647b0305a78ac64599d2a9b3280",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:17.286290+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-product": {
+      "content_hash": "8cee5c2058b2ab8b85d28c4ff7ea0344203fe9efcc0d2b7695da9be9efa36459",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:21.460429+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-zero-matrix": {
+      "content_hash": "ff654ebc37fcdbf3cbe12faef7f44ae37ba37019a8123f4501e456bdd6a5ca0f",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:23.314389+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-intervals": {
+      "content_hash": "9e405e051567a6cd0331d6508463a21f0e259005d43c4b47d1f5dfaba4c54600",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:25.423654+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-three-sum": {
+      "content_hash": "2397e653dda2b235d6ddc285c4eb9b30db3acb311b7b70f625a38902f8020d22",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:40:51.146301+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-rain": {
+      "content_hash": "cdcef345e6586cc3623ba01782978ffeade31e69fe2678ac3e90e7fea407cd25",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:40:52.954627+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-missing": {
+      "content_hash": "e20e41420dd80c93372de2254cbda77cfd480d388d4d7440112604ba004aba05",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:27.403084+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-histogram": {
+      "content_hash": "2cb5bc2adc40fea67710a912a77d83ae98545ac4b3aab47d7dcd1d98ec4484b7",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:29.350793+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-inversions": {
+      "content_hash": "e70d42c956d4faf1ccf7ee71391891942037339a06c24e6f503d7b023bbf2adc",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:31.832497+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "array-window-median": {
+      "content_hash": "0cf25e0a673587ba3df5a76fae704d398bd8e8aedb214914f646ba5b2325651f",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:39:33.856777+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-grains": {
+      "content_hash": "40da406e7becf0109cefaff56cd050874a77ad21882cfba3c556330b107d8c10",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:00.212499+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-collatz-conjecture": {
+      "content_hash": "c12cae0b2363c8a1f6155dd5d835967970b5b7512c8c6da93827622522b7ad94",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:55:56.343599+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-raindrops": {
+      "content_hash": "48167aac887c27065b017dbfc6e1eada324748830a8eeec89ef9de6543d1a0f2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:03.715337+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-darts": {
+      "content_hash": "48d07b0be26a582d381edb0ae879f0fcd1756a226e2db2d86b353c39e24ace6c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:55:58.521316+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-perfect-numbers": {
+      "content_hash": "6da43cbefa8c0bef0ba07665bcfa5f80bd0be55127e112ebc65c82b624df8f6e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:08.729839+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-reverse-string": {
+      "content_hash": "e73f8eeaf52ac27821f46c1b88c713c2e3ad0a543c0d3b1a96052618e0309941",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:10.930763+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-rotational-cipher": {
+      "content_hash": "0628ce99c73ff5ad42b1f8e39e844135362bda6f90a729c4f0ed81e19eb421a8",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:56:00.663412+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-rna-transcription": {
+      "content_hash": "f1859f6a971da40a729fdd72b77943a1d94c5298660324d45ac4b62be3b730af",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:56:02.626891+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-hamming": {
+      "content_hash": "37f035d322e6c3b28ced92c16a54f8c83ea538b38bfdc4285940fbf10ba542e2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:16.683659+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-list-ops": {
+      "content_hash": "c74b3b32bd69fabdf797029d06dbd23ee28cdd88ca8210c69db0362d09b7dae4",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:56:05.169434+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-sum-of-multiples": {
+      "content_hash": "84de5cd74d684f2731cd3a2b654e1b903b3b6d525d0b050d589623b9c3618b44",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:21.189413+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-square-root": {
+      "content_hash": "37751ece4ccece157521d2e7332aeb8523b1633ca841a9116285ee73289c7013",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:22.947071+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-matching-brackets": {
+      "content_hash": "b1fe7a4345ad32b4557d93af4516346e42fb78430da4993c14412fd475b846a4",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:56:07.985125+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-prime-factors": {
+      "content_hash": "b399a51c55ee26f346f28c372f6d9fb542fc0f68b611a0ceb357a5dbd86c31ca",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:27.841410+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-acronym": {
+      "content_hash": "da1d5f96fef12951f63bd7fd85f8ff5fc1f93ce2306679f11504facf2cb77b1e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:56:10.767936+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-series": {
+      "content_hash": "be6e0e27503bddf3865699a8431c0aa2a0037a5eb52d452986930b3cea2ef46d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:33.627811+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-nth-prime": {
+      "content_hash": "f76925b68e93d2cc680e8b3878abbcfb73a22296a5824ff274f79f522e4d6740",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:35.393050+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-roman-numerals": {
+      "content_hash": "a84bb0ab2fbea7bcba9a1fe4834722bab434af2e47110569e003f9077a95c82e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:37.715919+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-word-count": {
+      "content_hash": "16f367452f939017ac7ae9f101a3f41963e433740d9e6ef7429e6f86175ac0f5",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:56:13.603549+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-scrabble-score": {
+      "content_hash": "ab99d74f55816ff3bf8f657a450edf03a3e4e7b7acf07eb330fa345125ee1d6d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:56:16.026876+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-sieve": {
+      "content_hash": "22dc04fc8420e732f3bf8ef84af397c62f6414cca39fd1725e5d444ad18a4f53",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:43.665738+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-all-your-base": {
+      "content_hash": "ad87883d2c1f7f6b3b006a85f0bf2b5e165d1d7d5d3b6402ea4809cbb219ff6c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:46.163398+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-spiral-matrix": {
+      "content_hash": "a39037b9fac403986d6227d04340fdd2fe8599d0b4ccb186d4b097b68734075a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:48.619722+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-variable-length-quantity": {
+      "content_hash": "1a069455952a91f8237d63a305de3dfe0d87da2c9ba95af6935287bf210bc6c8",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:51.206618+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-change": {
+      "content_hash": "cc12c03433a91397dbf039fec45abcaddd5c93bbe15473e4f3c961bed8097439",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:53.626599+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-flower-field": {
+      "content_hash": "8ba78dd844e822af50b6701c79c77238a0678986776c8a6c5f900a78a195bec1",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:56:18.751225+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-largest-series-product": {
+      "content_hash": "06e910411bd0435d25a18db2aabeca66d5b7f34ce7af095494d1e393b1e799e2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T08:44:58.798885+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercism-knapsack": {
+      "content_hash": "7b8a18ace99d89e3eaecdc6a48b84ff069d1019e86ea3e786a21171d9441ef5d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T15:56:21.260952+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-processes-model": {
+      "content_hash": "819212ebee20da30cc7bd3629ce85a8513cf2ca1f08f14f342a4b1716df5dd1f",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:13:52.336477+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-cpu-scheduling-model": {
+      "content_hash": "c7af71eaef5777e440318c1de4768cd8b1dbe2a19582dc57ec1a9a3537fe2373",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:13:53.803391+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-os-interfaces-model": {
+      "content_hash": "afce772265d7c7ac5559ff4d9b8e5bb44fcb7747370e938bf1ea9a24a2abca7c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:13:55.380496+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-process-communication-model": {
+      "content_hash": "8bbfea726b84a1e64844a662954b5b84f1de9cf609f24927a27da8822cc2a988",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:13:57.082003+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-synchronization-model": {
+      "content_hash": "c8b7934b4612df0bc761044f59d52424638766b4901c54f218eeec8f3c15686c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:13:58.623953+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-deadlocks-model": {
+      "content_hash": "179feebe4d555597b8aff2090db6fc1e23b106e2d942bc5a9b3cf1128dae8cb6",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:00.261981+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-virtual-memory-model": {
+      "content_hash": "212f1fe2762eef21147169dc8fa9241559a9f387320cc07d4f3e2cfc57306d7d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:02.005125+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-paging-and-segmentation-model": {
+      "content_hash": "fafcf438cc8cd1128ed02d644819cdb75f0c1e73e5d622015fa53cdd8e32c419",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:04.236047+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-file-systems-model": {
+      "content_hash": "733fc1796abbc5d2c4d99e5320879a34b837a415135e76530ce5c018ca9c7ebe",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:06.299298+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-storage-scheduling-model": {
+      "content_hash": "0425d26157b956de899c3b4ea5dcf59b8caa6f9873af762dc821709a96c2a77d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:09.132614+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-concurrent-structures-model": {
+      "content_hash": "c12968d042bf838897b0e74683186948b724c2324c55d1310ee06d514996faa5",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:11.460425+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-memory-allocation-model": {
+      "content_hash": "5c2901fdc3fb48058884942f2b0343a814ccdd9edf873a9018f204c71a4944cd",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:13.927202+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-kernel-architecture-model": {
+      "content_hash": "39870a519d473ae776dd75c6ac68bb14dcdafebaaa31c16cd1b4457cf08acbbb",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:16.245129+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-multiprocessor-systems-model": {
+      "content_hash": "a5175b685df4c3444b8e4a8950356b23e6b96ba8d5bc8bf56e2c1916b6060693",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:18.754485+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-os-virtualization-model": {
+      "content_hash": "6f126a9ae801e66bf488e75c9c01be3f0de47b4787e634579fcac2f95d277519",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:21.674521+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-os-systems-diagnosis-model": {
+      "content_hash": "5dc7f16a4fc82ee78332cf7b7b2428b889a26a60c38f5da16253a76c172f479c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:26.135046+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-network-models-model": {
+      "content_hash": "ef1ef63383aeeb7c25ae1e83c1a3a8e3c31176b973cf7a07360dc1552545fd0d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:27.899499+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-ip-addressing-model": {
+      "content_hash": "a42d8ea1ad870568a3eb8dae62c1eab50ce9adccb232a00806eab7a15d27d9c5",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:29.899342+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-link-layer-model": {
+      "content_hash": "69446ddb877c0de87d640146266ea0d340e0f44ffbb0c9e6e5670666ee83f01a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:31.839983+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dns-http-model": {
+      "content_hash": "2f2b2fa1fef4094e88b5d238f1f3c5e865ccb3093f717d2f2e3d4fd6e292f05a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:33.662112+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-tcp-udp-model": {
+      "content_hash": "e1afa8f6a22dfdc2de490391b44912eeaf9281e6e33ba8f51432aa65f3acb29d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:35.560410+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-routing-model": {
+      "content_hash": "03900a3729bcd3fbd5b019e2267ea63111fc2ee69313814c1dc598ffdee35f22",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:37.557041+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-congestion-control-model": {
+      "content_hash": "14b267dae8fc81ccde892477641cc8acfb027a59b9657b6f09176a90fd155c6d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:39.530392+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-network-programming-model": {
+      "content_hash": "343d28a961a3c2fde828cae86298af9c2d77c512924fe05d045cfb9c4ad92679",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:41.364521+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-http-evolution-model": {
+      "content_hash": "50a4975421b083a04440e3fed55cd84f2675453163497e91db4ceb8d3c88484b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:43.461217+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-network-security-model": {
+      "content_hash": "1b79b52105c784209a8ee31b098c1b9d731e4bd8acde1a609be664651f5fd50e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:45.483262+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-load-balancing-model": {
+      "content_hash": "615bd7b4a6984be0ba953f9b27388dd5d6ce586e6ef5efc1fc06c55f1d9638f7",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:47.504545+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-network-measurement-model": {
+      "content_hash": "dfc18c5ab819c1380d10299ff71e9b24edc337aa8a09956424ac02b757e17c3c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:49.451119+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-datacenter-networking-model": {
+      "content_hash": "400a10909667079049403569042e7e59be6d40ec14a6a5dc9b74ab1ec3d62b1b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:51.426031+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-transport-internals-model": {
+      "content_hash": "6edb233be1a3d7802afaa362eb02dfbba2ff5f3fd97a75b376e1fe324a2bbca3",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:53.254260+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-resilient-protocols-model": {
+      "content_hash": "4e6c57443db32c3118b24b8206305191a4625366e2e4bbb001a23c57f06ce15b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:55.445768+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-networks-network-diagnosis-model": {
+      "content_hash": "17fb1b72592d17a171ec895ba49dcf315627ef4c9678b42e784e380d88c536fe",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:14:59.224478+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-relational-modeling-model": {
+      "content_hash": "a7838adaf82c7410b1d607e50b113cf39dbdac05d39393eb23fa30b2c5022d08",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:01.156658+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-sql-joins-model": {
+      "content_hash": "85d96f7186da57b5298553d1ba2df22b25ad06b99e209d98af7c73acf5823d00",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:03.132384+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-data-modification-model": {
+      "content_hash": "4a38fc1879d680921d61c7f68ac8fde985454388b6a2f15e06e60760d549bd6c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:05.229108+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-normalization-model": {
+      "content_hash": "04e0ea0aaf05b5b7c54ccfdeb1e8600e07ccde4963a2469e221d865b53f06bb3",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:07.150382+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-transactions-model": {
+      "content_hash": "a7d25efb44af1c841b634b5dbc9042f9155337f2fea5712d0603982f2fbe46cb",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:08.967692+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-aggregation-and-grouping-model": {
+      "content_hash": "e7a17cfaa3f4a1c176f87f979b89f4c9198b924a7e5e71eaf27471973c8f280e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:11.042265+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-subqueries-and-ctes-model": {
+      "content_hash": "8255bcc1b20e77bd8ae1f51a07f95e5bd96a5ab2303f895b0c215e5158fcd2a2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:13.414798+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-window-functions-model": {
+      "content_hash": "80498b79b9d627ef8cda49206b20633178973ed9a4f4e81c02ad6521e430d8aa",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:15.375686+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-indexes-model": {
+      "content_hash": "0a3fdf2fc314d23333ccf51a47c983187ebf6166f599bea144aacec3e79fbfdf",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:17.205581+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-query-optimization-model": {
+      "content_hash": "e1523713c3f4f47c730ee1db108d95a467cb088e223182ae1323932774a76445",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:19.105815+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-concurrency-control-model": {
+      "content_hash": "a6b99a5a52c2d9d55d9c90b3198f0fc2fddecb1703c035da0e184376123825a6",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:21.147212+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-recovery-model": {
+      "content_hash": "174902c66cbfe42dca471bd23fcc7346d2170babe27b91e78c5f684a407b493a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:23.136654+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-distributed-transactions-model": {
+      "content_hash": "2ed4c3589094ec0cc109e0e4b7f42850fd906489fae84d6147122e13d4b266f3",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:24.804074+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-replication-and-sharding-model": {
+      "content_hash": "9a97f2868df7b31b5dbfbe1b7944bc370ecad4bc153491bfc47c92ac8fa6dbb5",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:26.818975+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-database-engines-model": {
+      "content_hash": "42d8a4da460bac7f3541acf128b17215e0f7cae2808d2b6db12a7d5d74021c3f",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:28.821194+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-mongodb-engineering-model": {
+      "content_hash": "ad1293f02bf2715bd68af05274d2a1e5aba5bae89fff3b311d41bdb8dcdc5860",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:32.592642+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-dbms-database-operations-model": {
+      "content_hash": "4921355c5f18de05c5bc515351f3fd7233223b251a8c8f44732979a172f18cdf",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T16:15:34.471459+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-linear-algebra-for-ml-model": {
+      "content_hash": "f4b2ac4bd2b1a9a023252057682901ed6b44ee1e48dd8e1903eb1fc6dd6cbb5d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:27.379154+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-probability-and-statistics-model": {
+      "content_hash": "8ab59dd7be556f5e71010c9a737c88af70795155decccca7aa1f9067319a96ae",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:29.526648+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-ml-data-preparation-model": {
+      "content_hash": "96f6f0d399ccef0dc3e7dffd0e26743a0f01e45c2dabeffa11c7e2f9e92a5c9e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:32.087617+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-supervised-learning-model": {
+      "content_hash": "a6f49029b01799f346b3c14c8c8b7328b14c2892773c4c77803684074fc20560",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:34.492402+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-model-evaluation-model": {
+      "content_hash": "876b9f5c95084a6cee24c0386e4a76f34023a1eaa715affe937513540c072bd3",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:37.286017+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-unsupervised-learning-model": {
+      "content_hash": "932c281a050979c11e8e83ec4167172ddd9a09845bb2f372823265d590d5758b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:39.394789+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-overfitting-model": {
+      "content_hash": "c1fa5014c62a67c50455cbaa96b1b3502f33ee083287df6736f81e79fe68c382",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:41.793798+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-ensemble-learning-model": {
+      "content_hash": "15009915c84877257dc6b10184bdd2cc59c31d181f79ef78b8aa8e96a481e98e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:43.884669+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-deep-learning-model": {
+      "content_hash": "b84b29b09b6c18a767e96d9b84b19745a9207117025f8997a46c2285cb57b786",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:46.405682+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-explainable-ai-model": {
+      "content_hash": "562bc5ea09d442ccc5bc106b6dfabaa46559a4e71a0c4fdb69280fd3016c09c4",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:48.476728+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-ml-experimentation-model": {
+      "content_hash": "9c3e58edf4c5d5c6fb6b1c947c242f7a3d76d33910dcd83deff25986bd5813d9",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:50.988444+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-ml-deployment-model": {
+      "content_hash": "19c24f7385ee102632c1fdc6e0d02eef778302039c37c1d656e9a6647f8361ec",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:53.458707+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-mlops-model": {
+      "content_hash": "a0f7015e745412dc4c750fad1f8e113f9f57858f7b6b0a1c5c19e7b1807c11c7",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:10:56.133700+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-advanced-evaluation-model": {
+      "content_hash": "8915aa9053378d863b662654f6207885435f63b3d453860196598f7339e55553",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:11:00.461630+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-ml-efficient-ml-model": {
+      "content_hash": "d54f04f57de538dc96fe23d930c5e97e866ae9cf022617a5d01398e74b711c6f",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-04T17:11:02.553468+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-duration": {
+      "content_hash": "a5d1da4fc657c7d15fa10032a0a3d07509d5cb42a3a0e4bac3410f9645d35f3e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:48:26.672257+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-interval-contract": {
+      "content_hash": "fa2ec40c0d8f072770b6bbee319f3017102035e46008207f76650de630f747ff",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:48:28.980820+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-range-classifier": {
+      "content_hash": "1d5587a52ec5e6c2ca90486f8b483bf97c13e82c50816bed6fd88892263611b2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:48:31.372594+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-check-digit": {
+      "content_hash": "49c7327bdd99d0a5ad4925d89410a4a8b1a8e88a03dbaf3188c84eaa22855c98",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:48:35.728034+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-rational-rounding": {
+      "content_hash": "ba6bd55a0e0a649a7fc5ac0a52a7bf08faee3df7240b91ae3f8ed3b4a760f326",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:48:38.364200+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-quoted-fields": {
+      "content_hash": "531c2e89acea0dfed8526b6d6c551702fe4664bebeada24633b05d142729f2d2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:48:41.069390+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-bounded-decoding": {
+      "content_hash": "4de4c9f9eec3b126b23f11e01ab2305eb2ab025dabbf1c31f9926555ca3ccbac",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:48:44.177770+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-ordered-ledger": {
+      "content_hash": "d11ce64175689bf8be584413a7cdd2282070c30c9e6ee83f4ff2a1fe2cdfdc75",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:48:46.826067+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-reshape-contract": {
+      "content_hash": "d4421d8a091a2a40ce5c6128c21c90262041ea3b64161117f51df7163b7003f4",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:48:49.271620+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-integer-interpreter": {
+      "content_hash": "5cb3073f5e21da085c2748de58b111d56568a4ee0b49b1bd9c4a0b08e7802185",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:22:00.942895+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-bounded-machine": {
+      "content_hash": "a50a87a6c6ff25cc18af3a522dd29c8116e6d261aa72976a19e94009d7ffca17",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:48:54.718982+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-compressed-character": {
+      "content_hash": "f73ca6c0348978e57c6395e0ed1f43764ca2c30364bbecf821297cfbdb9cea55",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:22:03.847086+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-nested-state": {
+      "content_hash": "96d3546378309af9c8b97c7426b5d6c9eae1171a58924cbb2de50d71ab2a3b4b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:49:00.192544+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-dataflow": {
+      "content_hash": "669f57f18f58852364bfafcc965445b8449f35abbb1c560f0671617df2e69fda",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:49:03.003595+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-roadmap-programming-fundamentals-model": {
+      "content_hash": "51e5beb76966c2e7f3fc83be1a0f37466978e3b4f87a865e009bc404c5ea8e2c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:04:13.711044+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-roadmap-variables-and-data-types-model": {
+      "content_hash": "f9ceb81edd45264cfcd5ed8dc6816d019f8a93505e455df6902fbd5e20e66521",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:49:03.055291+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-roadmap-loops-and-conditions-model": {
+      "content_hash": "9fe63824555fd196eea5fad57f600477d158a322f737153e305b0bff3bb9f49a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:49:03.080332+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-roadmap-functions-model": {
+      "content_hash": "988cff09caaabc0a43ee1f37c145d01594a3d72da7746ca91e241d6ced703ad1",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T16:49:03.104703+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-recursion-model": {
+      "content_hash": "df07d3112de6be4f1b58ff5516dbedcbc95db49a784eef3e135927a81dcb3e22",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:04:13.725212+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-signed-pattern": {
+      "content_hash": "97ff7e1d872bd2250c08dcbeb9640ab5ee28fc9076a8d1a5f096eaaf2239d51a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:03:40.890896+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-little-endian": {
+      "content_hash": "c693c3401a04a905f9c60296e95a70d43dff048b033c2164b093100262c11b78",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:03:43.573565+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-fixed-money": {
+      "content_hash": "47d19fbb1bcb5e88028cf37c8063c46d77a8b937ab3a759666fb62f42644fa19",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:03:45.962298+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-min-width": {
+      "content_hash": "8679e130a15376001f733b793c29f87d705e15adcb8ccefe6ebc9327e0a4dffb",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:03:48.388132+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-checked-add": {
+      "content_hash": "1ee93e4c4b8e3ad4d974a3489b6bc59588c0ee82bb13e247e0f1a72c40caa824",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:03:50.884424+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-tagged-values": {
+      "content_hash": "1de8878916800dab6e9c9cb9ef670526f13507ba80429db2bb3c28bb26d0f28b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:03:52.800462+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-negative-base": {
+      "content_hash": "6a5da2e4ce0747af79c8c857f8d3a9fb04d1400b9c95d9909f6b76add703e14c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:03:55.483939+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-layout": {
+      "content_hash": "c004e39bd35428d0fc1de2fdf6054dc13d6aeace8cd706da547138586ef13892",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:03:59.608544+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-binary32-round": {
+      "content_hash": "7c0f02fbe2ba380313460f925a9937d9643b70d2c979c01ec3d73aec8b6a0c80",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:04:02.620734+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-constrained-rank": {
+      "content_hash": "ae35d1651f06e73ce05d8b634d50044e024152f42411f83cbabd45dfb8e1afe2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:04:05.472968+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-carry-count": {
+      "content_hash": "ebd8a6704612e794ae429b9f5c3868e74f2435e981c11fd5a031cd41e0545f11",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:04:08.084232+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-lexical-runtime": {
+      "content_hash": "e8388d37369784296233ab116ce8a5027552214387e2d03ddf4a126db1a5d75a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:04:10.780222+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-types-exact-float-sum": {
+      "content_hash": "7afbc1a066f2a3784e07eb7fc994397b434a89cc4534dcbc7538fc9727eb4256",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:04:13.694208+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-composition": {
+      "content_hash": "ce27ebb066ef2600e8feb571de5089c4cdf2118eb9e5ef8903f0016cd3ebae9b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:14:28.370822+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-copy-update": {
+      "content_hash": "3467f3bb590e711bbe70584ec352210fccdb492ec60f82234a7cff266456e5b9",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:14:30.603287+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-fold-direction": {
+      "content_hash": "9e876a5384263309657cbda160bbcf859e10379b3f72a0bb077334581c483173",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:14:32.540211+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-predicate": {
+      "content_hash": "8a9acecd935ce57920eb47cf628b3f3d18583dceca5af0a3957636e04b7e52dd",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:14:34.832276+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-binding": {
+      "content_hash": "49e4f9103790c7ce14c1deaa429bd26d8657dd724149357958d6423f3919960c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:14:37.682328+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-call-multiplicity": {
+      "content_hash": "7991cd636af710c2af575a286fccc5b5e4dfee4f5003fb05f9e7d3c7c3abae3e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:16.780126+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-overloads": {
+      "content_hash": "c70209149ef4e5b3cb3aaa48cf3782efbb296185889fd58b4629038e738b694b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:14:42.030376+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-memo-cache": {
+      "content_hash": "a8c08abfb60e412b67aaba03e9af8f5f06ac0c5da3643a9b8279979a93d21ceb",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:19.970268+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-short-circuit": {
+      "content_hash": "e3de4575d142d0a42c0ea1f3d2eb03bb85be1b0d0aac8772bf9c9a1a9eec7b98",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:22.863831+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-affine-iteration": {
+      "content_hash": "b30875e99703bada63fd91682e45780bcb50b5411e38bfd34ab04224a04cd48d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:14:49.648065+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-functions-capture-substitution": {
+      "content_hash": "78532046210cd0508d3b34f6b5f969d20a75a199c156cfb0c87a3a38c88d4cb0",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:14:52.070422+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-loops-simultaneous": {
+      "content_hash": "0b11e8e8bb251ec25994cd9f9086a5764b8f4b9b573076576bfc716a7c17daed",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:24:09.017658+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-loops-floor-count": {
+      "content_hash": "cc5e9ce129f7d290f7b1aceab524ecc86524fd39552b11a7d899c8e26aafc2c4",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:25.523782+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-loops-disjoint-bits": {
+      "content_hash": "2ea10b04ec6f707d27fdb4f5d422a813dfe8f0c1de1acc2ba1fcffb83bccf4f4",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:28.776954+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-loops-arrow-repair": {
+      "content_hash": "df4df57297fca247b62875a8c997dee0db6019a53906045669e289a1c3449271",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:24:21.303300+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-recursion-call-frames": {
+      "content_hash": "938d39b571705039605dd65aa6a45140c2df4630a9385fd14603f554f09158af",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:24:24.359089+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-recursion-split-depths": {
+      "content_hash": "e4bbf756381173c1964c4c6aa8ea0ef46c61ecc291301408c19fc2270dcb294b",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:24:27.379393+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-recursion-nested-depth": {
+      "content_hash": "19ada853a0ffd241d36b3921fec02278c78f8c29cce6501eb7ce5350e9dc7ca2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:24:30.341253+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-recursion-hanoi": {
+      "content_hash": "5b3768e6206c0b9e02a223ca427665b6b9324232d134a585b0d7f9a0ce3603af",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:24:32.614621+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-recursion-obstacle-paths": {
+      "content_hash": "35158de706d6fe7793bd8b7980686cb8be26add79e70d72e4400741c97a0f3e2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:24:35.525227+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-recursion-unique-subsets": {
+      "content_hash": "9ec3fd338f129eaf81782fc02ae0392d2fcf243140a308a94d812f977a534395",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:24:38.002856+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-recursion-parentheses": {
+      "content_hash": "47dd38d6e54d32339250564956ceaa14d6bf35496a8ef4112ebe3721b7b5fac7",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T17:24:40.480685+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-complexity-harmonic-work": {
+      "content_hash": "f266492b81867a1139a0ce48843c916838d2cf8a22dfa5b75b29b762191bcc24",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:31.351714+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-complexity-alias-memory": {
+      "content_hash": "70e5813c1f3907b85ecd516f420482150d2e2ef3c37acc82300d8178fb12bb3e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:33.572896+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-complexity-merge-distribution": {
+      "content_hash": "364f5875ba454611405f16493402b190f52820cf5b40bc2557cca372f28f3377",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:36.487912+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-complexity-expression-peak": {
+      "content_hash": "d732e2a8b7545aa21c5c8af2baf5de6654723c9133e790fde279adbf0817e95d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:38.668184+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-complexity-stable-quick-work": {
+      "content_hash": "487c3b2d08c5260faa611f164970f49b5e2d2a878fa60359516a33dea5adfc18",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.493196+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-complexity-cost-model-sum-and-count": {
+      "content_hash": "e8f60799511c18329dc894cd9d40707afb07f3b320a668fa53da81b643d72867",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.516351+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-complexity-notations-dominant-count": {
+      "content_hash": "d60e4c95727e59a2a3daa694ccb6f988ac27bfcdb686cf1184a77af28c5238d0",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.544427+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-complexity-logarithms-complexity-logarithms-code": {
+      "content_hash": "c777b376544318cf36160a179a8f4da1e62f32437b9f87e9259b046703ba1a4e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:09:13.888197+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-complexity-recursive-space-complexity-recursive-space-code": {
+      "content_hash": "4e02ea9636f86b60e3e2fb488b8410088bf1e502657bb88b1a787e729d7de063",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.591534+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-complexity-recursion-trees-complexity-recursion-trees-code": {
+      "content_hash": "d3875984f05a22010801a91568fdb518c286de0bd89666cba59765d65ea16ad7",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.607157+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-complexity-master-theorem-complexity-master-theorem-code": {
+      "content_hash": "f4ef3f5872a0a56f210f5c96d99c6cb58d61833fc50b383bc9310042baf9a29f",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.623860+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-complexity-substitution-complexity-substitution-code": {
+      "content_hash": "08dcc119eb1f4d1fb7bbfc6e0c8f03797590d18f06460fb4b74a50f5be479fa2",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.644438+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-complexity-amortized-complexity-amortized-code": {
+      "content_hash": "b632d4e85682d43d010d049bd1397f7d4d1443b0a8af00639fac866e1e381672",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.660775+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-complexity-cases-first-match-count": {
+      "content_hash": "2750631da2bfa18184fc1fe6b0a6e850b66fb4859762be28a384e8e37078bb7e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.673070+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-complexity-combinatorial-growth-enumerate-bit-tests": {
+      "content_hash": "95a82b68d596493e3e622f9b2fc6cafc86001a3db27284ee7825967ae57bb763",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.696277+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-roadmap-time-and-space-complexity-insertion-count": {
+      "content_hash": "b3dce9daee167457b3a56bab419b378d27cf103e829f1740fd186b0360277cb9",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:04:41.712897+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-strings-distinct-substrings": {
+      "content_hash": "1dabb22397858d363a148eba64101cea6de527345cbbc0711795433c35385d44",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:22:08.971420+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-strings-minimum-rotation": {
+      "content_hash": "fc925d25bf8b60f76a84ee5692a782de38fc9abcc416bf14f6253649f6765aa7",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:22:11.438563+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-strings-palindrome-coverage": {
+      "content_hash": "2a50155eac125b4fbfbf23a7e2669aa44bd5f01ab2fe15114caa1bc83b119881",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:22:14.229226+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-roadmap-strings-model": {
+      "content_hash": "fe3bc2ef2e4a9a30c9f9b7a20613eda1ff32bfaab875af091fcb60a9e9a4cfae",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-05T18:27:36.078850+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-strings-z-and-rolling-hash-model": {
+      "content_hash": "9c26804690a61e00d6e990164757261795e1bb057699186424fda46ede5569ed",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:03:04.723709+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-first-unique": {
+      "content_hash": "4419ec500ac4500e99bb2897afc76b4ef6020c4affee2c36bf8cc95b8620fc04",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:28:38.466841+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-inventory": {
+      "content_hash": "298468fb701ea59fa7005c8baa69ba4c95d38d9d976ca0390b7f47e662d534de",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:28:42.317070+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-histogram": {
+      "content_hash": "84b3d70785b368009a6b88df5095581881bb6e4c952ae612938e520dbe522ed7",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:28:49.638490+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-transition": {
+      "content_hash": "a13f8b0fcdef203aba54edc22147ff4df5c909f65d618ba2d2c3ce12a720211d",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:28:53.508339+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-disjoint-pairs": {
+      "content_hash": "ff1f6431adc19aca38a985ec9c567031440a29918f8804493bd8bcb6fc5d9666",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:28:58.030668+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-anagram-groups": {
+      "content_hash": "7235cdc98dd4a6c7678662add9c090736f051b340186d910d39eb24423339d14",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:29:02.370273+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-equal-prefix": {
+      "content_hash": "51aec58990afb35e3437d07ceddaa71baa82fbb53913f9006371ce43f667c12f",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:29:07.330026+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-cross-loads": {
+      "content_hash": "179ca64f3bad9b428a076152e6a5b77c9e61fd3fe0c9abdd6f10911eeeb997ef",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:29:11.452099+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-one-odd": {
+      "content_hash": "fe2a1fdcf94f3d05e959a0694d7588fa54ccd8b65e80873a786eee78f61d1cdc",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:29:15.856205+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-extrema": {
+      "content_hash": "33e70e5fe00cbe6891d45d9af1068ffc0682a9d31591d2341840507b2c05afdb",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:29:22.300164+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-offline-pairs": {
+      "content_hash": "935494ec3f330911546354dd06fa62698f3802f8b12f035c2b6bd8c7946f095a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:29:26.359543+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-subtree-modes": {
+      "content_hash": "adee173153a8f1e1d4c6cff98283cb2b083b06457119e97e130cc52924a309e1",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:29:30.542182+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-bounded-distinct": {
+      "content_hash": "f3fb43d22aecf9185324137b9c82b86a16cb2377d1dbe09e66d9c40c7e3876af",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:29:34.924371+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-frequency-persistent-bags": {
+      "content_hash": "9928cf340ea6d47f4dda46fad108a3e026c8f736c9268f3d668c5e513e6b5e53",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:29:38.876766+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-hashing-model": {
+      "content_hash": "a9539e4b9eccbbf1b627c426732b777d31936239558b15218f9f1a0ff0f48d6a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:29:38.908671+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-roadmap-frequency-counting-model": {
+      "content_hash": "4bc39f003785a91fea448d95100fc8967adce0e6debd2bb94f77019a0e79d8aa",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:30:33.833343+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-lead-changes": {
+      "content_hash": "478fec9455cb154ec9b03fc6b00e2976ff60f2884f02356a3f1417fbdefa268a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:52:58.067962+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-equilibrium": {
+      "content_hash": "5098fc1281e9065167b8d85daa6ce593c442401368be52ca94fc3e093a165a0c",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:00.161329+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-invert": {
+      "content_hash": "adccc2d14a235a286b0752f2ff0ffb9b5c0356a7c7df03af667f0e04dd599143",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:01.863346+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-boundary-threshold": {
+      "content_hash": "943db18bcf17d78734b5360bfd418981ec025d8478fd348f6754fba56bf04a19",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:04.472452+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-best-burst": {
+      "content_hash": "c4000b48c51bd959d8404ce49736691fc43b9bc069124d355332782a783c00b9",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:06.811219+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-signed-target-count": {
+      "content_hash": "20aee1d24022bcdb17109fa90d25a5b2bc7527855a72f8cfad80b36e7422e66e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:08.997149+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-budget-square": {
+      "content_hash": "614d8aeaa7bc292caafb5b0c28fe440a1a966c6fac19338f8e81f3d852a75f1a",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:11.256603+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-diamond-total": {
+      "content_hash": "6de47b6c743e05c2a157bf5ceb844f5529046f454030b09f69e78502056324c8",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:13.527916+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-bounded-sum-count": {
+      "content_hash": "3644a38f8b80d927b4e7d6e64e106479a7f984e9945c3cf5fe94cf7259b6dd28",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:16.262486+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-shortest-threshold": {
+      "content_hash": "d7088bed4fbc09accebfbb919995a4d8135a6a535b8fe6f453076b787ebbbe0e",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:21.142487+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-best-rectangle-limit": {
+      "content_hash": "b9ec6937ebf0c09c5eae12f77399edc1addd1d7674d45be72ad8ebcdeb992421",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:23.938468+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-sparse-rectangle-cover": {
+      "content_hash": "f4c6d69604007d7d999cd4747cd3216d3d63ee1a19a33189fdd055f6ad538595",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:26.249301+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "foundation-prefix-persistent-difference": {
+      "content_hash": "92e8d72c70f23c75b8783546ae86db76676b2baf54e213bead4ad2aac258f173",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:28.506796+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    },
+    "exercise-prefix-sums-model": {
+      "content_hash": "16207a5245eff48080f9be90c267a2cf62db7cd85f22a81beb4c3fad3be717e6",
+      "review_version": "csforge-review-1",
+      "passed": true,
+      "reviewed_at": "2026-11-06T16:53:28.531717+00:00",
+      "checks": [
+        "Statement, contract, constraints, distinct fixtures, hints, source and semantic topic links validated",
+        "Reference solution passes every visible and private fixture in isolated Python runtime"
+      ],
+      "human_reviewed": false
+    }
+  }
+}

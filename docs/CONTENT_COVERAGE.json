@@ -1,0 +1,4730 @@
+{
+  "status": "partial-content",
+  "academic_subjects": 13,
+  "language_academies": 5,
+  "modules": 80,
+  "topics": 348,
+  "deep_units": 96,
+  "reviewed_units": 96,
+  "reviewed_problems": 221,
+  "coding_problems": 221,
+  "database_exercises": 27,
+  "structural_validation": "passed",
+  "runtime_verification": "Use the real-runtime pytest suites; this structural audit does not execute examples.",
+  "repeated_question_prompts": {},
+  "rows": [
+    {
+      "topic_id": "roadmap-programming-fundamentals",
+      "title": "Programming fundamentals",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-roadmap-programming-fundamentals"
+      ],
+      "problems": {
+        "Easy": 5,
+        "Medium": 5,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "roadmap-variables-and-data-types",
+      "title": "Variables and data types",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-roadmap-variables-and-data-types"
+      ],
+      "problems": {
+        "Easy": 5,
+        "Medium": 5,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "roadmap-loops-and-conditions",
+      "title": "Loops and conditions",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-roadmap-loops-and-conditions"
+      ],
+      "problems": {
+        "Easy": 8,
+        "Medium": 5,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "roadmap-functions",
+      "title": "Functions",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-roadmap-functions"
+      ],
+      "problems": {
+        "Easy": 5,
+        "Medium": 5,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "recursion",
+      "title": "Recursion",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-recursion"
+      ],
+      "problems": {
+        "Easy": 5,
+        "Medium": 5,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "roadmap-time-and-space-complexity",
+      "title": "Time and space complexity",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-roadmap-time-and-space-complexity"
+      ],
+      "problems": {
+        "Easy": 11,
+        "Medium": 5,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "big-o",
+      "title": "Big-O notation",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "complexity-cost-model",
+        "complexity-notations",
+        "complexity-logarithms",
+        "complexity-recursive-space",
+        "complexity-recursion-trees",
+        "complexity-master-theorem",
+        "complexity-substitution",
+        "complexity-amortized",
+        "complexity-cases",
+        "complexity-combinatorial-growth"
+      ],
+      "problems": {
+        "Easy": 11,
+        "Medium": 5,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "arrays",
+      "title": "Arrays",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "arrays-invariants"
+      ],
+      "problems": {
+        "Easy": 8,
+        "Medium": 8,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "roadmap-strings",
+      "title": "Strings",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-roadmap-strings",
+        "chapter-strings-z-and-rolling-hash"
+      ],
+      "problems": {
+        "Easy": 10,
+        "Medium": 5,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "hashing",
+      "title": "Hashing",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-hashing"
+      ],
+      "problems": {
+        "Easy": 8,
+        "Medium": 6,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "roadmap-frequency-counting",
+      "title": "Frequency counting",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-roadmap-frequency-counting"
+      ],
+      "problems": {
+        "Easy": 5,
+        "Medium": 6,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "prefix-sums",
+      "title": "Prefix sums",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-prefix-sums"
+      ],
+      "problems": {
+        "Easy": 5,
+        "Medium": 5,
+        "Hard": 5
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "roadmap-linked-lists",
+      "title": "Linked lists",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "stacks",
+      "title": "Stacks",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 2,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "queues",
+      "title": "Queues",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-deques",
+      "title": "Deques",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-linear-search",
+      "title": "Linear search",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "binary-search",
+      "title": "Binary search",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-bubble-sort",
+      "title": "Bubble sort",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-selection-sort",
+      "title": "Selection sort",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-insertion-sort",
+      "title": "Insertion sort",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "merge-sort",
+      "title": "Merge sort",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-quick-sort",
+      "title": "Quick sort",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-advanced-searching-patterns",
+      "title": "Advanced searching patterns",
+      "subject_id": "dsa",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-binary-trees",
+      "title": "Binary trees",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-binary-search-trees",
+      "title": "Binary search trees",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-tree-traversal",
+      "title": "Tree traversal",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-heaps",
+      "title": "Heaps",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-priority-queues",
+      "title": "Priority queues",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-tries",
+      "title": "Tries",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-graph-representations",
+      "title": "Graph representations",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "bfs",
+      "title": "BFS",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-dfs",
+      "title": "DFS",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-topological-sorting",
+      "title": "Topological sorting",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-shortest-paths",
+      "title": "Shortest paths",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-minimum-spanning-trees",
+      "title": "Minimum spanning trees",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-union-find",
+      "title": "Union-Find",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-greedy-algorithms",
+      "title": "Greedy algorithms",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-backtracking",
+      "title": "Backtracking",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dynamic-programming",
+      "title": "Dynamic programming",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 3,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-bit-manipulation",
+      "title": "Bit manipulation",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 1,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-advanced-graph-algorithms",
+      "title": "Advanced graph algorithms",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-two-pointers",
+      "title": "Two pointers",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 1,
+        "Medium": 1,
+        "Hard": 1
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "sliding-window",
+      "title": "Sliding window",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 1,
+        "Medium": 2,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-fast-and-slow-pointers",
+      "title": "Fast and slow pointers",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-monotonic-stack",
+      "title": "Monotonic stack",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-binary-search-on-answer",
+      "title": "Binary search on answer",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-divide-and-conquer",
+      "title": "Divide and conquer",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-prefix-sum-patterns",
+      "title": "Prefix sum patterns",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "roadmap-dp-patterns",
+      "title": "DP patterns",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 2,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-mathematical-foundations",
+      "title": "Mathematical foundations",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 5,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-number-theory",
+      "title": "Number theory",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 2,
+        "Medium": 3,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-modular-arithmetic",
+      "title": "Modular arithmetic",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 1,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-combinatorics",
+      "title": "Combinatorics",
+      "subject_id": "dsa",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-balanced-trees",
+      "title": "Balanced trees",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-monotonic-stacks",
+      "title": "Monotonic stacks",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-coordinate-compression",
+      "title": "Coordinate compression",
+      "subject_id": "dsa",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-strongly-connected-components",
+      "title": "Strongly connected components",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-bridges-and-articulation-points",
+      "title": "Bridges and articulation points",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-advanced-graph-techniques",
+      "title": "Advanced graph techniques",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-fenwick-trees",
+      "title": "Fenwick trees",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-segment-trees",
+      "title": "Segment trees",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "dsa-sparse-tables",
+      "title": "Sparse tables",
+      "subject_id": "dsa",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "processes",
+      "title": "Processes and threads",
+      "subject_id": "os",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-processes"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-cpu-scheduling",
+      "title": "CPU scheduling",
+      "subject_id": "os",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-os-cpu-scheduling"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-os-interfaces",
+      "title": "OS interfaces",
+      "subject_id": "os",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-os-os-interfaces"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-process-communication",
+      "title": "Process communication",
+      "subject_id": "os",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-os-process-communication"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-synchronization",
+      "title": "Synchronization",
+      "subject_id": "os",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-os-synchronization"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "deadlocks",
+      "title": "Deadlocks",
+      "subject_id": "os",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-deadlocks"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-virtual-memory",
+      "title": "Virtual memory",
+      "subject_id": "os",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-os-virtual-memory"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-paging-and-segmentation",
+      "title": "Paging and segmentation",
+      "subject_id": "os",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-os-paging-and-segmentation"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-file-systems",
+      "title": "File systems",
+      "subject_id": "os",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-os-file-systems"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-storage-scheduling",
+      "title": "Storage scheduling",
+      "subject_id": "os",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-os-storage-scheduling"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-concurrent-structures",
+      "title": "Concurrent structures",
+      "subject_id": "os",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-os-concurrent-structures"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-memory-allocation",
+      "title": "Memory allocation",
+      "subject_id": "os",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-os-memory-allocation"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-kernel-architecture",
+      "title": "Kernel architecture",
+      "subject_id": "os",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-os-kernel-architecture"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-multiprocessor-systems",
+      "title": "Multiprocessor systems",
+      "subject_id": "os",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-os-multiprocessor-systems"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-os-virtualization",
+      "title": "OS virtualization",
+      "subject_id": "os",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-os-os-virtualization"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "os-systems-diagnosis",
+      "title": "Systems diagnosis",
+      "subject_id": "os",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-os-systems-diagnosis"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-relational-modeling",
+      "title": "Relational modeling",
+      "subject_id": "dbms",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-dbms-relational-modeling"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-sql-queries",
+      "title": "SQL queries",
+      "subject_id": "dbms",
+      "tier": "beginner",
+      "deep_units": [
+        "sql-relations"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "sql-joins",
+      "title": "SQL joins",
+      "subject_id": "dbms",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-sql-joins"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-data-modification",
+      "title": "Data modification",
+      "subject_id": "dbms",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-dbms-data-modification"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-normalization",
+      "title": "Normalization",
+      "subject_id": "dbms",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-dbms-normalization"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "transactions",
+      "title": "Transactions and ACID",
+      "subject_id": "dbms",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-transactions"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-aggregation-and-grouping",
+      "title": "Aggregation and grouping",
+      "subject_id": "dbms",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-dbms-aggregation-and-grouping"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-subqueries-and-ctes",
+      "title": "Subqueries and CTEs",
+      "subject_id": "dbms",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-dbms-subqueries-and-ctes"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-window-functions",
+      "title": "Window functions",
+      "subject_id": "dbms",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-dbms-window-functions"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-indexes",
+      "title": "Indexes",
+      "subject_id": "dbms",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-dbms-indexes"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-query-optimization",
+      "title": "Query optimization",
+      "subject_id": "dbms",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-dbms-query-optimization"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-concurrency-control",
+      "title": "Concurrency control",
+      "subject_id": "dbms",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-dbms-concurrency-control"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-recovery",
+      "title": "Recovery",
+      "subject_id": "dbms",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-dbms-recovery"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-nosql-modeling",
+      "title": "NoSQL modeling",
+      "subject_id": "dbms",
+      "tier": "advanced",
+      "deep_units": [
+        "mongo-documents"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-distributed-transactions",
+      "title": "Distributed transactions",
+      "subject_id": "dbms",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-dbms-distributed-transactions"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-replication-and-sharding",
+      "title": "Replication and sharding",
+      "subject_id": "dbms",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-dbms-replication-and-sharding"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-database-engines",
+      "title": "Database engines",
+      "subject_id": "dbms",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-dbms-database-engines"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-mongodb-engineering",
+      "title": "MongoDB engineering",
+      "subject_id": "dbms",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-dbms-mongodb-engineering"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dbms-database-operations",
+      "title": "Database operations",
+      "subject_id": "dbms",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-dbms-database-operations"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-network-models",
+      "title": "Network models",
+      "subject_id": "networks",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-networks-network-models"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-ip-addressing",
+      "title": "IP addressing",
+      "subject_id": "networks",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-networks-ip-addressing"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-link-layer",
+      "title": "Link layer",
+      "subject_id": "networks",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-networks-link-layer"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "dns-http",
+      "title": "DNS and HTTP",
+      "subject_id": "networks",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-dns-http"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "tcp-udp",
+      "title": "TCP and UDP",
+      "subject_id": "networks",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-tcp-udp"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-routing",
+      "title": "Routing",
+      "subject_id": "networks",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-networks-routing"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-congestion-control",
+      "title": "Congestion control",
+      "subject_id": "networks",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-networks-congestion-control"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-network-programming",
+      "title": "Network programming",
+      "subject_id": "networks",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-networks-network-programming"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-http-evolution",
+      "title": "HTTP evolution",
+      "subject_id": "networks",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-networks-http-evolution"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-network-security",
+      "title": "Network security",
+      "subject_id": "networks",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-networks-network-security"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-load-balancing",
+      "title": "Load balancing",
+      "subject_id": "networks",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-networks-load-balancing"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-network-measurement",
+      "title": "Network measurement",
+      "subject_id": "networks",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-networks-network-measurement"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-datacenter-networking",
+      "title": "Datacenter networking",
+      "subject_id": "networks",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-networks-datacenter-networking"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-transport-internals",
+      "title": "Transport internals",
+      "subject_id": "networks",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-networks-transport-internals"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-resilient-protocols",
+      "title": "Resilient protocols",
+      "subject_id": "networks",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-networks-resilient-protocols"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "networks-network-diagnosis",
+      "title": "Network diagnosis",
+      "subject_id": "networks",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-networks-network-diagnosis"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "oop-classes-and-objects",
+      "title": "Classes and objects",
+      "subject_id": "oop",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "encapsulation",
+      "title": "Encapsulation",
+      "subject_id": "oop",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-abstraction",
+      "title": "Abstraction",
+      "subject_id": "oop",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-composition",
+      "title": "Composition",
+      "subject_id": "oop",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-inheritance",
+      "title": "Inheritance",
+      "subject_id": "oop",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-polymorphism",
+      "title": "Polymorphism",
+      "subject_id": "oop",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "solid",
+      "title": "SOLID principles",
+      "subject_id": "oop",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-error-handling-design",
+      "title": "Error handling design",
+      "subject_id": "oop",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-design-patterns",
+      "title": "Design patterns",
+      "subject_id": "oop",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-generics",
+      "title": "Generics",
+      "subject_id": "oop",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-domain-modeling",
+      "title": "Domain modeling",
+      "subject_id": "oop",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-testable-object-design",
+      "title": "Testable object design",
+      "subject_id": "oop",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-object-runtime-models",
+      "title": "Object runtime models",
+      "subject_id": "oop",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-behavioral-subtyping",
+      "title": "Behavioral subtyping",
+      "subject_id": "oop",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-concurrent-object-design",
+      "title": "Concurrent object design",
+      "subject_id": "oop",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "oop-design-evolution",
+      "title": "Design evolution",
+      "subject_id": "oop",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-data-representation",
+      "title": "Data representation",
+      "subject_id": "architecture",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-cpu-architecture",
+      "title": "CPU architecture",
+      "subject_id": "architecture",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-registers-and-instructions",
+      "title": "Registers and instructions",
+      "subject_id": "architecture",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-logic-and-arithmetic",
+      "title": "Logic and arithmetic",
+      "subject_id": "architecture",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cache",
+      "title": "Cache and memory hierarchy",
+      "subject_id": "architecture",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-pipelining",
+      "title": "Pipelining",
+      "subject_id": "architecture",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-virtual-addressing",
+      "title": "Virtual addressing",
+      "subject_id": "architecture",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-input-and-output-architecture",
+      "title": "Input and output architecture",
+      "subject_id": "architecture",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-out-of-order-execution",
+      "title": "Out-of-order execution",
+      "subject_id": "architecture",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-branch-prediction",
+      "title": "Branch prediction",
+      "subject_id": "architecture",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-simd-and-parallelism",
+      "title": "SIMD and parallelism",
+      "subject_id": "architecture",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-cache-coherence",
+      "title": "Cache coherence",
+      "subject_id": "architecture",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-memory-consistency-models",
+      "title": "Memory consistency models",
+      "subject_id": "architecture",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-numa-systems",
+      "title": "NUMA systems",
+      "subject_id": "architecture",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-microarchitecture-analysis",
+      "title": "Microarchitecture analysis",
+      "subject_id": "architecture",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "architecture-hardware-security",
+      "title": "Hardware security",
+      "subject_id": "architecture",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-compiler-pipeline",
+      "title": "Compiler pipeline",
+      "subject_id": "compilers",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-lexical-analysis",
+      "title": "Lexical analysis",
+      "subject_id": "compilers",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-regular-expressions",
+      "title": "Regular expressions",
+      "subject_id": "compilers",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-finite-automata",
+      "title": "Finite automata",
+      "subject_id": "compilers",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-grammars",
+      "title": "Grammars",
+      "subject_id": "compilers",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "parsing",
+      "title": "Parsing and syntax trees",
+      "subject_id": "compilers",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-ll-and-lr-parsing",
+      "title": "LL and LR parsing",
+      "subject_id": "compilers",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-semantic-analysis",
+      "title": "Semantic analysis",
+      "subject_id": "compilers",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-intermediate-representations",
+      "title": "Intermediate representations",
+      "subject_id": "compilers",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-dataflow-analysis",
+      "title": "Dataflow analysis",
+      "subject_id": "compilers",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-code-optimization",
+      "title": "Code optimization",
+      "subject_id": "compilers",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-code-generation",
+      "title": "Code generation",
+      "subject_id": "compilers",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-advanced-optimization",
+      "title": "Advanced optimization",
+      "subject_id": "compilers",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-runtime-systems",
+      "title": "Runtime systems",
+      "subject_id": "compilers",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-jit-compilation",
+      "title": "JIT compilation",
+      "subject_id": "compilers",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "compilers-compiler-construction-project",
+      "title": "Compiler construction project",
+      "subject_id": "compilers",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-cloud-service-models",
+      "title": "Cloud service models",
+      "subject_id": "cloud",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-compute-and-storage",
+      "title": "Compute and storage",
+      "subject_id": "cloud",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-networking-in-the-cloud",
+      "title": "Networking in the cloud",
+      "subject_id": "cloud",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-reliability",
+      "title": "Cloud reliability",
+      "subject_id": "cloud",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-container-applications",
+      "title": "Container applications",
+      "subject_id": "cloud",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-managed-data-services",
+      "title": "Managed data services",
+      "subject_id": "cloud",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-identity-and-access",
+      "title": "Identity and access",
+      "subject_id": "cloud",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-observability",
+      "title": "Observability",
+      "subject_id": "cloud",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-distributed-service-design",
+      "title": "Distributed service design",
+      "subject_id": "cloud",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-event-driven-systems",
+      "title": "Event-driven systems",
+      "subject_id": "cloud",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-deployment-strategies",
+      "title": "Deployment strategies",
+      "subject_id": "cloud",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-infrastructure-as-code",
+      "title": "Infrastructure as code",
+      "subject_id": "cloud",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-resilience-engineering",
+      "title": "Resilience engineering",
+      "subject_id": "cloud",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-platform-engineering",
+      "title": "Platform engineering",
+      "subject_id": "cloud",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-cost-and-capacity-modeling",
+      "title": "Cost and capacity modeling",
+      "subject_id": "cloud",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "cloud-cloud-security-architecture",
+      "title": "Cloud security architecture",
+      "subject_id": "cloud",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-requirements-and-specifications",
+      "title": "Requirements and specifications",
+      "subject_id": "software",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-version-control",
+      "title": "Version control",
+      "subject_id": "software",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "testing",
+      "title": "Testing and regression",
+      "subject_id": "software",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-software-lifecycle",
+      "title": "Software lifecycle",
+      "subject_id": "software",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-api-design",
+      "title": "API design",
+      "subject_id": "software",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-software-design",
+      "title": "Software design",
+      "subject_id": "software",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-debugging",
+      "title": "Debugging",
+      "subject_id": "software",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-data-modeling-and-migrations",
+      "title": "Data modeling and migrations",
+      "subject_id": "software",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-architecture-patterns",
+      "title": "Architecture patterns",
+      "subject_id": "software",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-continuous-delivery",
+      "title": "Continuous delivery",
+      "subject_id": "software",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-reliability-engineering",
+      "title": "Reliability engineering",
+      "subject_id": "software",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-performance-engineering",
+      "title": "Performance engineering",
+      "subject_id": "software",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-formal-reasoning",
+      "title": "Formal reasoning",
+      "subject_id": "software",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-large-system-evolution",
+      "title": "Large-system evolution",
+      "subject_id": "software",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-engineering-economics",
+      "title": "Engineering economics",
+      "subject_id": "software",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "software-professional-practice",
+      "title": "Professional practice",
+      "subject_id": "software",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-threat-modeling",
+      "title": "Threat modeling",
+      "subject_id": "security",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "input-validation",
+      "title": "Input validation",
+      "subject_id": "security",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-authentication-and-authorization",
+      "title": "Authentication and authorization",
+      "subject_id": "security",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-cryptography-fundamentals",
+      "title": "Cryptography fundamentals",
+      "subject_id": "security",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-web-security",
+      "title": "Web security",
+      "subject_id": "security",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-secure-data-access",
+      "title": "Secure data access",
+      "subject_id": "security",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-network-defense",
+      "title": "Network defense",
+      "subject_id": "security",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-secure-coding",
+      "title": "Secure coding",
+      "subject_id": "security",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-security-testing",
+      "title": "Security testing",
+      "subject_id": "security",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-software-supply-chain",
+      "title": "Software supply chain",
+      "subject_id": "security",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-incident-response",
+      "title": "Incident response",
+      "subject_id": "security",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-system-isolation",
+      "title": "System isolation",
+      "subject_id": "security",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-protocol-security",
+      "title": "Protocol security",
+      "subject_id": "security",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-security-architecture",
+      "title": "Security architecture",
+      "subject_id": "security",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-privacy-engineering",
+      "title": "Privacy engineering",
+      "subject_id": "security",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "security-vulnerability-research-practice",
+      "title": "Vulnerability research practice",
+      "subject_id": "security",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ml-linear-algebra-for-ml",
+      "title": "Linear algebra for ML",
+      "subject_id": "ml",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-ml-linear-algebra-for-ml"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-probability-and-statistics",
+      "title": "Probability and statistics",
+      "subject_id": "ml",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-ml-probability-and-statistics"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-optimization-foundations",
+      "title": "Optimization foundations",
+      "subject_id": "ml",
+      "tier": "beginner",
+      "deep_units": [
+        "ml-batch-gradient"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-ml-data-preparation",
+      "title": "ML data preparation",
+      "subject_id": "ml",
+      "tier": "beginner",
+      "deep_units": [
+        "chapter-ml-ml-data-preparation"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-supervised-learning",
+      "title": "Supervised learning",
+      "subject_id": "ml",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-ml-supervised-learning"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-model-evaluation",
+      "title": "Model evaluation",
+      "subject_id": "ml",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-ml-model-evaluation"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-unsupervised-learning",
+      "title": "Unsupervised learning",
+      "subject_id": "ml",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-ml-unsupervised-learning"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "overfitting",
+      "title": "Overfitting and evaluation",
+      "subject_id": "ml",
+      "tier": "intermediate",
+      "deep_units": [
+        "chapter-overfitting"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-ensemble-learning",
+      "title": "Ensemble learning",
+      "subject_id": "ml",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-ml-ensemble-learning"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-deep-learning",
+      "title": "Deep learning",
+      "subject_id": "ml",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-ml-deep-learning"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-explainable-ai",
+      "title": "Explainable AI",
+      "subject_id": "ml",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-ml-explainable-ai"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-ml-experimentation",
+      "title": "ML experimentation",
+      "subject_id": "ml",
+      "tier": "advanced",
+      "deep_units": [
+        "chapter-ml-ml-experimentation"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 1,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-ml-deployment",
+      "title": "ML deployment",
+      "subject_id": "ml",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-ml-ml-deployment"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-mlops",
+      "title": "MLOps",
+      "subject_id": "ml",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-ml-mlops"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-advanced-evaluation",
+      "title": "Advanced evaluation",
+      "subject_id": "ml",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-ml-advanced-evaluation"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ml-efficient-ml",
+      "title": "Efficient ML",
+      "subject_id": "ml",
+      "tier": "expert",
+      "deep_units": [
+        "chapter-ml-efficient-ml"
+      ],
+      "problems": {
+        "Easy": 1,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ai-intelligent-agents",
+      "title": "Intelligent agents",
+      "subject_id": "ai",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-state-space-search",
+      "title": "State-space search",
+      "subject_id": "ai",
+      "tier": "beginner",
+      "deep_units": [
+        "ai-breadth-first-planning"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "ai-heuristic-search",
+      "title": "Heuristic search",
+      "subject_id": "ai",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-game-search",
+      "title": "Game search",
+      "subject_id": "ai",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-logic-and-reasoning",
+      "title": "Logic and reasoning",
+      "subject_id": "ai",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-knowledge-representation",
+      "title": "Knowledge representation",
+      "subject_id": "ai",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-probabilistic-reasoning",
+      "title": "Probabilistic reasoning",
+      "subject_id": "ai",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-planning",
+      "title": "Planning",
+      "subject_id": "ai",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-reinforcement-learning",
+      "title": "Reinforcement learning",
+      "subject_id": "ai",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-natural-language-processing",
+      "title": "Natural language processing",
+      "subject_id": "ai",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-generative-models",
+      "title": "Generative models",
+      "subject_id": "ai",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-ai-system-evaluation",
+      "title": "AI system evaluation",
+      "subject_id": "ai",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-language-model-systems",
+      "title": "Language-model systems",
+      "subject_id": "ai",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-multi-agent-reasoning",
+      "title": "Multi-agent reasoning",
+      "subject_id": "ai",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-ai-safety-engineering",
+      "title": "AI safety engineering",
+      "subject_id": "ai",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "ai-ai-governance-and-ethics",
+      "title": "AI governance and ethics",
+      "subject_id": "ai",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-data-science-workflow",
+      "title": "Data science workflow",
+      "subject_id": "data-science",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-data-cleaning",
+      "title": "Data cleaning",
+      "subject_id": "data-science",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-exploratory-data-analysis",
+      "title": "Exploratory data analysis",
+      "subject_id": "data-science",
+      "tier": "beginner",
+      "deep_units": [
+        "data-location-and-outliers"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "data-science-statistical-foundations",
+      "title": "Statistical foundations",
+      "subject_id": "data-science",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-data-transformation",
+      "title": "Data transformation",
+      "subject_id": "data-science",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-statistical-inference",
+      "title": "Statistical inference",
+      "subject_id": "data-science",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-visualization-design",
+      "title": "Visualization design",
+      "subject_id": "data-science",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-regression-analysis",
+      "title": "Regression analysis",
+      "subject_id": "data-science",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-experiment-design",
+      "title": "Experiment design",
+      "subject_id": "data-science",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-causal-inference",
+      "title": "Causal inference",
+      "subject_id": "data-science",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-time-series",
+      "title": "Time series",
+      "subject_id": "data-science",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-data-pipelines",
+      "title": "Data pipelines",
+      "subject_id": "data-science",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-reproducible-analysis",
+      "title": "Reproducible analysis",
+      "subject_id": "data-science",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-advanced-uncertainty",
+      "title": "Advanced uncertainty",
+      "subject_id": "data-science",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-decision-science",
+      "title": "Decision science",
+      "subject_id": "data-science",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "data-science-data-products",
+      "title": "Data products",
+      "subject_id": "data-science",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-environment-and-first-programs",
+      "title": "Environment and first programs",
+      "subject_id": "language-c",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-syntax-and-expressions",
+      "title": "Syntax and expressions",
+      "subject_id": "language-c",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-input-and-control-flow",
+      "title": "Input and control flow",
+      "subject_id": "language-c",
+      "tier": "beginner",
+      "deep_units": [
+        "language-c-console"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "language-c-functions",
+      "title": "Functions",
+      "subject_id": "language-c",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-arrays-and-collections",
+      "title": "Arrays and collections",
+      "subject_id": "language-c",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-strings-and-text",
+      "title": "Strings and text",
+      "subject_id": "language-c",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-references-and-recursion",
+      "title": "References and recursion",
+      "subject_id": "language-c",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-opaque-types-and-modular-c",
+      "title": "Opaque types and modular C",
+      "subject_id": "language-c",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-files-and-modules",
+      "title": "Files and modules",
+      "subject_id": "language-c",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-memory-management",
+      "title": "Memory management",
+      "subject_id": "language-c",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-macros-and-generic-c-patterns",
+      "title": "Macros and generic C patterns",
+      "subject_id": "language-c",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-concurrency-and-asynchronous-programming",
+      "title": "Concurrency and asynchronous programming",
+      "subject_id": "language-c",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-testing-and-debugging",
+      "title": "Testing and debugging",
+      "subject_id": "language-c",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-design-and-optimization",
+      "title": "Design and optimization",
+      "subject_id": "language-c",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-language-and-runtime-internals",
+      "title": "Language and runtime internals",
+      "subject_id": "language-c",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-memory-models",
+      "title": "Memory models",
+      "subject_id": "language-c",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-advanced-language-features",
+      "title": "Advanced language features",
+      "subject_id": "language-c",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-c-professional-mini-project",
+      "title": "Professional mini-project",
+      "subject_id": "language-c",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-environment-and-first-programs",
+      "title": "Environment and first programs",
+      "subject_id": "language-cpp",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-syntax-and-expressions",
+      "title": "Syntax and expressions",
+      "subject_id": "language-cpp",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-input-and-control-flow",
+      "title": "Input and control flow",
+      "subject_id": "language-cpp",
+      "tier": "beginner",
+      "deep_units": [
+        "language-cpp-console"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "language-cpp-functions",
+      "title": "Functions",
+      "subject_id": "language-cpp",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-arrays-and-collections",
+      "title": "Arrays and collections",
+      "subject_id": "language-cpp",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-strings-and-text",
+      "title": "Strings and text",
+      "subject_id": "language-cpp",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-references-and-recursion",
+      "title": "References and recursion",
+      "subject_id": "language-cpp",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-objects-and-polymorphism",
+      "title": "Objects and polymorphism",
+      "subject_id": "language-cpp",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-files-and-modules",
+      "title": "Files and modules",
+      "subject_id": "language-cpp",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-memory-management",
+      "title": "Memory management",
+      "subject_id": "language-cpp",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-templates-and-generic-programming",
+      "title": "Templates and generic programming",
+      "subject_id": "language-cpp",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-concurrency-and-asynchronous-programming",
+      "title": "Concurrency and asynchronous programming",
+      "subject_id": "language-cpp",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-testing-and-debugging",
+      "title": "Testing and debugging",
+      "subject_id": "language-cpp",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-design-and-optimization",
+      "title": "Design and optimization",
+      "subject_id": "language-cpp",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-language-and-runtime-internals",
+      "title": "Language and runtime internals",
+      "subject_id": "language-cpp",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-memory-models",
+      "title": "Memory models",
+      "subject_id": "language-cpp",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-advanced-language-features",
+      "title": "Advanced language features",
+      "subject_id": "language-cpp",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-cpp-professional-mini-project",
+      "title": "Professional mini-project",
+      "subject_id": "language-cpp",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-environment-and-first-programs",
+      "title": "Environment and first programs",
+      "subject_id": "language-csharp",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-syntax-and-expressions",
+      "title": "Syntax and expressions",
+      "subject_id": "language-csharp",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-input-and-control-flow",
+      "title": "Input and control flow",
+      "subject_id": "language-csharp",
+      "tier": "beginner",
+      "deep_units": [
+        "language-csharp-console"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "language-csharp-functions",
+      "title": "Functions",
+      "subject_id": "language-csharp",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-arrays-and-collections",
+      "title": "Arrays and collections",
+      "subject_id": "language-csharp",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-strings-and-text",
+      "title": "Strings and text",
+      "subject_id": "language-csharp",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-references-and-recursion",
+      "title": "References and recursion",
+      "subject_id": "language-csharp",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-objects-and-polymorphism",
+      "title": "Objects and polymorphism",
+      "subject_id": "language-csharp",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-files-and-modules",
+      "title": "Files and modules",
+      "subject_id": "language-csharp",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-memory-management",
+      "title": "Memory management",
+      "subject_id": "language-csharp",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-typing-and-generic-programming",
+      "title": "Typing and generic programming",
+      "subject_id": "language-csharp",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-concurrency-and-asynchronous-programming",
+      "title": "Concurrency and asynchronous programming",
+      "subject_id": "language-csharp",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-testing-and-debugging",
+      "title": "Testing and debugging",
+      "subject_id": "language-csharp",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-design-and-optimization",
+      "title": "Design and optimization",
+      "subject_id": "language-csharp",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-language-and-runtime-internals",
+      "title": "Language and runtime internals",
+      "subject_id": "language-csharp",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-memory-models",
+      "title": "Memory models",
+      "subject_id": "language-csharp",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-advanced-language-features",
+      "title": "Advanced language features",
+      "subject_id": "language-csharp",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-csharp-professional-mini-project",
+      "title": "Professional mini-project",
+      "subject_id": "language-csharp",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-environment-and-first-programs",
+      "title": "Environment and first programs",
+      "subject_id": "language-python",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-syntax-and-expressions",
+      "title": "Syntax and expressions",
+      "subject_id": "language-python",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-input-and-control-flow",
+      "title": "Input and control flow",
+      "subject_id": "language-python",
+      "tier": "beginner",
+      "deep_units": [
+        "language-python-console"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "language-python-functions",
+      "title": "Functions",
+      "subject_id": "language-python",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-arrays-and-collections",
+      "title": "Arrays and collections",
+      "subject_id": "language-python",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-strings-and-text",
+      "title": "Strings and text",
+      "subject_id": "language-python",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-references-and-recursion",
+      "title": "References and recursion",
+      "subject_id": "language-python",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-objects-and-polymorphism",
+      "title": "Objects and polymorphism",
+      "subject_id": "language-python",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-files-and-modules",
+      "title": "Files and modules",
+      "subject_id": "language-python",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-memory-management",
+      "title": "Memory management",
+      "subject_id": "language-python",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-typing-and-generic-programming",
+      "title": "Typing and generic programming",
+      "subject_id": "language-python",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-concurrency-and-asynchronous-programming",
+      "title": "Concurrency and asynchronous programming",
+      "subject_id": "language-python",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-testing-and-debugging",
+      "title": "Testing and debugging",
+      "subject_id": "language-python",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-design-and-optimization",
+      "title": "Design and optimization",
+      "subject_id": "language-python",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-language-and-runtime-internals",
+      "title": "Language and runtime internals",
+      "subject_id": "language-python",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-memory-models",
+      "title": "Memory models",
+      "subject_id": "language-python",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-advanced-language-features",
+      "title": "Advanced language features",
+      "subject_id": "language-python",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-python-professional-mini-project",
+      "title": "Professional mini-project",
+      "subject_id": "language-python",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-environment-and-first-programs",
+      "title": "Environment and first programs",
+      "subject_id": "language-java",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-syntax-and-expressions",
+      "title": "Syntax and expressions",
+      "subject_id": "language-java",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-input-and-control-flow",
+      "title": "Input and control flow",
+      "subject_id": "language-java",
+      "tier": "beginner",
+      "deep_units": [
+        "language-java-console"
+      ],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": true
+    },
+    {
+      "topic_id": "language-java-functions",
+      "title": "Functions",
+      "subject_id": "language-java",
+      "tier": "beginner",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-arrays-and-collections",
+      "title": "Arrays and collections",
+      "subject_id": "language-java",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-strings-and-text",
+      "title": "Strings and text",
+      "subject_id": "language-java",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-references-and-recursion",
+      "title": "References and recursion",
+      "subject_id": "language-java",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-objects-and-polymorphism",
+      "title": "Objects and polymorphism",
+      "subject_id": "language-java",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-files-and-modules",
+      "title": "Files and modules",
+      "subject_id": "language-java",
+      "tier": "intermediate",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-memory-management",
+      "title": "Memory management",
+      "subject_id": "language-java",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-typing-and-generic-programming",
+      "title": "Typing and generic programming",
+      "subject_id": "language-java",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-concurrency-and-asynchronous-programming",
+      "title": "Concurrency and asynchronous programming",
+      "subject_id": "language-java",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-testing-and-debugging",
+      "title": "Testing and debugging",
+      "subject_id": "language-java",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-design-and-optimization",
+      "title": "Design and optimization",
+      "subject_id": "language-java",
+      "tier": "advanced",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-language-and-runtime-internals",
+      "title": "Language and runtime internals",
+      "subject_id": "language-java",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-memory-models",
+      "title": "Memory models",
+      "subject_id": "language-java",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-advanced-language-features",
+      "title": "Advanced language features",
+      "subject_id": "language-java",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    },
+    {
+      "topic_id": "language-java-professional-mini-project",
+      "title": "Professional mini-project",
+      "subject_id": "language-java",
+      "tier": "expert",
+      "deep_units": [],
+      "problems": {
+        "Easy": 0,
+        "Medium": 0,
+        "Hard": 0
+      },
+      "minimum_content_ready": false
+    }
+  ],
+  "database_verification": {
+    "checked_at": "2026-11-06T22:26:00+05:30",
+    "deep_lessons": 96,
+    "canonical_questions": 221,
+    "dsa_topics_meeting_practice_minimum": 12,
+    "incomplete_topics": 262
+  }
+}
