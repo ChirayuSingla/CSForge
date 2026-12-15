@@ -1,10 +1,12 @@
 # CSForge
 
-**A personal, local-first workspace for learning computer science and preparing for technical interviews.**
+CSForge is a local Windows workspace for studying computer science and preparing for technical interviews. Work through a lesson, write code in the Monaco editor, and submit an exercise for grading. SQLite saves projects and progress on your machine. Optional AI features are off by default.
 
-CSForge combines a persistent learning dashboard, a Monaco coding workspace, an attributed practice library, an interactive academy, personal company preparation plans, and interview practice. It runs on Windows without registration, subscriptions, or cloud hosting. SQLite stores your work locally. External AI is optional and disabled by default.
+[Run on Windows](#run-on-windows) · [Explore the workspace](#what-you-can-do) · [See screenshots](#screenshots) · [Check curriculum coverage](docs/CONTENT_COVERAGE.json)
 
-This is the **v0.2 learning engine with reviewed content batches**. It includes a versioned curriculum, reviewed lesson publication, embedded judged exercises and real database playgrounds. The full course request remains partially delivered: 262 of 348 topics still lack a deep lesson or the required DSA practice minimum. The [latest batch report](docs/DSA_BATCH_05.md), [exact incomplete-topic list](docs/INCOMPLETE_TOPICS.md) and [coverage audit](docs/CONTENT_COVERAGE.json) record the actual content available.
+![CSForge dashboard with study goals and progress](docs/screenshots/dashboard.jpg)
+
+The v0.2 curriculum covers 348 topics. The coverage audit records 262 that still need a deep lesson or the required DSA practice. Start with the [course coverage report](docs/INCOMPLETE_TOPICS.md) or read the [latest DSA batch report](docs/DSA_BATCH_05.md) to see what is ready.
 
 ## Run on Windows
 
@@ -119,8 +121,6 @@ The database lives under `data/local/` by default and is excluded from Git. Proj
 ## Screenshots
 
 Screenshots in `docs/screenshots/` are captured from the actual local application during verification. Populated example projects and completion evidence belong to a separate QA database, not claimed personal learning progress. The personal database remains unchanged by those tests.
-
-![The clean local dashboard](docs/screenshots/dashboard.jpg)
 
 ![Original and suggested Python code in the actual Monaco diff editor](docs/screenshots/code-review.jpg)
 
