@@ -12,7 +12,10 @@ DB = Annotated[Session, Depends(get_db)]
 
 @router.get("/backup")
 def export(db: DB):
-    return export_backup(db)
+    with db.begin():
+        snapshot = export_backup(db)
+    validate_backup(snapshot)
+    return snapshot
 
 
 @router.post("/backup/validate")

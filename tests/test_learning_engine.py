@@ -58,7 +58,13 @@ def test_real_array_pack_coverage_and_originality(client):
     assert len({p["data"]["description"] for p in pack}) == len(pack)
     assert len({p["pattern"] for p in pack}) >= 10
     report = client.get("/api/learning/coverage").json()
-    assert report["dsa_topics_meeting_practice_minimum"] == 1
+    ready = {
+        row["id"]
+        for row in report["rows"]
+        if row["subject_id"] == "dsa" and all(row["practice"][level] >= 5 for level in ("Easy", "Medium", "Hard"))
+    }
+    assert "arrays" in ready
+    assert report["dsa_topics_meeting_practice_minimum"] == len(ready)
     missing = next(r for r in report["rows"] if r["id"] == "bfs")
     assert not missing["practice_ready"] and not missing["content_ready"]
 

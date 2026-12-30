@@ -71,7 +71,7 @@ PROBLEMS = [
         "Easy",
         f.decimal_cents,
         "Convert a signed decimal amount with exactly two fractional digits into integer cents without a floating-point conversion. Preserve sign and leading-zero meaning; negative zero becomes integer zero. This is a parsing contract for exact fixed-point input, not a request to round arbitrary decimal values.",
-        "Field text matches [+-]?[0-9]+\.[0-9]{2}, with one to twelve whole-part digits. Return signed integer cents. Inputs contain no spaces or exponent notation.",
+        r"Field text matches [+-]?[0-9]+\.[0-9]{2}, with one to twelve whole-part digits. Return signed integer cents. Inputs contain no spaces or exponent notation.",
         [
             ({"text": "12.34"}, 1234),
             ({"text": "-0.05"}, -5),

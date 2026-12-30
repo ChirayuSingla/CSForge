@@ -1,10 +1,6 @@
 {
   "purpose": "Explicit pre-existing content debt. New curriculum gaps fail strict validation; remove an ID when its full content and practice minimum is fulfilled.",
   "incomplete_topic_ids": [
-    "roadmap-linked-lists",
-    "stacks",
-    "queues",
-    "roadmap-deques",
     "roadmap-linear-search",
     "binary-search",
     "roadmap-bubble-sort",

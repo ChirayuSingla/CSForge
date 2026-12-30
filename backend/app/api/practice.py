@@ -25,6 +25,7 @@ from ..modules.leetcode.judging import execute_problem
 from ..schemas.learning import LearningContext
 from ..schemas.projects import Language, ProjectCreate
 from ..services.common import all_rows, record, require, serialize, uid
+from ..services.practice import PracticeProgress, practice_progress
 from .projects import create_project, project_data
 
 router = APIRouter(prefix="/api")
@@ -44,28 +45,13 @@ def public_problem(problem):
 
 @router.get("/problems")
 def problems(db: DB):
-    attempts = all_rows(db, ProblemAttempt)
     rows = all_rows(db, Problem)
-    signatures = {p.id: grading_signature(p.data) for p in rows}
-    current_solved = {
-        a.problem_id
-        for a in attempts
-        if a.status == "passed" and a.result.get("question_hash") == signatures.get(a.problem_id)
-    }
-    return [
-        {
-            **public_problem(p),
-            "attempts": len([a for a in attempts if a.problem_id == p.id]),
-            "status": "solved"
-            if p.id in current_solved
-            else "needs_revision"
-            if any(a.status == "passed" for a in attempts if a.problem_id == p.id)
-            else "attempted"
-            if any(a.problem_id == p.id for a in attempts)
-            else "unsolved",
-        }
-        for p in rows
-    ]
+    progress = practice_progress(db, {p.id: p for p in rows})
+    result = []
+    for problem in rows:
+        history = progress.get(problem.id, PracticeProgress())
+        result.append({**public_problem(problem), "attempts": history.attempts, "status": history.status})
+    return result
 
 
 @router.get("/problems/{identity}")

@@ -1,12 +1,68 @@
 import copy
+import json
 from datetime import datetime, timedelta, timezone
 
 from fastapi.testclient import TestClient
+from sqlalchemy import event, update
 
-from backend.app.database.session import SessionLocal
+from backend.app.database.session import SessionLocal, engine
 from backend.app.main import app
-from backend.app.models.entities import Interview
+from backend.app.models.entities import Company, Interview, LessonAttempt, LessonUnit, Project, Revision
 from backend.app.modules.learning.content import LESSONS
+from backend.app.services.analytics import dashboard
+
+
+def test_search_ranks_across_categories_and_matches_literal_unicode(client):
+    with SessionLocal() as db:
+        db.add_all(Project(id=str(i), name=f"Binary search {i}", language="python") for i in range(30))
+        db.add(Project(id="encoded&value", name="École 50%_", language="python"))
+        db.add(Project(id="exact", name="Binary", language="python"))
+        db.commit()
+    results = client.get("/api/search", params={"q": " binary "}).json()
+    assert len(results) == 25
+    assert results[0]["id"] == "exact"
+    assert results == client.get("/api/search?q=BINARY").json()
+    assert client.get("/api/search", params={"q": "école 50%_"}).json()[0]["href"] == "/lab?project=encoded%26value"
+    assert client.get("/api/search?q=%25_").json()[0]["title"] == "École 50%_"
+    assert client.get("/api/search?q=a%20").json() == []
+
+
+def test_company_query_budget_and_last_three_scores(client):
+    with SessionLocal() as db:
+        db.add_all(
+            LessonAttempt(
+                id=str(i), topic_id="big-o", answers=[], score=score, created_at=f"2026-01-0{i}T12:00:00+00:00"
+            )
+            for i, score in enumerate([0, 100, 80, 90], 1)
+        )
+        db.add_all(Company(id=str(i), name=str(i), data={"priorities": ["big-o", "arrays"]}) for i in range(30))
+        db.commit()
+    statements = []
+
+    def capture(conn, cursor, statement, parameters, context, many):
+        statements.append(statement)
+
+    event.listen(engine, "before_cursor_execute", capture)
+    try:
+        companies = client.get("/api/companies").json()
+    finally:
+        event.remove(engine, "before_cursor_execute", capture)
+    assert len(statements) == 4
+    company = next(c for c in companies if c["id"] == "0")
+    assert company["assessed"] == 1 and company["readiness"] == 45
+    assert [t["score"] for t in company["roadmap"]] == [None, 90]
+    assert client.get("/api/dashboard").json()["proficiency"][0]["attempts"] == 4
+
+
+def test_reviews_follow_local_midnight_and_passing_scores(client):
+    with SessionLocal() as db:
+        db.add(LessonAttempt(id="pass", topic_id="big-o", answers=[], score=90))
+        for topic, due in [("big-o", "18:29:59"), ("arrays", "18:30:00")]:
+            db.add(Revision(topic_id=topic, due_at=f"2026-01-01T{due}+00:00", interval_days=3, last_score=90))
+        db.commit()
+        result = dashboard(db, at=datetime(2026, 1, 1, 16, tzinfo=timezone.utc))
+        assert [r["topic_id"] for r in result["revisions"]] == ["big-o"]
+        assert result["recommendations"][0]["href"] == "/practice"
 
 
 def test_zero_dashboard_goals_planner_and_restart(client):
@@ -56,6 +112,12 @@ def test_notes_bookmarks_and_roundtrip_backup(client):
     )
     assert client.post("/api/bookmarks", json={"kind": "problem", "reference": "array-total"}).json()["saved"]
     backup = client.get("/api/backup").json()
+    malformed = copy.deepcopy(backup)
+    malformed["version"] = 2
+    malformed["tables"].pop("lesson_drafts")
+    malformed["tables"]["lesson_units"] = [None]
+    assert client.post("/api/backup/restore", json=malformed).status_code == 422
+    assert client.get("/api/notes").json()[0]["title"] == "Reasoning"
     assert client.post("/api/backup/validate", json=backup).json()["valid"]
     client.delete("/api/notes/note1")
     assert client.post("/api/backup/restore", json=backup).status_code == 200
@@ -76,6 +138,15 @@ def test_company_plan_uses_assessment_and_deduplicates_tasks(client):
     first = client.post(f"/api/companies/{identity}/plan", json={}).json()
     assert first["scheduled"] > 0
     assert client.post(f"/api/companies/{identity}/plan", json={}).json()["scheduled"] == 0
+    # A generated topic before a published one must not consume today's slot.
+    with SessionLocal() as db:
+        db.execute(update(LessonUnit).where(LessonUnit.topic_id == "arrays").values(publication_state="generated"))
+        db.commit()
+    custom = client.post("/api/companies", json={"name": "Study group", "priorities": ["arrays", "big-o"]})
+    assert custom.status_code == 201
+    key = custom.json()["id"]
+    assert client.post(f"/api/companies/{key}/plan", json={}).json()["scheduled"] == 1
+    assert any(task["title"].startswith("Study group") for task in client.get("/api/dashboard").json()["planner"])
 
 
 def test_guided_interview_followup_and_saved_reflection(client):
@@ -110,3 +181,40 @@ def test_ai_is_optional_and_disabled_by_default(client):
     assert not client.get("/api/ai/status").json()["enabled"]
     response = client.post("/api/interviews", json={"mode": "ai", "topic": "dsa", "duration_minutes": 5})
     assert response.status_code == 503
+
+
+def test_backup_uses_compact_utf8_and_rejects_oversize_export(client):
+    note = {"title": "Unicode", "content": chr(0x4E2D) * 90000}
+    for index in range(19):
+        assert client.put(f"/api/notes/size-{index}", json=note).status_code == 200
+        if index == 11:
+            snapshot = client.get("/api/backup")
+            assert snapshot.status_code == 200
+            assert len(snapshot.content) < 10_000_000 < len(json.dumps(snapshot.json()))
+            assert (
+                client.post(
+                    "/api/backup/validate", content=snapshot.content, headers={"Content-Type": "application/json"}
+                ).status_code
+                == 200
+            )
+    oversized = client.get("/api/backup")
+    assert oversized.status_code == 422 and "10 MB" in oversized.json()["detail"]
+    assert len(client.get("/api/notes").json()) == 19
+
+
+def test_export_holds_one_read_snapshot_across_tables(client):
+    from backend.app.services.backup import TABLES
+
+    observed = []
+
+    def check_snapshot(connection, cursor, statement, params, context, many):
+        if statement.startswith("SELECT"):
+            observed.append(connection.connection.driver_connection.in_transaction)
+
+    event.listen(engine, "before_cursor_execute", check_snapshot)
+    try:
+        assert client.get("/api/backup").status_code == 200
+    finally:
+        event.remove(engine, "before_cursor_execute", check_snapshot)
+    assert len(observed) >= len(TABLES)
+    assert all(observed)

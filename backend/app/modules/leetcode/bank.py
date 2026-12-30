@@ -10,9 +10,11 @@ from .problems import PROBLEMS
 
 def source_problems():
     from .complexity_pack import PROBLEMS as COMPLEXITY_PROBLEMS
+    from .deque_pack import PROBLEMS as DEQUE_PROBLEMS
     from .foundation_pack import PROBLEMS as FOUNDATION_PROBLEMS
     from .frequency_pack import PROBLEMS as FREQUENCY_PROBLEMS
     from .functions_pack import PROBLEMS as FUNCTION_PROBLEMS
+    from .linear_pack import PROBLEMS as LINEAR_PROBLEMS
     from .loops_pack import PROBLEMS as LOOP_PROBLEMS
     from .prefix_pack import PROBLEMS as PREFIX_PROBLEMS
     from .recursion_pack import PROBLEMS as RECURSION_PROBLEMS
@@ -34,6 +36,8 @@ def source_problems():
         *STRING_PROBLEMS,
         *FREQUENCY_PROBLEMS,
         *PREFIX_PROBLEMS,
+        *LINEAR_PROBLEMS,
+        *DEQUE_PROBLEMS,
         *lesson_problems(),
     ]
     # These assignments actually model work, cache/stack effects or dependent
@@ -62,6 +66,17 @@ def source_problems():
         for row in result
     ]
     string_links = {"foundation-integer-interpreter", "foundation-compressed-character"}
+    from ..learning.deque_content import SHARED as DEQUE_LINKS
+
+    result = [
+        {
+            **row,
+            "data": {**row["data"], "additional_topics": [*row["data"].get("additional_topics", []), "roadmap-deques"]},
+        }
+        if row["id"] in DEQUE_LINKS
+        else row
+        for row in result
+    ]
     return [
         {
             **row,
@@ -77,6 +92,10 @@ def source_problems():
 
 
 MEDIUM_MODELS = {
+    "roadmap-deques",
+    "roadmap-linked-lists",
+    "stacks",
+    "queues",
     "prefix-sums",
     "hashing",
     "roadmap-frequency-counting",

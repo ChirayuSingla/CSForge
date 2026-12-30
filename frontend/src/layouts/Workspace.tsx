@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
-import { NavLink, Outlet, Link, useLocation } from "react-router-dom";
+import {
+  useNavigate,
+  NavLink,
+  Outlet,
+  Link,
+  useLocation,
+} from "react-router-dom";
 import {
   LayoutDashboard,
   Code2,
@@ -11,12 +17,9 @@ import {
   Settings,
   Search,
   ChevronRight,
-  Command,
   PanelLeftClose,
   PanelLeftOpen,
   NotebookPen,
-  ArrowUpRight,
-  WifiOff,
 } from "lucide-react";
 import { api } from "../services/api";
 import { useApi } from "../hooks/useApi";
@@ -34,8 +37,6 @@ const links = [
 export default function Workspace() {
   const [collapsed, setCollapsed] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [query, setQuery] = useState("");
-  const [results, setResults] = useState<any[]>([]);
   const location = useLocation();
   const { data: settings, reload: reloadSettings } = useApi("/settings");
   useEffect(() => {
@@ -61,20 +62,6 @@ export default function Workspace() {
     window.addEventListener("keydown", listener);
     return () => window.removeEventListener("keydown", listener);
   }, []);
-  useEffect(() => {
-    let active = true;
-    const timer = setTimeout(() => {
-      api<any[]>(`/search?q=${encodeURIComponent(query)}`)
-        .then((d) => {
-          if (active) setResults(d);
-        })
-        .catch(() => setResults([]));
-    }, 200);
-    return () => {
-      active = false;
-      clearTimeout(timer);
-    };
-  }, [query]);
   const current = links.find((l) =>
     l.to === "/"
       ? location.pathname === "/"
@@ -92,13 +79,13 @@ export default function Workspace() {
           </span>
         </Link>
         <div className="workspace-label">
-          <span className="status-dot" /> PERSONAL WORKSPACE
+          <span className="status-dot" /> LOCAL WORKSPACE
         </div>
-        <div className="nav-caption">WORKSPACE</div>
         <nav>
           {links.map(({ to, name, icon: Icon }) => (
             <NavLink
               end={to === "/"}
+              aria-label={name}
               to={to}
               key={to}
               className={({ isActive }) =>
@@ -107,30 +94,15 @@ export default function Workspace() {
             >
               <Icon size={18} />
               <span>{name}</span>
-              {to === "/" && <span className="nav-key">01</span>}
             </NavLink>
           ))}
         </nav>
         <div className="sidebar-bottom">
-          <div className="local-card">
-            <div className="flex-row">
-              <WifiOff size={16} />
-              <strong>Built for your focus</strong>
-            </div>
-            <p>
-              Your progress lives here.
-              <br />
-              Local storage. Your pace.
-            </p>
-            <Link to="/settings">
-              Workspace settings <ArrowUpRight size={13} />
-            </Link>
-          </div>
-          <NavLink className="nav-item" to="/notes">
+          <NavLink aria-label="Personal notes" className="nav-item" to="/notes">
             <NotebookPen size={18} />
             <span>Personal notes</span>
           </NavLink>
-          <NavLink className="nav-item" to="/settings">
+          <NavLink aria-label="Settings" className="nav-item" to="/settings">
             <Settings size={18} />
             <span>Settings</span>
           </NavLink>
@@ -142,7 +114,6 @@ export default function Workspace() {
               <strong>{settings?.name || "Learner"}</strong>
               <small>Personal workspace</small>
             </div>
-            <Badge tone="green">LOCAL</Badge>
           </div>
         </div>
       </aside>
@@ -174,59 +145,99 @@ export default function Workspace() {
           <div className="topbar-right">
             <button
               className="search-trigger"
+              aria-label="Search workspace"
               onClick={() => setSearchOpen(true)}
             >
               <Search size={16} />
-              <span>Search anything…</span>
-              <kbd>
-                <Command size={10} /> K
-              </kbd>
+              <span>Search workspace…</span>
+              <kbd>Ctrl K</kbd>
             </button>
-            <span className="local-indicator">
-              <span className="status-dot" /> Local workspace
-            </span>
           </div>
         </header>
         <main>
           <Outlet />
         </main>
-        <footer>
-          <span>
-            CSForge <span className="subtle">/</span> Make progress, one concept
-            at a time.
-          </span>
-          <span>
-            LEARN <ChevronRight size={10} /> PRACTICE <ChevronRight size={10} />{" "}
-            GROW
-          </span>
-        </footer>
       </div>
-      {searchOpen && (
-        <Modal
-          title="Search your workspace"
-          onClose={() => setSearchOpen(false)}
-        >
-          <input
-            autoFocus
-            placeholder="Lessons, problems, companies, projects…"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-          />
-          <div className="search-results">
-            {results.map((r) => (
-              <Link key={`${r.kind}-${r.id}`} to={r.href}>
-                <span>{r.title}</span>
-                <Badge>{r.kind}</Badge>
-              </Link>
-            ))}
-            {query.length < 2 ? (
-              <p className="muted">Type at least two characters to search.</p>
-            ) : (
-              !results.length && <p className="muted">No matching results.</p>
-            )}
-          </div>
-        </Modal>
-      )}
+      {searchOpen && <WorkspaceSearch onClose={() => setSearchOpen(false)} />}
     </div>
+  );
+}
+
+type SearchResult = { id: string; title: string; href: string; kind: string };
+
+function WorkspaceSearch({ onClose }: { onClose: () => void }) {
+  const navigate = useNavigate();
+  const [query, setQuery] = useState("");
+  const [matches, setMatches] = useState<SearchResult[] | null>(null);
+  const [error, setError] = useState("");
+  const term = query.trim();
+  const ready = Array.from(term).length >= 2;
+  useEffect(() => {
+    if (!ready) return;
+    const controller = new AbortController();
+    const timer = window.setTimeout(async () => {
+      try {
+        const rows = await api<SearchResult[]>(
+          `/search?q=${encodeURIComponent(term)}`,
+          "GET",
+          undefined,
+          controller.signal,
+        );
+        if (!controller.signal.aborted) setMatches(rows);
+      } catch (e) {
+        if (!controller.signal.aborted) setError((e as Error).message);
+      }
+    }, 200);
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [term, ready]);
+  return (
+    <Modal title="Search workspace" onClose={onClose}>
+      <input
+        data-initial-focus
+        type="search"
+        aria-label="Search lessons, problems, companies and projects"
+        placeholder="Lessons, problems, companies, projects"
+        value={query}
+        onChange={(e) => {
+          const value = e.target.value;
+          if (value.trim() !== term) {
+            setMatches(null);
+            setError("");
+          }
+          setQuery(value);
+        }}
+        onKeyDown={(e) => {
+          if (
+            e.key === "Enter" &&
+            matches?.length &&
+            !e.nativeEvent.isComposing
+          ) {
+            onClose();
+            navigate(matches[0].href);
+          }
+        }}
+      />
+      <div className="search-results">
+        <p className="muted" role="status">
+          {!ready
+            ? "Enter at least two characters."
+            : error ||
+              (!matches
+                ? "Searching..."
+                : matches.length
+                  ? `${matches.length} matches. Enter opens the first`
+                  : "No matches. Try another title.")}
+        </p>
+        {matches?.map((r) => (
+          <Link key={`${r.kind}-${r.id}`} to={r.href} onClick={onClose}>
+            <span>{r.title}</span>
+            <Badge>{r.kind}</Badge>
+          </Link>
+        ))}
+      </div>
+    </Modal>
   );
 }

@@ -10,12 +10,10 @@ import {
   Target,
   Code2,
   BookOpen,
-  Terminal,
   ChevronRight,
   CalendarDays,
   Trash2,
   Trophy,
-  CheckCircle2,
   Activity,
 } from "lucide-react";
 import { useApi } from "../hooks/useApi";
@@ -49,48 +47,67 @@ export default function Dashboard() {
   if (error) return <ErrorMessage message={error} />;
   if (!d) return <Loading />;
   const dailyGoal = settings?.daily_xp_goal || 80;
+  const review = d.revisions[0];
+  const next = d.recommendations[0];
+  const completedBlocks = d.planner.filter(
+    (task: { completed: boolean }) => task.completed,
+  ).length;
   const max = Math.max(...d.weekly.map((w: any) => w.xp), dailyGoal);
   return (
     <>
       <PageTop date={d.today} />
       <ErrorMessage message={actionError} />
-      <div className="dashboard-hero">
+      <section className="study-focus" aria-label="Next study session">
         <div>
           <div className="eyebrow">
-            <span className="status-dot" /> YOUR NEXT CHAPTER
+            {review ? "DUE FOR REVIEW" : "SUGGESTED TASK"}
           </div>
-          <h2>
-            Small steps.
-            <br />
-            <span>Stronger foundations.</span>
-          </h2>
+          <h2>{review ? review.title : next.title}</h2>
           <p>
-            Your space to learn, experiment, and get interview ready.
-            <br />
-            Pick up a concept. Put it into practice.
+            {review
+              ? `Last result ${review.last_score}%. This review follows a ${review.interval_days}-day interval.`
+              : next.reason}
           </p>
-          <Button asChild>
-            <Link to={d.recommendations[0].href}>
-              Continue learning <ArrowRight size={15} />
+          <div className="button-row">
+            <Button asChild>
+              <Link to={review ? `/academy/${review.topic_id}` : next.href}>
+                {review
+                  ? "Review topic"
+                  : next.href === "/practice"
+                    ? "Choose problem"
+                    : "Open topic"}{" "}
+                <ArrowRight size={15} />
+              </Link>
+            </Button>
+            <Link className="text-link" to="/lab">
+              Open Code Lab <ArrowUpRight size={14} />
             </Link>
-          </Button>
-          <Link className="text-link" to="/lab">
-            Open Code Lab <ArrowUpRight size={14} />
-          </Link>
+          </div>
         </div>
-        <div className="hero-graphic" aria-hidden="true">
-          <div className="orbit orbit-one" />
-          <div className="orbit orbit-two" />
-          <div className="graphic-code">{"{ }"}</div>
-          <span className="float-label label-one">
-            <CheckCircle2 size={14} /> Learn by doing
-          </span>
-          <span className="float-label label-two">
-            <Terminal size={14} /> Make it work.
-          </span>
-          <div className="graphic-caption">COMMIT TO YOUR CRAFT_</div>
+        <div className="study-queue">
+          <div className="eyebrow">TODAY</div>
+          {d.planner.length ? (
+            <a href="#planner">
+              <span>Study blocks completed</span>
+              <strong>
+                {completedBlocks} / {d.planner.length}
+              </strong>
+            </a>
+          ) : (
+            <a href="#planner">
+              Plan a study block <ArrowRight size={15} />
+            </a>
+          )}
+          {review ? (
+            <a href="#reviews">
+              <span>Topics due for review</span>
+              <strong>{d.revisions.length}</strong>
+            </a>
+          ) : (
+            <p>No reviews due today.</p>
+          )}
         </div>
-      </div>
+      </section>
       <div className="stat-grid">
         {[
           {
@@ -104,14 +121,14 @@ export default function Dashboard() {
             label: "Problems solved",
             value: d.solved,
             icon: Code2,
-            detail: `${d.attempted} attempted · original practice bank`,
+            detail: `${d.attempted} attempted · current versions`,
             tone: "blue",
           },
           {
-            label: "Topics assessed",
+            label: "Topics passed",
             value: d.lessons_completed,
             icon: BookOpen,
-            detail: "At least one assessment score of 80% or higher",
+            detail: "At least one score of 80% or higher",
             tone: "purple",
           },
           {
@@ -141,7 +158,7 @@ export default function Dashboard() {
               <div>
                 <h3>Learning activity</h3>
                 <p className="muted small">
-                  A little consistency goes a long way.
+                  Daily XP from assessments and verified exercises.
                 </p>
               </div>
               <Badge>Last 7 days</Badge>
@@ -201,7 +218,7 @@ export default function Dashboard() {
               <div>
                 <h3>Your learning paths</h3>
                 <p className="muted small">
-                  Turn knowledge into second nature.
+                  Each topic score averages up to three recent assessments.
                 </p>
               </div>
               <Link className="text-link small" to="/academy">
@@ -219,26 +236,24 @@ export default function Dashboard() {
                   key: "dsa",
                 },
                 {
-                  title: "Computer Science Essentials",
-                  caption: "OS, databases, networks & more",
+                  title: "Operating systems",
+                  caption: "Processes, memory and scheduling",
                   to: "/academy?subject=os",
                   icon: BookOpen,
                   color: "blue",
                   key: "os",
                 },
                 {
-                  title: "Placement preparation",
-                  caption: "Your target companies, your roadmap",
+                  title: "Company plans",
+                  caption: "Preparation topics and practice problems",
                   to: "/companies",
                   icon: Target,
                   color: "purple",
                   key: "companies",
                 },
               ].map((p) => {
-                const scores = d.proficiency.filter((t: any) =>
-                  p.key === "dsa"
-                    ? t.subject_id === "dsa"
-                    : t.subject_id !== "dsa",
+                const scores = d.proficiency.filter(
+                  (topic: { subject_id: string }) => topic.subject_id === p.key,
                 );
                 const value = scores.length
                   ? Math.round(
@@ -261,7 +276,7 @@ export default function Dashboard() {
                           ? `${d.targets.length} targets`
                           : scores.length
                             ? `${value}% assessed proficiency`
-                            : "Start your path"}
+                            : "Unassessed"}
                       </span>
                       {p.key !== "companies" && <Progress value={value} />}
                     </div>
@@ -292,8 +307,8 @@ export default function Dashboard() {
                 ))}
               </div>
             ) : (
-              <Empty title="A fresh start, ready for you.">
-                Complete a lesson or create a project to begin your history.
+              <Empty title="No activity yet">
+                Activity appears here after your first assessment or project.
               </Empty>
             )}
           </Card>
@@ -325,14 +340,14 @@ export default function Dashboard() {
             </div>
             <p>
               {d.daily_xp >= dailyGoal
-                ? "Daily goal reached. Nicely done."
-                : "Make room for a little progress today."}
+                ? "Daily XP goal reached."
+                : `${dailyGoal - d.daily_xp} XP remaining today.`}
             </p>
             <Link className="text-link small" to="/settings">
               Adjust your goals <ArrowUpRight size={13} />
             </Link>
             <div className="weekly-target">
-              <span>Weekly problem target</span>
+              <span>Problems solved in 7 days</span>
               <strong>
                 {d.weekly_solved || 0} / {settings?.weekly_problem_goal || 5}
               </strong>
@@ -347,7 +362,7 @@ export default function Dashboard() {
           </Card>
           <Card>
             <div className="section-heading">
-              <h3>Study planner</h3>
+              <h3 id="planner">Study planner</h3>
               <Button
                 variant="ghost"
                 aria-label="Add study task"
@@ -389,7 +404,7 @@ export default function Dashboard() {
               ))}
               {!d.planner.length && (
                 <p className="muted small planner-empty">
-                  Give your day a little structure. Add your first study block.
+                  No study blocks scheduled for today.
                 </p>
               )}
             </div>
@@ -397,23 +412,20 @@ export default function Dashboard() {
               <Plus size={14} /> Add a study block
             </button>
           </Card>
-          <Card className="recommendation">
-            <div className="eyebrow">
-              <Zap size={13} /> NEXT BEST STEP
-            </div>
-            <h3>{d.recommendations[0].title}</h3>
-            <p>{d.recommendations[0].reason}</p>
-            <Link to={d.recommendations[0].href}>
-              Let's do it <ArrowRight size={15} />
-            </Link>
-            <span className="recommendation-source">
-              Based on your saved assessment data
-            </span>
-          </Card>
+          {review && next.href !== `/academy/${review.topic_id}` && (
+            <Card>
+              <h3>{next.title}</h3>
+              <p className="muted small">{next.reason}</p>
+              <Link className="text-link" to={next.href}>
+                {next.href === "/practice" ? "Choose problem" : "Open topic"}{" "}
+                <ArrowRight size={15} />
+              </Link>
+            </Card>
+          )}
           {d.revisions.length > 0 && (
             <Card>
               <div className="section-heading">
-                <h3>Due for revision</h3>
+                <h3 id="reviews">Due for revision</h3>
                 <Badge tone="orange">{d.revisions.length}</Badge>
               </div>
               {d.revisions.map((r: any) => (
@@ -435,7 +447,6 @@ export default function Dashboard() {
                 {d.achievements.filter((a: any) => a.unlocked).length} /{" "}
                 {d.achievements.length} milestones
               </strong>
-              <p>Your effort adds up.</p>
             </div>
             <Link to="/academy" aria-label="View academy milestones">
               <ArrowUpRight size={17} />
@@ -492,13 +503,7 @@ function PageTop({ date }: { date: string }) {
   return (
     <div className="page-heading">
       <div>
-        <div className="eyebrow">YOUR PERSONAL LEARNING HQ</div>
-        <h1>
-          Let's build your edge<span className="accent">.</span>
-        </h1>
-        <p className="muted">
-          A good day to learn something that stays with you.
-        </p>
+        <h1>Study desk</h1>
       </div>
       <div className="date-pill">
         <CalendarDays size={15} />

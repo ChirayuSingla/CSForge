@@ -73,6 +73,8 @@ def main():
     }
     for name in [
         "README.md",
+        "Start CSForge.cmd",
+        "Stop CSForge.cmd",
         "NOTICE.md",
         "LICENSE",
         ".gitignore",

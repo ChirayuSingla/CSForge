@@ -1,5 +1,73 @@
 # Verification record
 
+## Workspace engineering review
+
+Use the [engineering review](ENGINEERING_REVIEW.md) for the rationale, SQL counts, limitations and code walkthrough. The screenshots and restore checks used a QA database populated with two sample planner tasks and a Big-O assessment. No personal progress is included.
+
+| Check | Observed result |
+| --- | --- |
+| Setup in a separate temporary checkout | The Windows setup script created a virtual environment, installed Python dependencies, ran `npm ci` and built the UI. A second clean install used the updated lockfile. `pip check` found no broken requirements. |
+| Dependency audit | The first npm install reported four advisories. Compatible lockfile updates followed by npm install and audit reported zero. No new runtime dependencies were added to the project. |
+| Full Docker suite | The full run collected 423 cases. 422 passed and the new planner fixture failed because both chosen lessons were available. I made the unavailable lesson explicit in the fixture. The Docker-enabled rerun passed all 74 cases across workspace, Code Lab, publication, learning engine, shared exercises and deques, including the corrected case. Across these runs all 423 distinct cases passed. |
+| Runtime scope | The suite exercised Python, C, C++, C#, Java, SQL and MongoDB using the preinstalled local images. A separate sandboxed run skipped 331 tests without Docker access. AI tests used the local mocked transport. |
+| Fresh environment | 47 tests passed across workspace, Code Lab and learning-engine modules. The dependency versions selected from the Python ranges produce upstream deprecation warnings in the test client. |
+| Static checks | Ruff passed across backend, tests, execution and scripts. The strict curriculum audit passed structural and publication checks. Coverage remains partial. |
+| Production frontend | TypeScript and Vite passed. Main JS measured 846.15 kB and the separately loaded editor 3,334.81 kB before gzip. |
+| Responsive layout | Chrome fitted the dashboard at viewport widths of 320, 390, 768, 1024 and 1440 CSS pixels. Also checked the light theme, sidebar navigation and the dark theme. |
+| Search | Ctrl+K focused the search input. Changing terms cleared previous links. Escape closed the dialog. A simulated 503 surfaced an error. The next search opened the matching company with Enter. |
+| Study planner and academy | Added and completed a block, reloaded the page, verified persistence and removed the test block. A 20% sample assessment changed the dashboard to suggest revisiting Big-O. The link opened the correct topic. |
+| Backup | Exported a 5,236,275-byte JSON download, cancelled after validation, selected the same file again, accepted replacement and verified planner persistence. An unsupported file produced a visible validation error. |
+| Application source checks | The snapshot transaction, Unicode size boundaries, query count, curriculum count, current judge signature and timezone tests are in the repository. |
+
+### Reproduce the checks
+
+```powershell
+.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe -m ruff check backend tests execution scripts
+.\.venv\Scripts\python.exe scripts/validate-content.py --strict
+.\.venv\Scripts\python.exe -m pytest tests -q -rs
+npm.cmd --prefix frontend ci
+npm.cmd --prefix frontend run build
+```
+
+For runtime acceptance, start Docker Desktop in Linux container mode and follow [the image setup](../README.md#run-on-windows) first. The default CI job can skip image-dependent cases. Run the [workspace regression tests](../tests/test_workspace.py) to reproduce the company query budget and snapshot assertions.
+
+### Browser checks on a fresh database
+
+Run these commands in a separate terminal after building the UI. Run from the repository root with the normal server and Vite stopped. The QA directory is ignored by Git.
+
+```powershell
+$qaPath = Join-Path $PWD ("test-results/browser-" + [guid]::NewGuid().ToString("N"))
+$env:CSFORGE_DATA_DIR = $qaPath
+$env:CSFORGE_DATABASE_URL = "sqlite:///$qaPath/browser.db"
+$env:CSFORGE_AI_ENABLED = "false"
+.\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 5173
+```
+
+Open [the QA workspace](http://127.0.0.1:5173). Confirm the fresh planner is empty before creating records. Create a note, download a backup, edit the note and open the file twice. Cancel the first replacement and verify the edit. Approve the second replacement and verify the saved text. Import `{}` and verify the error and retained note. Close the QA server with Ctrl+C and close its PowerShell window afterward.
+
+## Local availability repair: 13 December 2026
+
+Six launcher tests, Ruff and the frontend production build passed. Real background startup, ownership-checked stop and reuse passed. The server remains running after the launcher exits. Local root, Academy, health and catalog endpoints returned HTTP 200; the existing browser tab reloaded successfully with no failed-fetch text or warning/error logs. Current published coverage remains 100 deep lessons / 271 canonical questions. No database reset or restore. See [local access fix](LOCAL_ACCESS_FIX.md) and `local-access-restored.jpg`.
+
+## Deque publication and clean C# compiler: 11 December 2026
+
+**10 new targeted tests passed, zero skipped**, bringing this continuation to 40 distinct affected checks. They cover independent middle/deck models, exhaustive eligible index subsets, nonlinear-budget brute force, randomized four-endpoint rings, five negative starters and canonical/private-safe API mappings. Initial review: 16 changed records, 355 unchanged certificates reused, 19 successful executions. Browser-discovered nullable cast warning corrected and re-reviewed with six targeted executions. All 100 lesson / 271 question certificates now match. Ruff lint/format passed for 122 files; strict/hash/debt and whitespace checks passed. No frontend rebuild was needed.
+
+The actual C# browser starter failed at capacity three, passed at capacity one, and after two Monaco corrections passed six fixtures with four private outputs withheld. Compiler result: zero warnings/errors, with the known nonfatal .NET workload notice. A 100% assessment and real QA restart retained exact 798-byte source SHA `ec314227825684a0eb22d48e779eaa4168607054556637c253483f5409e5770e`, revision-2 evidence and one completed unit. No browser warning/error logs or horizontal overflow. Actual screenshots: `deque-07-csharp-graded.jpg`, `deque-07-persisted.jpg`, `deque-07-local-academy.jpg`.
+
+All personal-table fingerprints remained unchanged; integrity/FK checks passed. Corrective backup: `pre-content-publication-csforge-20261211-191809-661158.db`. Real backup validation accepted 1,860 records / 7,810,125 bytes without restoring. Actual coverage: 100 deep lessons, 26 introductions, 271 canonical questions, 16 DSA topics at minimum; 258 incomplete topics including 47 DSA. The personal app remains available on port 8000 without GPT login. See [batch 07](DSA_BATCH_07.md) and [checkpoint manifest](EXECUTION_PROGRESS.json). Historical full-suite figures below remain historical.
+
+
+## Linear structures, local launcher: 11 December 2026
+
+**30 affected tests passed, zero skipped:** 19 new independent-oracle/negative-starter/API checks and 11 existing shared-exercise/output-checker regressions. The exact-hash review approved 47 changed records; 317 earlier certificates were reused. All 15 new C/C++/C#/Python/Java lesson programs and every new question reference passed isolated execution. The draft weighted-range fixture expected 15 rather than 12; corrected and verified against independent exhaustive enumeration. Ruff lint/format (117 files), strict content checks and Git whitespace checks passed. An existing TestClient deprecation warning remains. Production frontend reused; no frontend source edits.
+
+Separate QA browser work reproduced a duplicate-minimum failure, repaired one comparison in Monaco, passed six judge cases with four private outputs withheld, and scored 100% on assessment. A real QA restart retained identical source SHA `a3ba005da80b6579c601b1d97b76c765a280996a427e7c9fc0c2ea7863e47a76`, current revision evidence and one completed deep unit. The C list and Java ring examples passed; the queue trace advanced. No browser warnings/errors. The personal academy opened directly without login. Actual captures: `linear-06-local-academy.jpg`, `linear-06-linked-complexity.jpg`, `linear-06-stack-workspace.jpg`, `linear-06-stack-persisted.jpg`.
+
+The local launcher was tested starting the server and reusing the same instance. Core UI/API access works without authentication or AI keys. Personal publication preserved every personal-table fingerprint and saved `pre-content-publication-csforge-20261211-180405-393215.db`; integrity/FK checks passed. Real export validation accepted 1,835 records / 7,665,162 bytes without restoring. Actual local coverage: 99 deep lessons, 26 introductions, 265 canonical questions, 15 DSA topics at minimum, 259 incomplete topics including 48 DSA. See [batch 06](DSA_BATCH_06.md) and [checkpoint manifest](EXECUTION_PROGRESS.json). Historical full-suite results below remain historical.
+
+
 ## Prefix-sum batch: 6 November 2026
 
 All **96 deep lessons and 221 questions** have current exact-hash certificates. The changed-content review passed 15 records using 18 isolated executions, reusing 302 unchanged certificates. All five language implementations and fourteen new references passed. Five affected tests passed (four independent oracles and the two-stage publication/API check), bringing the five-batch unique total to 43. A test-file lint finding was fixed by formatting. Ruff, formatting, Git whitespace and strict source/debt checks passed. The existing frontend build was reused.

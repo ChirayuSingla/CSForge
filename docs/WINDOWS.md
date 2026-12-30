@@ -1,5 +1,7 @@
 # Windows installation and runtime setup
 
+After the one-time setup, double-click `Start CSForge.cmd` in the project folder. It starts the loopback server, waits for it to be ready, and opens http://127.0.0.1:8000 in your default browser. The server runs in the background after the launcher exits. Double-click `Stop CSForge.cmd` to stop it. After a Windows restart, launch it again before opening a bookmarked local URL. Opening an already running instance does not start a second server. ChatGPT, Codex, GPT login and API keys are not required. The launcher works with spaces in the project path. Stop verifies the recorded PID, creation time, executable and command before stopping only its own server; its PowerShell policy override applies to that process only. Startup errors are saved in `data/local/csforge-server.log`. The manual foreground commands below still stop with Ctrl+C.
+
 Use Python 3.10 or newer and Node 22 or newer from their official distributions. The tested development machine has Python 3.10 and Node 22.16. Docker Desktop is needed only to execute submitted programs. Use its Linux container engine, usually backed by WSL2. There is no need to install GCC, .NET, or Java directly on Windows for CSForge's container execution.
 
 ## Manual setup
@@ -46,12 +48,13 @@ Each program reads its test input from stdin and writes its answer to stdout. It
 | --- | --- |
 | Docker engine unavailable | Start Docker Desktop, wait for the Linux engine, and refresh runtimes |
 | Editor ready but runner unavailable | Build the image using the command in Code Lab or the all-runtime script |
-| Address already in use | Stop the previous CSForge/Vite process with Ctrl+C; do not expose the server on another interface |
+| Site cannot be reached / connection failed | Double-click `Start CSForge.cmd`, wait for startup, then reload http://127.0.0.1:8000. If startup fails, inspect `data/local/csforge-server.log` |
+| Address already in use | The launcher reuses a healthy CSForge instance. Use `Stop CSForge.cmd` for its managed server or Ctrl+C for a manual foreground server |
 | AI unavailable | Check `.env`, model, provider compatibility, and key; restart backend |
 | Formatter unavailable | Install Python dependencies into the same `.venv` used by the backend |
 | Imported project rejects a filename | Use relative, traversal-free paths with supported source/text extensions |
 | C# or Java compilation fails | Inspect compiler output; keep the documented entry class and avoid unsupported external packages |
-| Backup exceeds restore limit | Version 1 and 2 restore support backups up to 10 MB; a streaming large-backup workflow remains future work |
+| Backup exceeds restore limit | JSON export and restore support 10 MB of compact UTF-8 data. For larger workspaces, stop CSForge and copy the complete `data/local/` folder to private storage. |
 
 Defaults intentionally bind to loopback. This application has no network-user authentication and should not be exposed on a LAN or the public internet.
 

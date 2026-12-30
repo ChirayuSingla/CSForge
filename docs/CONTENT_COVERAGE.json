@@ -4,10 +4,10 @@
   "language_academies": 5,
   "modules": 80,
   "topics": 348,
-  "deep_units": 96,
-  "reviewed_units": 96,
-  "reviewed_problems": 221,
-  "coding_problems": 221,
+  "deep_units": 100,
+  "reviewed_units": 100,
+  "reviewed_problems": 271,
+  "coding_problems": 271,
   "database_exercises": 27,
   "structural_validation": "passed",
   "runtime_verification": "Use the real-runtime pytest suites; this structural audit does not execute examples.",
@@ -208,52 +208,60 @@
       "title": "Linked lists",
       "subject_id": "dsa",
       "tier": "intermediate",
-      "deep_units": [],
+      "deep_units": [
+        "chapter-roadmap-linked-lists"
+      ],
       "problems": {
-        "Easy": 0,
-        "Medium": 0,
-        "Hard": 0
+        "Easy": 5,
+        "Medium": 5,
+        "Hard": 5
       },
-      "minimum_content_ready": false
+      "minimum_content_ready": true
     },
     {
       "topic_id": "stacks",
       "title": "Stacks",
       "subject_id": "dsa",
       "tier": "intermediate",
-      "deep_units": [],
+      "deep_units": [
+        "chapter-stacks"
+      ],
       "problems": {
-        "Easy": 2,
-        "Medium": 0,
-        "Hard": 0
+        "Easy": 6,
+        "Medium": 5,
+        "Hard": 5
       },
-      "minimum_content_ready": false
+      "minimum_content_ready": true
     },
     {
       "topic_id": "queues",
       "title": "Queues",
       "subject_id": "dsa",
       "tier": "intermediate",
-      "deep_units": [],
+      "deep_units": [
+        "chapter-queues"
+      ],
       "problems": {
-        "Easy": 0,
-        "Medium": 0,
-        "Hard": 0
+        "Easy": 5,
+        "Medium": 5,
+        "Hard": 5
       },
-      "minimum_content_ready": false
+      "minimum_content_ready": true
     },
     {
       "topic_id": "roadmap-deques",
       "title": "Deques",
       "subject_id": "dsa",
       "tier": "intermediate",
-      "deep_units": [],
+      "deep_units": [
+        "chapter-roadmap-deques"
+      ],
       "problems": {
-        "Easy": 0,
-        "Medium": 0,
-        "Hard": 0
+        "Easy": 5,
+        "Medium": 5,
+        "Hard": 5
       },
-      "minimum_content_ready": false
+      "minimum_content_ready": true
     },
     {
       "topic_id": "roadmap-linear-search",
@@ -4721,10 +4729,10 @@
     }
   ],
   "database_verification": {
-    "checked_at": "2026-11-06T22:26:00+05:30",
-    "deep_lessons": 96,
-    "canonical_questions": 221,
-    "dsa_topics_meeting_practice_minimum": 12,
-    "incomplete_topics": 262
+    "checked_at": "2026-12-11T23:56:03+05:30",
+    "deep_lessons": 100,
+    "canonical_questions": 271,
+    "dsa_topics_meeting_practice_minimum": 16,
+    "incomplete_topics": 258
   }
 }

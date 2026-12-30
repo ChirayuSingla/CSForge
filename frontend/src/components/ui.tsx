@@ -101,9 +101,12 @@ export function Modal({
   useEffect(() => {
     const previous = document.activeElement as HTMLElement | null;
     const node = dialog.current;
-    node
-      ?.querySelector<HTMLElement>("input, textarea, select, button, a[href]")
-      ?.focus();
+    const initial =
+      node?.querySelector<HTMLElement>("[data-initial-focus]") ??
+      node?.querySelector<HTMLElement>(
+        "input, textarea, select, button, a[href]",
+      );
+    initial?.focus();
     const keydown = (event: KeyboardEvent) => {
       const dialogs = document.querySelectorAll('[aria-modal="true"]');
       if (dialogs[dialogs.length - 1] !== node) return;

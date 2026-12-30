@@ -1,9 +1,11 @@
 from datetime import date
 from typing import Annotated, Literal
+from urllib.parse import quote
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field, field_validator
+from sqlalchemy import case, func, literal, select, union_all
 from sqlalchemy.orm import Session
 
 from ..database.session import get_db
@@ -131,8 +133,6 @@ class BookmarkInput(BaseModel):
 
 @router.post("/bookmarks")
 def bookmark(body: BookmarkInput, db: DB):
-    from sqlalchemy import select
-
     require(db, Problem if body.kind == "problem" else Topic, body.reference)
     existing = db.scalar(select(Bookmark).where(Bookmark.kind == body.kind, Bookmark.reference == body.reference))
     if existing:
@@ -150,14 +150,25 @@ def search(db: DB, q: str = ""):
     if len(q.strip()) < 2:
         return []
     query = q.strip().lower()[:100]
-    results = []
-    for model, key, kind, route in [
-        (Topic, "title", "Lesson", "/academy/"),
-        (Problem, "title", "Problem", "/practice/"),
-        (Company, "name", "Company", "/companies?company="),
-        (Project, "name", "Project", "/lab?project="),
-    ]:
-        for row in all_rows(db, model):
-            if query in getattr(row, key).lower():
-                results.append({"id": row.id, "title": getattr(row, key), "kind": kind, "href": route + row.id})
-    return results[:25]
+    sources = [
+        (Topic.id, Topic.title, "Lesson", "/academy/"),
+        (Problem.id, Problem.title, "Problem", "/practice/"),
+        (Company.id, Company.name, "Company", "/companies?company="),
+        (Project.id, Project.name, "Project", "/lab?project="),
+    ]
+    entries = union_all(
+        *[
+            select(
+                identity.label("id"), title.label("title"), literal(kind).label("kind"), literal(route).label("route")
+            )
+            for identity, title, kind, route in sources
+        ]
+    ).subquery()
+    title = func.unicode_lower(entries.c.title)
+    position = func.instr(title, query)
+    rank = case((title == query, 0), (position == 1, 1), else_=2)
+    matches = select(entries).where(position > 0).order_by(rank, title, entries.c.kind, entries.c.id).limit(25)
+    return [
+        {"id": identity, "title": name, "kind": kind, "href": route + quote(identity, safe="")}
+        for identity, name, kind, route in db.execute(matches)
+    ]

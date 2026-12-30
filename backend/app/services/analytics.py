@@ -1,6 +1,8 @@
 from collections import defaultdict
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
+
+from sqlalchemy import func, select
 
 from ..models.entities import (
     Activity,
@@ -9,79 +11,88 @@ from ..models.entities import (
     LessonAttempt,
     PlannerTask,
     Preference,
-    ProblemAttempt,
     Project,
     Revision,
     Topic,
 )
-from .common import all_rows, serialize
+from .common import serialize
+from .practice import practice_progress
 
 
 def profile(db):
-    attempts = sorted(all_rows(db, LessonAttempt), key=lambda attempt: attempt.created_at)
-    results = defaultdict(list)
-    for attempt in attempts:
-        results[attempt.topic_id].append(attempt.score)
-    topics = {t.id: t for t in all_rows(db, Topic)}
+    ranked = select(
+        LessonAttempt.topic_id,
+        LessonAttempt.score,
+        func.count().over(partition_by=LessonAttempt.topic_id).label("total"),
+        func.row_number()
+        .over(
+            partition_by=LessonAttempt.topic_id,
+            order_by=(LessonAttempt.created_at.desc(), LessonAttempt.id.desc()),
+        )
+        .label("position"),
+    ).subquery()
+    query = (
+        select(Topic.id, Topic.title, Topic.subject_id, func.avg(ranked.c.score), func.max(ranked.c.total))
+        .join(ranked, ranked.c.topic_id == Topic.id)
+        .where(ranked.c.position <= 3)
+        .group_by(Topic.id, Topic.title, Topic.subject_id)
+        .order_by(Topic.id)
+    )
     return [
-        {
-            "id": key,
-            "title": topics[key].title,
-            "subject_id": topics[key].subject_id,
-            "score": round(sum(scores[-3:]) / len(scores[-3:]), 1),
-            "attempts": len(scores),
-        }
-        for key, scores in results.items()
+        {"id": identity, "title": title, "subject_id": subject, "score": round(score, 1), "attempts": count}
+        for identity, title, subject, score, count in db.execute(query)
     ]
 
 
-def dashboard(db):
+def dashboard(db, *, at=None):
     settings = db.get(Preference, "general")
     pref = settings.value if settings else {}
     zone = ZoneInfo(pref.get("timezone", "Asia/Kolkata"))
-    today = datetime.now(zone).date()
-    activities = sorted(all_rows(db, Activity), key=lambda a: a.created_at)
+    today = (at or datetime.now(zone)).astimezone(zone).date()
+    tomorrow = datetime.combine(today + timedelta(days=1), datetime.min.time(), zone)
+    cutoff = tomorrow.astimezone(timezone.utc).isoformat()
     daily = defaultdict(int)
     active_dates = set()
-    for activity in activities:
-        day = datetime.fromisoformat(activity.created_at).astimezone(zone).date()
-        daily[day] += activity.xp
-        if activity.xp > 0:
+    for created_at, points in db.execute(select(Activity.created_at, Activity.xp)):
+        day = datetime.fromisoformat(created_at).astimezone(zone).date()
+        daily[day] += points
+        if points > 0:
             active_dates.add(day)
     streak, cursor = 0, today if today in active_dates else today - timedelta(days=1)
     while cursor in active_dates:
         streak += 1
         cursor -= timedelta(days=1)
     proficiency = profile(db)
-    problems = all_rows(db, ProblemAttempt)
-    solved = {p.problem_id for p in problems if p.status == "passed"}
-    weekly_solved = {
-        p.problem_id
-        for p in problems
-        if p.status == "passed"
-        and datetime.fromisoformat(p.created_at).astimezone(zone).date() >= today - timedelta(days=6)
-    }
-    completed = {a.topic_id for a in all_rows(db, LessonAttempt) if a.score >= 80}
-    xp = sum(a.xp for a in activities)
+    week_start = datetime.combine(today - timedelta(days=6), datetime.min.time(), zone)
+    progress = practice_progress(db)
+    solves = [row.last_solved for row in progress.values() if row.last_solved]
+    solved = len(solves)
+    weekly_solved = sum(week_start <= datetime.fromisoformat(stamp).astimezone(zone) < tomorrow for stamp in solves)
+    completed = db.scalar(select(func.count(LessonAttempt.topic_id.distinct())).where(LessonAttempt.score >= 80))
+    xp = sum(daily.values())
     weak = sorted([p for p in proficiency if p["score"] < 80], key=lambda p: p["score"])
-    revisions = [serialize(r) for r in all_rows(db, Revision) if r.due_at[:10] <= str(today)]
-    for revision in revisions:
-        topic = db.get(Topic, revision["topic_id"])
-        revision["title"] = topic.title
-    targets = [serialize(c) for c in all_rows(db, Company) if c.targeted]
-    interviews = [i for i in all_rows(db, Interview) if i.status == "completed"]
+    due = (
+        select(Revision, Topic.title)
+        .join(Topic, Revision.topic_id == Topic.id)
+        .where(Revision.due_at < cutoff)
+        .order_by(Revision.due_at, Revision.topic_id)
+    )
+    revisions = [{**serialize(row), "title": title} for row, title in db.execute(due)]
+    targets = [serialize(c) for c in db.scalars(select(Company).where(Company.targeted))]
+    recent = select(Activity).order_by(Activity.created_at.desc(), Activity.id.desc()).limit(8)
+    planner = select(PlannerTask).where(PlannerTask.date == str(today))
     return {
         "today": str(today),
         "xp": xp,
         "level": 1 + xp // 250,
         "daily_xp": daily[today],
         "streak": streak,
-        "solved": len(solved),
-        "weekly_solved": len(weekly_solved),
-        "attempted": len({p.problem_id for p in problems}),
-        "lessons_completed": len(completed),
-        "project_count": len(all_rows(db, Project)),
-        "interviews_completed": len(interviews),
+        "solved": solved,
+        "weekly_solved": weekly_solved,
+        "attempted": len(progress),
+        "lessons_completed": completed,
+        "project_count": db.scalar(select(func.count()).select_from(Project)),
+        "interviews_completed": db.scalar(select(func.count()).where(Interview.status == "completed")),
         "proficiency": proficiency,
         "weak_topics": weak,
         "revisions": revisions,
@@ -89,8 +100,8 @@ def dashboard(db):
         "weekly": [
             {"date": str(today - timedelta(days=i)), "xp": daily[today - timedelta(days=i)]} for i in reversed(range(7))
         ],
-        "recent": [serialize(a) for a in reversed(activities[-8:])],
-        "planner": [serialize(t) for t in all_rows(db, PlannerTask) if t.date == str(today)],
+        "recent": [serialize(a) for a in db.scalars(recent)],
+        "planner": [serialize(t) for t in db.scalars(planner)],
         "achievements": [
             {
                 "title": "First principles",
@@ -119,9 +130,15 @@ def dashboard(db):
             ]
             or [
                 {
-                    "title": "Build a strong foundation",
-                    "reason": "Take the Big-O assessment to establish your first proficiency score.",
+                    "title": "Start with Big-O",
+                    "reason": "Take the Big-O assessment to establish your first topic score.",
                     "href": "/academy/big-o",
+                }
+                if not proficiency
+                else {
+                    "title": "Practice a problem",
+                    "reason": "Your assessed topics average at least 80% each. Try applying one in code.",
+                    "href": "/practice",
                 }
             ]
         ),

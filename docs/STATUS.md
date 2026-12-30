@@ -1,6 +1,26 @@
 # Development checklist and remaining work
 
-## Current: prefix-sum batch, 6 November 2026
+## Engineering review
+
+The [review](ENGINEERING_REVIEW.md) covers practice versioning, backup consistency, analytics, company planning and workspace search. The [verification record](VERIFICATION.md) includes setup and browser checks with a separate QA database. Curriculum publication history follows below.
+
+## Curriculum: deques and seven preserved checkpoints, 11 December 2026
+
+The app now contains **100 deep lessons, 26 preserved introductions and 271 canonical questions**. Sixteen DSA topics meet the content/practice minimum. **258 topics remain incomplete, including 47 DSA topics.** This continuation completed linked lists, stacks, queues and deques: four chapters, twenty five-language programs and fifty new canonical questions, plus nine relevant mappings to existing identities.
+
+Forty distinct affected tests passed in this continuation, including ten deque tests; 72 distinct tests are recorded cumulatively across seven batches. Browser QA verified real Python/C# Monaco repairs, private judging, server-scored assessment, clean final C# compilation and exact code/evidence persistence through process restarts. Personal records remained unchanged. Source/database checkpoints and exact hashes support recovery. See [batch 07](DSA_BATCH_07.md), [batch 06](DSA_BATCH_06.md), [verification](VERIFICATION.md) and [progress manifest](EXECUTION_PROGRESS.json).
+
+Direct local access is available through `Start CSForge.cmd` without GPT login. Next: the two preserved monotonic-stack curriculum IDs. The full course and richer lifecycle work remain unfinished.
+
+## Historical: linear structures, local access, 11 December 2026
+
+Six published batches complete the recorded minimum for fourteen previously incomplete DSA topics. The app contains **99 deep lessons, 26 preserved introductions and 265 canonical questions**. Fifteen DSA topics meet the content/practice minimum. **259 topics remain incomplete, including 48 DSA topics.** The latest batch added three chapters, fifteen real five-language implementations and 44 distinct questions; the two old bracket exercises remain preserved without relying on their overlap to meet the Easy minimum.
+
+Thirty affected tests passed with zero skips (19 new and 11 existing); the cumulative distinct affected-test count across six batches is 62. Browser QA verified a real Monaco repair, six judge fixtures, private-output withholding, assessment and exact source/evidence persistence after restart. Personal-table fingerprints stayed unchanged. No frontend rebuild was needed. See [batch 06](DSA_BATCH_06.md), [verification](VERIFICATION.md) and [checkpoints](EXECUTION_PROGRESS.json).
+
+Double-click `Start CSForge.cmd` for direct local access without GPT login; no ChatGPT/Codex process or API key is required. Next are deques and monotonic-stack foundations/advanced topics. The broader course and richer lifecycle work remain incomplete.
+
+## Historical: prefix-sum batch, 6 November 2026
 
 Five published batches complete the recorded minimum for eleven previously incomplete DSA topics. The local app contains **96 reviewed deep lessons, 26 preserved introductions and 221 canonical questions**. Twelve DSA topics meet the practice minimum, including the previously ready arrays topic. **262 topics remain incomplete, including 51 DSA topics.**
 

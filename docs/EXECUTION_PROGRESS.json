@@ -20,7 +20,7 @@
     "Review certificates already cache unchanged hashes. Preserve and reuse them.",
     "No schema reset or migration is needed for the first content batch."
   ],
-  "active_batch": "dsa-prefix-sums-05",
+  "active_batch": "local-access-fix-20261213",
   "batches": [
     {
       "id": "dsa-foundations-01",
@@ -721,15 +721,372 @@
         "source_archive": "data\\local\\checkpoints\\dsa-prefix-sums-05-20261106-223034-004481\\source.zip",
         "database_snapshot": "data\\local\\checkpoints\\dsa-prefix-sums-05-20261106-223034-004481\\database.db"
       }
+    },
+    {
+      "id": "dsa-linear-structures-06",
+      "subject": "dsa",
+      "topic_ids": [
+        "roadmap-linked-lists",
+        "stacks",
+        "queues"
+      ],
+      "status": "completed",
+      "checklist": {
+        "inspect_existing": true,
+        "author_missing_lessons": true,
+        "author_missing_practice": true,
+        "validate_educational_structure": true,
+        "verify_five_language_examples": true,
+        "verify_reference_solutions": true,
+        "publish": true,
+        "browser_verify": true,
+        "update_database_counts": true,
+        "recoverable_checkpoint": true
+      },
+      "results": {
+        "baseline": {
+          "deep_lessons": 96,
+          "canonical_questions": 221,
+          "incomplete_topics": 262
+        },
+        "human_reviewed": false,
+        "new_deep_lessons": 3,
+        "new_question_counts": {
+          "Easy": 14,
+          "Medium": 15,
+          "Hard": 15,
+          "total": 44,
+          "standalone": 41,
+          "inline": 3
+        },
+        "five_language_implementations_verified": 15,
+        "review": {
+          "main_passed_records": 46,
+          "unchanged_certificates_reused": 317,
+          "main_successful_runtime_executions": 55,
+          "corrective_executions": 1,
+          "all_lessons_current": 99,
+          "all_questions_current": 265
+        },
+        "authoring_stage": "published",
+        "practice_per_topic": {
+          "roadmap-linked-lists": {
+            "Easy": 5,
+            "Medium": 5,
+            "Hard": 5
+          },
+          "stacks": {
+            "Easy": 6,
+            "Medium": 5,
+            "Hard": 5
+          },
+          "queues": {
+            "Easy": 5,
+            "Medium": 5,
+            "Hard": 5
+          }
+        },
+        "published": {
+          "deep_lessons": 99,
+          "introductions": 26,
+          "canonical_questions": 265,
+          "dsa_topics_at_minimum": 15,
+          "incomplete_topics": 259,
+          "incomplete_dsa_topics": 48
+        },
+        "affected_checks": {
+          "passed": 30,
+          "new": 19,
+          "existing_shared_and_checker": 11,
+          "skipped": 0,
+          "unique_across_six_batches": 62
+        },
+        "browser": {
+          "faulty_sample_reproduced": true,
+          "one_character_monaco_repair": true,
+          "graded_cases_passed": 6,
+          "private_cases_withheld": 4,
+          "coding_first_pass_xp": 25,
+          "assessment_percent": 100,
+          "assessment_first_pass_xp": 40,
+          "restart_exact_source_persistence": true,
+          "restart_completed_unit_and_evidence_persistence": true,
+          "source_sha256": "a3ba005da80b6579c601b1d97b76c765a280996a427e7c9fc0c2ea7863e47a76",
+          "c_linked_example_passed": true,
+          "java_queue_example_passed": true,
+          "queue_trace_advanced": true,
+          "personal_read_only_academy_verified": true,
+          "warnings": 0,
+          "errors": 0
+        },
+        "personal_preservation": {
+          "all_fingerprints_unchanged": true,
+          "integrity": "ok",
+          "foreign_key_issues": 0,
+          "export_valid": true,
+          "export_records": 1835,
+          "export_bytes": 7665162
+        },
+        "frontend": "Existing production bundle reused; no frontend edits"
+      },
+      "failures": [
+        {
+          "phase": "draft reference review",
+          "issue": "Weighted-range fixture expected 15 but the three nonzero interval contributions are 4+2+6=12.",
+          "status": "Corrected to 12; isolated reference and exhaustive direct-interval oracle passed."
+        }
+      ],
+      "remaining": [],
+      "files_changed": [
+        "Start CSForge.cmd",
+        "README.md",
+        "scripts/open-local.py",
+        "scripts/checkpoint-content.py",
+        "backend/app/modules/learning/linear_content.py",
+        "backend/app/modules/learning/linear_languages.py",
+        "backend/app/modules/learning/curriculum.py",
+        "backend/app/modules/learning/engine.py",
+        "backend/app/modules/learning/publication_manifest.json",
+        "backend/app/modules/leetcode/linear_pack.py",
+        "backend/app/modules/leetcode/linear_programs.py",
+        "backend/app/modules/leetcode/bank.py",
+        "tests/test_linear_batch.py",
+        "docs/WINDOWS.md",
+        "docs/DSA_BATCH_06.md",
+        "docs/STATUS.md",
+        "docs/VERIFICATION.md",
+        "docs/CONTENT_BACKLOG.json",
+        "docs/CONTENT_COVERAGE.json",
+        "docs/EXECUTION_PROGRESS.json",
+        "docs/INCOMPLETE_TOPICS.md",
+        "docs/screenshots/linear-06-local-academy.jpg",
+        "docs/screenshots/linear-06-stack-workspace.jpg",
+        "docs/screenshots/linear-06-stack-persisted.jpg",
+        "docs/screenshots/linear-06-linked-complexity.jpg"
+      ],
+      "checkpoint": {
+        "created_at": "2026-12-11T18:10:06.873943+05:30",
+        "source_archive": "data\\local\\checkpoints\\dsa-linear-structures-06-20261211-181006-873943\\source.zip",
+        "database_snapshot": "data\\local\\checkpoints\\dsa-linear-structures-06-20261211-181006-873943\\database.db"
+      }
+    },
+    {
+      "id": "dsa-deques-07",
+      "subject": "dsa",
+      "topic_ids": [
+        "roadmap-deques"
+      ],
+      "status": "completed",
+      "checklist": {
+        "inspect_existing": true,
+        "author_missing_lessons": true,
+        "author_missing_practice": true,
+        "validate_educational_structure": true,
+        "verify_five_language_examples": true,
+        "verify_reference_solutions": true,
+        "publish": true,
+        "browser_verify": true,
+        "update_database_counts": true,
+        "recoverable_checkpoint": true
+      },
+      "results": {
+        "baseline": {
+          "deep_lessons": 99,
+          "canonical_questions": 265,
+          "incomplete_topics": 259
+        },
+        "human_reviewed": false,
+        "new_deep_lessons": 1,
+        "new_question_counts": {
+          "Easy": 0,
+          "Medium": 4,
+          "Hard": 2,
+          "total": 6,
+          "standalone": 5,
+          "inline": 1
+        },
+        "canonical_questions_reused": 9,
+        "practice_per_topic": {
+          "Easy": 5,
+          "Medium": 5,
+          "Hard": 5
+        },
+        "five_language_implementations_verified": 5,
+        "review": {
+          "changed_records_passed": 16,
+          "unchanged_certificates_reused": 355,
+          "runtime_executions": 19,
+          "all_lessons_current": 100,
+          "all_questions_current": 271,
+          "targeted_corrective_executions": 6
+        },
+        "authoring_stage": "published",
+        "published": {
+          "deep_lessons": 100,
+          "introductions": 26,
+          "canonical_questions": 271,
+          "dsa_topics_at_minimum": 16,
+          "incomplete_topics": 258,
+          "incomplete_dsa_topics": 47
+        },
+        "affected_checks": {
+          "passed": 10,
+          "skipped": 0,
+          "unique_across_seven_batches": 72,
+          "unique_this_continuation": 40
+        },
+        "shared_grading_signatures_unchanged": 9,
+        "browser": {
+          "language": "csharp",
+          "faulty_starter_reproduced": true,
+          "graded_cases_passed": 6,
+          "private_cases_withheld": 4,
+          "coding_first_pass_xp": 25,
+          "assessment_percent": 100,
+          "assessment_first_pass_xp": 40,
+          "revision": 2,
+          "restart_exact_source_persistence": true,
+          "restart_completed_unit_and_evidence_persistence": true,
+          "source_sha256": "ec314227825684a0eb22d48e779eaa4168607054556637c253483f5409e5770e",
+          "compiler_warnings": 0,
+          "compiler_errors": 0,
+          "browser_warnings": 0,
+          "browser_errors": 0,
+          "horizontal_overflow": false
+        },
+        "personal_preservation": {
+          "all_fingerprints_unchanged": true,
+          "integrity": "ok",
+          "foreign_key_issues": 0,
+          "export_valid": true,
+          "export_records": 1860,
+          "export_bytes": 7810125
+        },
+        "frontend": "Existing production bundle reused; no frontend edits"
+      },
+      "failures": [
+        {
+          "phase": "C# browser execution",
+          "issue": "The input parser cast null to a non-nullable char array, producing warning CS8600.",
+          "status": "Fixed to (char[]?)null, re-reviewed and republished; final real C# compilation reports zero warnings/errors. Existing QA source was preserved and manually corrected."
+        },
+        {
+          "phase": "screenshot",
+          "issue": "The wrapper screenshot call temporarily could not capture.",
+          "status": "Used the documented tab screenshot API; actual graded/persistence/local images captured."
+        },
+        {
+          "phase": "final whitespace check",
+          "issue": "The coverage generator emitted two final newlines, which Git flagged.",
+          "status": "Trimmed the generated Markdown before its final newline; regenerated and whitespace check passed."
+        }
+      ],
+      "remaining": [],
+      "files_changed": [
+        "backend/app/modules/learning/deque_content.py",
+        "backend/app/modules/learning/deque_languages.py",
+        "backend/app/modules/learning/curriculum.py",
+        "backend/app/modules/learning/engine.py",
+        "backend/app/modules/learning/publication_manifest.json",
+        "backend/app/modules/leetcode/deque_pack.py",
+        "backend/app/modules/leetcode/deque_programs.py",
+        "backend/app/modules/leetcode/bank.py",
+        "tests/test_deque_batch.py",
+        "README.md",
+        "docs/DSA_BATCH_07.md",
+        "docs/STATUS.md",
+        "docs/VERIFICATION.md",
+        "docs/CONTENT_BACKLOG.json",
+        "docs/CONTENT_COVERAGE.json",
+        "docs/EXECUTION_PROGRESS.json",
+        "docs/INCOMPLETE_TOPICS.md",
+        "docs/screenshots/deque-07-csharp-graded.jpg",
+        "docs/screenshots/deque-07-persisted.jpg",
+        "docs/screenshots/deque-07-local-academy.jpg",
+        "scripts/sync-content-status.py"
+      ],
+      "checkpoint": {
+        "created_at": "2026-12-12T01:07:57.616452+05:30",
+        "source_archive": "data\\local\\checkpoints\\dsa-deques-07-20261212-010757-616452\\source.zip",
+        "database_snapshot": "data\\local\\checkpoints\\dsa-deques-07-20261212-010757-616452\\database.db"
+      }
+    },
+    {
+      "id": "local-access-fix-20261213",
+      "type": "maintenance",
+      "subject": "platform",
+      "topic_ids": [],
+      "status": "completed",
+      "checklist": {
+        "diagnose": true,
+        "fix_launcher": true,
+        "test_background_lifetime": true,
+        "test_stop_and_reuse": true,
+        "build_frontend": true,
+        "browser_verify": true,
+        "update_documentation": true,
+        "recoverable_checkpoint": true
+      },
+      "results": {
+        "cause": "No server listening on port 8000; previous launcher depended on a console lifetime.",
+        "tests_passed": 6,
+        "tests_skipped": 0,
+        "frontend_build": "passed",
+        "lint": "passed",
+        "real_start_stop_reuse": "passed",
+        "background_server_survives_launcher_exit": true,
+        "http_routes_verified": [
+          "/api/health",
+          "/",
+          "/academy",
+          "/api/learning/catalog"
+        ],
+        "browser_failed_fetch_absent": true,
+        "browser_warnings": 0,
+        "browser_errors": 0,
+        "deep_lessons": 100,
+        "canonical_questions": 271,
+        "database_reset_or_restore": false
+      },
+      "files_changed": [
+        "scripts/open-local.py",
+        "scripts/stop-local.ps1",
+        "Start CSForge.cmd",
+        "Stop CSForge.cmd",
+        "scripts/checkpoint-content.py",
+        "frontend/src/services/api.ts",
+        "tests/test_local_launcher.py",
+        "README.md",
+        "docs/WINDOWS.md",
+        "docs/LOCAL_ACCESS_FIX.md",
+        "docs/VERIFICATION.md",
+        "docs/EXECUTION_PROGRESS.json",
+        "docs/screenshots/local-access-restored.jpg"
+      ],
+      "failures": [],
+      "remaining": [],
+      "checkpoint": {
+        "created_at": "2026-12-13T22:08:28.817714+05:30",
+        "source_archive": "data\\local\\checkpoints\\local-access-fix-20261213-20261213-220828-817714\\source.zip",
+        "database_snapshot": "data\\local\\checkpoints\\local-access-fix-20261213-20261213-220828-817714\\database.db"
+      }
     }
   ],
   "next_batch": {
-    "id": "dsa-linear-structures-06",
+    "id": "dsa-monotonic-08",
     "topic_ids": [
-      "roadmap-linked-lists",
-      "stacks",
-      "queues"
+      "roadmap-monotonic-stack",
+      "dsa-monotonic-stacks"
     ],
-    "strategy": "Retain existing introductions; complete pointer and boundary invariants, five-language programs and distinct judged exercises."
+    "strategy": "Preserve both IDs, teach foundations and advanced contribution counting without cloned assignments."
+  },
+  "local_access": {
+    "requested": "Direct local access without GPT login",
+    "launcher": "Start CSForge.cmd",
+    "url": "http://127.0.0.1:8000",
+    "status": "Repaired and verified: detached background server, ownership-checked stop, launcher reuse and live browser/API checks",
+    "updated_at": "2026-12-13T22:08:26.731695+05:30",
+    "stop_launcher": "Stop CSForge.cmd",
+    "server_log": "data/local/csforge-server.log"
   }
 }

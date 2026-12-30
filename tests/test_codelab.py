@@ -110,6 +110,20 @@ def test_problem_submission_uses_hidden_cases_and_awards_once(client, monkeypatc
     assert client.post("/api/problems/array-total/submit", json={"project_id": p["id"]}).json()["xp_awarded"] == 0
     assert client.get("/api/problems").json()[0]["status"] == "solved"
     assert client.get("/api/dashboard").json()["solved"] == 1
+    from backend.app.database.session import SessionLocal
+    from backend.app.models.entities import Problem
+
+    with SessionLocal() as db:
+        problem = db.get(Problem, "array-total")
+        problem.data = {**problem.data, "constraints": "Revised constraints"}
+        db.commit()
+    old = client.get("/api/problems").json()[0]
+    assert old["status"] == "needs_revision" and old["attempts"] == 2
+    dashboard = client.get("/api/dashboard").json()
+    assert dashboard["solved"] == dashboard["weekly_solved"] == 0
+    assert dashboard["attempted"] == 1 and dashboard["xp"] == 60
+    assert client.post("/api/problems/array-total/submit", json={"project_id": p["id"]}).json()["xp_awarded"] == 0
+    assert client.get("/api/dashboard").json()["weekly_solved"] == 1
 
 
 def test_problem_secrets_not_exposed_and_progressive_hints(client):

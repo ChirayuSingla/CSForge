@@ -38,6 +38,10 @@ def normalized_tables(data):
 
 
 def export_backup(db):
+    # Python's sqlite3 legacy transaction mode doesn't begin a snapshot on SELECT.
+    connection = db.connection()
+    if not connection.connection.driver_connection.in_transaction:
+        connection.exec_driver_sql("BEGIN")
     return {
         "format": "csforge",
         "version": 3,
@@ -48,7 +52,8 @@ def export_backup(db):
 def validate_backup(data):
     if (
         data.get("format") != "csforge"
-        or data.get("version") not in (1, 2, 3)
+        or type(data.get("version")) is not int
+        or data["version"] not in (1, 2, 3)
         or not isinstance(data.get("tables"), dict)
     ):
         raise HTTPException(422, "Unsupported backup format")
@@ -58,14 +63,19 @@ def validate_backup(data):
     )
     if set(tables) != expected:
         raise HTTPException(422, "Backup tables do not match this application version")
-    tables = normalized_tables(data)
-    if len(json.dumps(data).encode()) > 10_000_000:
-        raise HTTPException(422, "Backup exceeds the 10 MB restore limit")
     try:
+        if len(json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False).encode()) > 10_000_000:
+            raise HTTPException(422, "Backup exceeds the 10 MB restore limit")
         for table in TABLES:
-            rows = tables[table.name]
+            rows = tables.get(table.name, [])
             if not isinstance(rows, list) or len(rows) > 50000:
                 raise ValueError("Invalid record count")
+            if data["version"] < 3 and table.name == "lesson_units":
+                if any(not isinstance(unit, dict) for unit in rows):
+                    raise ValueError("Invalid legacy unit")
+        tables = normalized_tables(data)
+        for table in TABLES:
+            rows = tables[table.name]
             keys = {c.name for c in table.columns}
             for row in rows:
                 if not isinstance(row, dict) or set(row) != keys:
@@ -87,12 +97,15 @@ def validate_backup(data):
                     if col.name.endswith("_at"):
                         datetime.fromisoformat(value)
         projects = {p["id"]: p for p in tables["projects"]}
+        files = {}
+        for file in tables["project_files"]:
+            files.setdefault(file["project_id"], []).append(file)
         from ..modules.code_execution.runtimes import LANGUAGES
 
         for p in projects.values():
             if p["language"] not in LANGUAGES:
                 raise ValueError("Unsupported project language")
-            ProjectUpdate(name=p["name"], files=[f for f in tables["project_files"] if f["project_id"] == p["id"]])
+            ProjectUpdate(name=p["name"], files=files.get(p["id"], []))
         for version in tables["code_versions"]:
             ProjectUpdate(name="snapshot", files=version["files"])
         for p in tables["preferences"]:
@@ -109,6 +122,20 @@ def validate_backup(data):
             CompanyInput.model_validate({"name": company["name"], **company["data"]})
             if any(identity not in topic_ids for identity in company["data"]["priorities"]):
                 raise ValueError("Unknown preparation topic")
+        from ..modules.leetcode.bank import grading_signature
+
+        for problem in tables["problems"]:
+            if not isinstance(problem["data"], dict) or not isinstance(problem["data"].get("tests"), list):
+                raise ValueError("Invalid practice data")
+            if not problem["data"]["tests"] or any(
+                not isinstance(case, dict) or not {"stdin", "expected"} <= case.keys()
+                for case in problem["data"]["tests"]
+            ):
+                raise ValueError("Invalid practice tests")
+            grading_signature(problem["data"])
+        for attempt in tables["problem_attempts"]:
+            if not isinstance(attempt["result"], dict):
+                raise ValueError("Invalid practice result")
         for attempt in tables["lesson_attempts"]:
             if not 0 <= attempt["score"] <= 100:
                 raise ValueError("Invalid assessment score")
@@ -184,7 +211,7 @@ def validate_backup(data):
                         conn.execute(insert(table), tables[table.name])
         finally:
             check.dispose()
-    except (SQLAlchemyError, ValueError, TypeError, KeyError, AttributeError):
+    except (SQLAlchemyError, ValueError, TypeError, KeyError, AttributeError, OverflowError, RecursionError):
         raise HTTPException(
             422, "Backup failed schema, file-safety, or relational-integrity validation. Your data was not changed."
         )

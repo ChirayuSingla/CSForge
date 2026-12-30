@@ -71,7 +71,7 @@ def main():
                 f"- **{row['title']}** (`{row['topic_id']}`, {row['tier']}): {reason}; {counts['Easy']} Easy / {counts['Medium']} Medium / {counts['Hard']} Hard shared questions."
             )
         lines.append("")
-    (ROOT / "docs/INCOMPLETE_TOPICS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / "docs/INCOMPLETE_TOPICS.md").write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
     print(json.dumps(source["database_verification"], indent=2))
 
 

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useApi } from "../hooks/useApi";
 import { api, download } from "../services/api";
 import {
@@ -15,9 +15,12 @@ export default function Settings() {
   const { data: provider } = useApi("/ai/status");
   const [message, setMessage] = useState("");
   const [err, setErr] = useState("");
+  const fileInput = useRef<HTMLInputElement>(null);
+  const [busy, setBusy] = useState(false);
   if (error) return <ErrorMessage message={error} />;
   if (!s) return <Loading />;
   const save = async () => {
+    setMessage("");
     try {
       await api("/settings", "PUT", s);
       document.documentElement.dataset.theme = s.theme;
@@ -31,10 +34,11 @@ export default function Settings() {
   return (
     <>
       <PageHeading
-        eyebrow="MAKE IT YOURS"
+        eyebrow="PREFERENCES"
         title="Workspace settings"
-        description="Your goals, your tools, your pace."
+        description="Set your study goals, appearance and timezone."
       />
+
       <ErrorMessage message={err} />
       {message && (
         <div role="status" className="success">
@@ -149,63 +153,79 @@ export default function Settings() {
           </Card>
           <Card>
             <div className="section-heading">
-              <h3>Your data, under your control</h3>
+              <h3>Workspace backup</h3>
               <ShieldCheck size={18} className="accent" />
             </div>
             <p className="muted">
               Export a portable JSON backup of projects, assessments, notes,
-              goals, and history. Backups contain your personal data.
+              goals, and history. The server validates each export. Restore accepts up to 10 MB of compact JSON.
             </p>
+            {busy && <p role="status">Checking backup records...</p>}
             <div className="button-row">
               <Button
                 variant="secondary"
+                disabled={busy}
                 onClick={async () => {
                   try {
-                    download(await api("/backup"), "csforge-backup.json");
+                    setMessage("");
+                    setErr("");
+                    setBusy(true);
+                    const snapshot = await api("/backup");
+                    download(snapshot, "csforge-backup.json");
+                    setMessage(
+                      "Backup validated. Check your browser downloads for csforge-backup.json.",
+                    );
                   } catch (e) {
                     setErr((e as Error).message);
+                  } finally {
+                    setBusy(false);
                   }
                 }}
               >
                 <Download size={15} /> Export backup
               </Button>
-              <label className="button secondary file-button">
+              <Button
+                variant="secondary"
+                disabled={busy}
+                onClick={() => fileInput.current?.click()}
+              >
                 <Upload size={15} /> Restore backup
-                <input
-                  hidden
-                  type="file"
-                  accept=".json"
-                  onChange={async (e) => {
-                    const f = e.target.files?.[0];
-                    if (!f) return;
-                    try {
-                      if (f.size > 10_000_000)
-                        throw new Error(
-                          "Restore supports backup files up to 10 MB.",
-                        );
-                      const body = JSON.parse(await f.text());
-                      const result = await api(
-                        "/backup/validate",
-                        "POST",
-                        body,
+              </Button>
+              <input
+                ref={fileInput}
+                hidden
+                disabled={busy}
+                type="file"
+                accept=".json"
+                onChange={async (e) => {
+                  setMessage("");
+                  setErr("");
+                  const f = e.target.files?.[0];
+                  e.target.value = "";
+                  if (!f) return;
+                  setBusy(true);
+                  try {
+                    if (f.size > 12_000_000)
+                      throw new Error(
+                        "Choose a JSON file up to 12 MB. Its compact contents must fit within 10 MB.",
                       );
-                      if (
-                        window.confirm(
-                          `Validated ${result.records} records. Replace your current local data with this backup? Export a backup first if needed.`,
-                        )
-                      ) {
-                        await api("/backup/restore", "POST", body);
-                        setMessage(
-                          "Backup restored. Reload the workspace to refresh all views.",
-                        );
-                      }
-                    } catch (err) {
-                      setErr((err as Error).message);
+                    const body = JSON.parse(await f.text());
+                    const result = await api("/backup/validate", "POST", body);
+                    if (
+                      window.confirm(
+                        `Validated ${result.records} records. Replace your current local data with this backup? Export a backup first if needed.`,
+                      )
+                    ) {
+                      await api("/backup/restore", "POST", body);
+                      window.location.reload();
                     }
-                    e.target.value = "";
-                  }}
-                />
-              </label>
+                  } catch (err) {
+                    setErr((err as Error).message);
+                  } finally {
+                    setBusy(false);
+                  }
+                }}
+              />
             </div>
           </Card>
         </div>

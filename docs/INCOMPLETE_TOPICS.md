@@ -1,13 +1,9 @@
 # Incomplete Learning Academy topics
 
-Verified against the applied database and reviewed source at 2026-11-06T22:26:00+05:30. A topic is listed when it has no deep lesson or lacks the required DSA 5/5/5 practice. Preserved introductions and page views do not complete a topic.
+Verified against the applied database and reviewed source at 2026-12-11T23:56:03+05:30. A topic is listed when it has no deep lesson or lacks the required DSA 5/5/5 practice. Preserved introductions and page views do not complete a topic.
 
-## Data Structures & Algorithms — 51
+## Data Structures & Algorithms — 47
 
-- **Linked lists** (`roadmap-linked-lists`, intermediate): No deep lesson; 0 Easy / 0 Medium / 0 Hard shared questions.
-- **Stacks** (`stacks`, intermediate): No deep lesson; 2 Easy / 0 Medium / 0 Hard shared questions.
-- **Queues** (`queues`, intermediate): No deep lesson; 0 Easy / 0 Medium / 0 Hard shared questions.
-- **Deques** (`roadmap-deques`, intermediate): No deep lesson; 0 Easy / 0 Medium / 0 Hard shared questions.
 - **Linear search** (`roadmap-linear-search`, intermediate): No deep lesson; 0 Easy / 0 Medium / 0 Hard shared questions.
 - **Binary search** (`binary-search`, intermediate): No deep lesson; 0 Easy / 1 Medium / 0 Hard shared questions.
 - **Bubble sort** (`roadmap-bubble-sort`, intermediate): No deep lesson; 0 Easy / 0 Medium / 0 Hard shared questions.

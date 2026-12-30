@@ -72,6 +72,13 @@ erDiagram
   projects o|--o{ problem_attempts : implements
 ```
 
+## Read paths
+
+- **Practice.** The API, dashboard and academy use [practice progress](../backend/app/services/practice.py). SQLite groups retries by problem, status and saved question hash, returning counts and latest timestamps. The service compares the passing hash with the current checker, version, contract, constraints and fixtures. Past attempts remain queryable even if the judge changes.
+- **Company plans.** A window function ranks assessments by timestamp and ID within each topic. A second window counts all attempts. The company list combines the latest three scores, topic publication states and question links once per request. Four consecutive scores of 0, 100, 80 and 90 give a topic average of 90. Adding one unassessed topic to the plan gives readiness of 45.
+- **Search.** A `UNION ALL` query projects IDs, titles, kinds and routes. Exact titles rank above prefixes, followed by substrings. At most 25 rows cross the database boundary. Arbitrary substring matching still scans the title columns.
+- **Calendar.** The learner's timezone determines XP days. Weekly solves cover today and the preceding six dates using the most recent pass for each current question. The due list includes overdue topics and all reviews scheduled before the next local midnight.
+
 ## Learning calculations
 
 * First lesson assessment at or above 80%: 40 XP; later passes of the same lesson: zero additional completion XP.
@@ -80,7 +87,7 @@ erDiagram
 * Topic proficiency: mean of the most recent three assessment percentages, ordered by timestamp. Preserved introduction passes remain historical assessment results. New-engine unit completion requires the latest current-revision assessment at 80% or more and every assigned verified coding/database exercise. DSA mastery additionally requires at least five published and solved questions per difficulty.
 * Level: `1 + floor(total_xp / 250)`.
 * Streak: consecutive local calendar dates with earned learning XP; yesterday can continue an unbroken streak until today's first success. The timezone is configurable and validated using IANA tzdata.
-* First passing assessment: revision in 3 days; subsequent passes double the existing interval, up to 30 days; unsuccessful assessments schedule revision in 1 day. Timing is timestamp based; the dashboard groups due revisions by date.
+* First passing assessment: revision in 3 days; subsequent passes double the existing interval, up to 30 days; unsuccessful assessments schedule revision in 1 day. Timing is timestamp based; the dashboard includes reviews before the next local midnight, converting that boundary to UTC before comparison.
 * Weak topics: assessed topics with last-three average below 80%. Recommendations direct the user to the lowest scores; an unassessed profile recommends a foundation assessment.
 * Company plan coverage: equal-weight average of selected topic proficiency, with unassessed topics contributing zero. This is not an estimated chance of being hired and does not infer company hiring statistics.
 
@@ -96,6 +103,6 @@ The backend validates and writes files into a dedicated temporary directory, mou
 
 Static review stores the source snapshot. Safe Ruff edits or an AI file proposal can be viewed in a Monaco diff. Applying a suggestion changes the editor buffer and keeps an undo copy. Applying to changed source is rejected; overlapping edits are rejected. Saving preserves the previous database files as a version. Original/proposed test comparison executes both snapshots in fresh containers; results remain measurements rather than theoretical complexity claims.
 
-Backups are versioned JSON covering the application tables. Validation runs file-safety/content/hash checks and reconstructs records in an isolated in-memory SQLite database with foreign keys enabled. Restore replaces records within one transaction and rolls back on error. Export is version 3 with all 29 tables; version 1's original 18-table and version 2's 28-table snapshots upgrade transactionally. The restore limit is 10 MB. Published content cannot be edited and simply relabeled through restore. Local databases and user backups must not be committed to Git.
+Backups are versioned JSON covering the application tables. Validation runs file-safety/content/hash checks and reconstructs records in an isolated in-memory SQLite database with foreign keys enabled. Restore replaces records within one transaction and rolls back on error. Export is version 3 with all 29 tables; version 1's original 18-table and version 2's 28-table snapshots upgrade transactionally. Each export opens an explicit SQLite read transaction. This keeps all tables on a single snapshot even when the driver defers transactions for SELECT statements. The request releases its read transaction before running the restore validator in a separate in-memory SQLite database. Export and restore enforce the same 10,000,000-byte compact UTF-8 JSON limit. Published content cannot be edited and simply relabeled through restore. Local databases and user backups must not be committed to Git.
 
 `publish-local-content.py` uses SQLite’s online backup operation before migration/seeding, verifies database integrity and foreign keys, and compares every personal-table fingerprint before and after. It writes a local apply report. Runtime reviews do not touch a learner database. Browser QA uses its own ignored database and never supplies personal completion evidence.

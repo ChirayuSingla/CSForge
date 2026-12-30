@@ -18,7 +18,6 @@ from ...models.entities import (
     LessonDraft,
     LessonUnit,
     Problem,
-    ProblemAttempt,
     ProblemTopic,
     Subject,
     Topic,
@@ -27,6 +26,7 @@ from ...models.entities import (
 )
 from ...schemas.learning import LearningContext, LessonContent
 from ...services.common import all_rows, uid
+from ...services.practice import practice_progress
 from .curriculum import curriculum
 from .publication import publish_metadata, published, stage
 
@@ -101,6 +101,12 @@ def authored_units():
     from .prefix_content import lesson as prefix_lesson
 
     result.append(prefix_lesson())
+    from .linear_content import lessons as linear_lessons
+
+    result.extend(linear_lessons())
+    from .deque_content import lesson as deque_lesson
+
+    result.append(deque_lesson())
     # Legacy task references are explicit and run through the same review gate.
     for item in result:
         content = item["content"]
@@ -275,21 +281,16 @@ def topic_progress(db, topic_id, scope="general"):
     evidence = db.scalars(select(LearningEvidence).where(LearningEvidence.topic_id == topic_id)).all()
     scoped = [e for e in evidence if e.context == scope]
     deep = [unit for unit in units if published(unit) and unit.content.get("schema_version") == 2]
-    assessments = db.scalars(
-        select(LessonAttempt).where(LessonAttempt.topic_id == topic_id).order_by(LessonAttempt.created_at)
+    scores = db.scalars(
+        select(LessonAttempt.score)
+        .where(LessonAttempt.topic_id == topic_id)
+        .order_by(LessonAttempt.created_at.desc(), LessonAttempt.id.desc())
+        .limit(3)
     ).all()
-    scores = [a.score for a in assessments if a.topic_id == topic_id]
-    links = db.scalars(select(ProblemTopic).where(ProblemTopic.topic_id == topic_id)).all()
-    ids = {link.problem_id for link in links}
-    problems = [p for p in all_rows(db, Problem) if p.id in ids]
-    from ..leetcode.bank import grading_signature
-
-    signatures = {p.id: grading_signature(p.data) for p in problems}
-    solved = {
-        a.problem_id
-        for a in all_rows(db, ProblemAttempt)
-        if a.status == "passed" and a.result.get("question_hash") == signatures.get(a.problem_id)
-    }
+    linked = select(ProblemTopic.problem_id).where(ProblemTopic.topic_id == topic_id)
+    problems = db.scalars(select(Problem).where(Problem.id.in_(linked))).all()
+    progress = practice_progress(db, {p.id: p for p in problems})
+    solved = {identity for identity, row in progress.items() if row.last_solved}
     counts = {
         difficulty: sum(p.difficulty == difficulty for p in problems) for difficulty in ("Easy", "Medium", "Hard")
     }
@@ -326,7 +327,7 @@ def topic_progress(db, topic_id, scope="general"):
     if topic.subject_id == "dsa":
         mastered = mastered and all(n >= 5 for n in solved_counts.values())
     return {
-        "assessment_score": round(sum(scores[-3:]) / len(scores[-3:]), 1) if scores else None,
+        "assessment_score": round(sum(scores) / len(scores), 1) if scores else None,
         "mastered": mastered,
         "deep_units": len(deep),
         "completed_units": len(complete_units),

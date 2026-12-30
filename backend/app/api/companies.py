@@ -5,6 +5,7 @@ from zoneinfo import ZoneInfo
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field, field_validator
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from ..database.session import get_db
@@ -16,45 +17,48 @@ router = APIRouter(prefix="/api")
 DB = Annotated[Session, Depends(get_db)]
 
 
-def company_data(db, company):
+def preparation_topics(db):
+    """Build the shared topic summaries once per request, including after an edit."""
     scores = {p["id"]: p["score"] for p in profile(db)}
+    published = select(LessonUnit.topic_id).where(LessonUnit.publication_state == "published")
+    topics = {
+        identity: {
+            "id": identity,
+            "title": title,
+            "score": scores.get(identity),
+            "available": available,
+            "problems": [],
+        }
+        for identity, title, available in db.execute(select(Topic.id, Topic.title, Topic.id.in_(published)))
+    }
+    links = (
+        select(ProblemTopic.topic_id, Problem.id, Problem.title, Problem.difficulty)
+        .join(Problem, ProblemTopic.problem_id == Problem.id)
+        .order_by(Problem.title, Problem.id)
+    )
+    for topic_id, identity, title, difficulty in db.execute(links):
+        topics[topic_id]["problems"].append({"id": identity, "title": title, "difficulty": difficulty})
+    return topics
+
+
+def company_data(company, topics):
     priorities = company.data.get("priorities", [])
-    roadmap = []
-    published_topics = {u.topic_id for u in all_rows(db, LessonUnit) if u.publication_state == "published"}
-    mappings = {}
-    for link in all_rows(db, ProblemTopic):
-        mappings.setdefault(link.topic_id, set()).add(link.problem_id)
-    problems = all_rows(db, Problem)
-    for identity in priorities:
-        topic = db.get(Topic, identity)
-        if topic:
-            roadmap.append(
-                {
-                    "id": identity,
-                    "title": topic.title,
-                    "score": scores.get(identity),
-                    "available": identity in published_topics,
-                    "problems": [
-                        {"id": p.id, "title": p.title, "difficulty": p.difficulty}
-                        for p in problems
-                        if p.id in mappings.get(identity, set())
-                    ],
-                }
-            )
+    roadmap = [topics[key] for key in priorities if key in topics]
     roadmap.sort(key=lambda x: x["score"] if x["score"] is not None else -1)
-    score = round(sum(scores.get(t, 0) for t in priorities) / len(priorities)) if priorities else 0
+    scores = [t["score"] for t in roadmap if t["score"] is not None]
     return {
         **serialize(company),
         "roadmap": roadmap,
-        "readiness": score,
-        "assessed": sum(t in scores for t in priorities),
+        "readiness": round(sum(scores) / len(priorities)) if priorities else 0,
+        "assessed": len(scores),
         "score_explanation": "Equal-weight average of the last-three-assessment proficiency for selected preparation topics. Unassessed topics count as zero. This is coverage of your personal study plan, not a hiring prediction.",
     }
 
 
 @router.get("/companies")
 def companies(db: DB):
-    return [company_data(db, c) for c in all_rows(db, Company)]
+    topics = preparation_topics(db)
+    return [company_data(c, topics) for c in all_rows(db, Company)]
 
 
 class TargetInput(BaseModel):
@@ -66,7 +70,7 @@ def target(identity: str, body: TargetInput, db: DB):
     c = require(db, Company, identity)
     c.targeted = body.targeted
     db.commit()
-    return company_data(db, c)
+    return company_data(c, preparation_topics(db))
 
 
 class CompanyInput(BaseModel):
@@ -112,7 +116,7 @@ def add_company(body: CompanyInput, db: DB):
     row = Company(id=uid(), name=body.name, data=validated_data(body, db))
     db.add(row)
     db.commit()
-    return company_data(db, row)
+    return company_data(row, preparation_topics(db))
 
 
 @router.put("/companies/{identity}")
@@ -121,25 +125,25 @@ def edit_company(identity: str, body: CompanyInput, db: DB):
     row.name = body.name
     row.data = validated_data(body, db)
     db.commit()
-    return company_data(db, row)
+    return company_data(row, preparation_topics(db))
 
 
 @router.post("/companies/{identity}/plan")
 def schedule(identity: str, db: DB):
     company = require(db, Company, identity)
-    data = company_data(db, company)
+    data = company_data(company, preparation_topics(db))
     pref = db.get(Preference, "general")
     zone = ZoneInfo(pref.value.get("timezone", "Asia/Kolkata") if pref else "Asia/Kolkata")
     today = datetime.now(zone).date()
-    existing = {(t.date, t.title) for t in all_rows(db, PlannerTask)}
+    existing = set(db.execute(select(PlannerTask.date, PlannerTask.title)))
     count = 0
-    for i, topic in enumerate(data["roadmap"]):
-        if not topic["available"]:
-            continue
+    available = (t for t in data["roadmap"] if t["available"])
+    for i, topic in enumerate(available):
         day = str(today + timedelta(days=i))
-        title = f"{company.name} prep: {topic['title']}"
+        title = f"{company.name} prep: {topic['title']}"[:200]
         if (day, title) not in existing:
-            db.add(PlannerTask(id=uid(), title=title[:200], date=day, minutes=25))
+            db.add(PlannerTask(id=uid(), title=title, date=day, minutes=25))
+            existing.add((day, title))
             count += 1
     company.targeted = True
     db.commit()

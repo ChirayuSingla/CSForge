@@ -46,7 +46,7 @@ MongoDB operation example: `{"operation":"aggregate","collection":"attempts","pi
 
 Practice workspace creation now also returns `practice_session_id`. Hint and submit commands accept `session_id`; submit also accepts optional learning context. The server validates that session, problem, project and context agree. Session elapsed wall time is capped at four hours, and maximum revealed hint level is retained. Existing commands without a session remain compatible.
 
-Backup export uses format `csforge`, version 3 and all 29 tables. Version 1 (18 tables) and version 2 (28 tables) imports are validated and upgraded in the same transaction. The restore limit remains 10 MB. Legacy `/academy/{topic}` keeps its published-introduction behavior; the new catalog/topic routes expose outlines without treating them as published deep lessons.
+Backup export uses format `csforge`, version 3 and all 29 tables. Version 1 (18 tables) and version 2 (28 tables) imports are validated and upgraded in the same transaction. Export and restore use a 10,000,000-byte limit on compact UTF-8 JSON. Settings accepts formatted files up to 12 MB before parsing. HTTP 422 indicates a failed validation or size check. Legacy `/academy/{topic}` keeps its published-introduction behavior; the new catalog/topic routes expose outlines without treating them as published deep lessons.
 
 Unit GET includes `publication_state`, review metadata, revision and topic progress. `generated`/`reviewed` candidates cannot be retrieved or graded through published-unit routes. Coverage reports distinguish current deep units, preserved introductions, candidate revisions and actual DSA difficulty counts. `completed_unit_ids` describes current-revision assessment and assigned exercise completion; merely opening the route does not change progress.
 
@@ -55,3 +55,28 @@ Public unit tasks may include `problem_id` linking the same canonical assignment
 Examples accept their authored `checker` (`exact` by default or `json`). The same bounded checker is used for review, browser example execution and numerical exercises. JSON comparison ignores whitespace/key order; expected integers remain exact and expected floats use finite 1e-9 relative/absolute tolerance. Standalone runs accept `expected:null` for execution without an assertion; an empty string is an actual empty-output assertion. Sample runs do not award completion.
 
 Problem-list status can be `needs_revision` when a historical pass does not match the current question’s grading signature. Historical source, attempts and rewards remain saved. GET problem/unit payloads do not expose private tests or solutions; solutions remain explicit reveal commands. `GET /api/learning/units/{id}` supplies task comparison notes and references without embedding a private reference program.
+
+## Workspace examples
+
+Run this PowerShell example against a QA workspace. It saves one study block for the date reported by the server.
+
+```powershell
+$apiUrl = "http://127.0.0.1:8000/api"
+$headers = @{ "X-CSForge-Client" = "local-workspace" }
+$day = (Invoke-RestMethod "$apiUrl/dashboard").today
+$body = @{ title = "Trace BFS"; date = $day; minutes = 25 } | ConvertTo-Json
+$task = Invoke-RestMethod "$apiUrl/planner" -Method Post -Headers $headers -ContentType application/json -Body $body
+$task | Select-Object title,minutes,completed | ConvertTo-Json -Compress
+```
+
+The new task has these fields.
+
+```json
+{"title":"Trace BFS","minutes":25,"completed":false}
+```
+
+Search by title with `GET /api/search?q=binary`. The endpoint trims whitespace, requires two characters and uses at most 100 query characters. It returns up to 25 results in a stable order across lessons, practice problems, companies and saved projects. Percent and underscore are literal characters. Use the returned `href` for navigation.
+
+Each saved practice submission contributes to `attempts`. An earlier passing grade for a changed specification yields `needs_revision` until a current pass is recorded. Dashboard `solved` and `weekly_solved` count distinct problems with current passes. The XP ledger records first-pass rewards separately.
+
+`GET /api/backup` returns a validated snapshot. Submit the JSON directly to `POST /api/backup/validate` for a dry run. The response contains `valid` and `records`. Restore replaces local records and rechecks its input before writing.

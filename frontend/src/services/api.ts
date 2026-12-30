@@ -2,18 +2,27 @@ export async function api<T = any>(
   path: string,
   method = "GET",
   body?: unknown,
+  signal?: AbortSignal,
 ): Promise<T> {
-  const response = await fetch(`/api${path}`, {
-    method,
-    headers: {
-      "Content-Type": "application/json",
-      "X-CSForge-Client": "local-workspace",
-    },
-    body: body === undefined ? undefined : JSON.stringify(body),
+  let response: Response;
+  try {
+    response = await fetch(`/api${path}`, {
+      method,
+      signal,
+      headers: {
+        "Content-Type": "application/json",
+        "X-CSForge-Client": "local-workspace",
+      },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  } catch {
+    throw new Error(
+      "Cannot connect to the local CSForge server. Open Start CSForge.cmd, then reload this page.",
+    );
+  }
+  const data = await response.json().catch(() => {
+    throw new Error("The local server returned an invalid response.");
   });
-  const data = await response.json().catch(() => ({
-    detail: "The local server returned an invalid response.",
-  }));
   if (!response.ok)
     throw new Error(
       typeof data.detail === "string"
@@ -24,7 +33,7 @@ export async function api<T = any>(
 }
 export function download(data: unknown, name: string) {
   const url = URL.createObjectURL(
-    new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }),
+    new Blob([JSON.stringify(data)], { type: "application/json" }),
   );
   const a = document.createElement("a");
   a.href = url;
